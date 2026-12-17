@@ -36,9 +36,16 @@ the-science-of-longevity/
 │   │       ├── A-healthspan-self-assessment.md
 │   │       ├── B-screening-by-age.md
 │   │       ├── C-evidence-cheatsheet.md
-│   │       └── D-references-and-reading.md
+│   │       ├── D-references-and-reading.md
+│   │       └── E-a-week-of-self-discipline.md
 │   └── en/                    # 英文（计划中，路径与 zh-CN 完全镜像）
-├── website/                   # 网站规划与后续站点源码
+├── website/                   # 网站规划与互动地图原型
+│   ├── index.html             # 首页
+│   ├── map.html               # 世界地图 / 地球（可点击地区）
+│   ├── assets/style.css
+│   ├── assets/map.js
+│   ├── data/regions.json      # 14 个示例地区（含杭州）
+│   ├── vendor/                # d3 / topojson / countries-110m.json
 │   └── README.md
 ├── scripts/
 │   ├── build_book.py          # 合并单语言全书
@@ -113,6 +120,7 @@ the-science-of-longevity/
 
 ## 6. 网站规划
 
+- **当前原型（v0.1）**：`website/index.html` + `website/map.html`，纯静态 HTML/CSS/JS + 本地 D3/TopoJSON。包含首页、可切换「地球 / 平面地图」的互动世界地图、14 个示例地区（杭州、蓝区及不同气候带城市）和地区建议卡。在仓库根目录运行 `python -m http.server 8000 --directory website` 即可预览。详见 `website/README.md`。
 - **框架**：VitePress（静态站点生成，原生支持多语言 locale、侧边栏、全文搜索、深色模式）。
 - **内容来源**：`content/<lang>/` 为单一来源；网站不复制内容，而是通过脚本将 `content/` 同步/映射到 VitePress 的页面目录，并生成侧边栏。
 - **URL 规划**：

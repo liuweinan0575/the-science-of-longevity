@@ -47,6 +47,7 @@ appendices:
   - "appendices/B-screening-by-age.md"
   - "appendices/C-evidence-cheatsheet.md"
   - "appendices/D-references-and-reading.md"
+  - "appendices/E-a-week-of-self-discipline.md"
 
 website:
   framework: "VitePress"

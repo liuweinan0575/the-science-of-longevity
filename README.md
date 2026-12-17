@@ -11,11 +11,11 @@ An evidence-based popular-science book about why we age, which anti-aging method
 
 | Item | Status |
 |------|--------|
-| Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 4 appendices (~80,000 Chinese characters) |
+| Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 5 appendices (~82,000 Chinese characters) |
 | English translation (`en`) | Planned |
 | Other languages | Planned |
 | Website | Planned (VitePress) |
-| PDF export (`zh-CN`) | Done — 168 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`) |
+| PDF export (`zh-CN`) | Done — 172 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`; if locked by a viewer, the script writes `...-new.pdf`) |
 | EPUB export | Planned |
 
 ## About the book

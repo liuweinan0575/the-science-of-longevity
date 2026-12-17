@@ -64,8 +64,12 @@ def check_language(lang: str, errors: list):
             errors.append(f"{lang}: unexpected chapter numbers {extra}")
 
     appendices = sorted((lang_dir / "appendices").glob("[A-Z]-*.md"))
-    if len(appendices) != 4:
-        errors.append(f"{lang}: expected 4 appendices, found {len(appendices)}")
+    if len(appendices) != 5:
+        errors.append(f"{lang}: expected 5 appendices, found {len(appendices)}")
+    else:
+        letters = [f.name[0] for f in appendices]
+        if letters != list("ABCDE"):
+            errors.append(f"{lang}: expected appendix letters A-E, found {letters}")
 
 
 def main():

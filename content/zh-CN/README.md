@@ -3,7 +3,7 @@
 > English title: *The Science of Longevity: From Aging Mechanisms to Anti-Aging Practice*
 
 > 工作书名：《长寿的科学：从衰老机制到抗衰实践》
-> 结构：导论 + 6 篇 52 章 + 结语 + 4 个附录
+> 结构：导论 + 6 篇 52 章 + 结语 + 5 个附录
 > 初稿篇幅：约 8 万汉字正文（含参考文献约 10 万字；每章约 1,300–2,200 汉字）
 > 文风：学术味 + 科普味；每章末附「本章要点」与「参考文献」；正文用「作者—年份」夹注，文献逐条可查
 
@@ -19,7 +19,7 @@
 | 第五篇 富人与普通人 | 4 | 10,000 |
 | 第六篇 全球长寿村 | 4 | 10,000 |
 | 结语 | — | 2,000 |
-| 附录 A–D | — | 4,000 |
+| 附录 A–E | — | 8,000 |
 | **合计** | **52 章** | **约 12.6 万字** |
 
 ---
@@ -179,3 +179,4 @@
 - **B** [分年龄段体检与筛查参考](appendices/B-screening-by-age.md)
 - **C** [常见抗衰补剂与疗法证据速查表](appendices/C-evidence-cheatsheet.md)
 - **D** [主要参考文献与延伸阅读](appendices/D-references-and-reading.md)
+- **E** [自律的一周：日常安排、年龄与季节调整及杭州案例](appendices/E-a-week-of-self-discipline.md)

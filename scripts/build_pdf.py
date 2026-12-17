@@ -96,6 +96,10 @@ def convert_h2(title: str) -> str:
     return r"\section*{" + inline(title) + "}"
 
 
+def convert_h3(title: str) -> str:
+    return r"\subsection*{" + inline(title) + "}"
+
+
 def display_width(s: str) -> int:
     s = s.replace("**", "").replace("*", "")
     return sum(2 if ord(c) > 127 else 1 for c in s)
@@ -163,7 +167,7 @@ def convert_table(rows: list[str]) -> str:
 
 
 def is_block_start(line: str) -> bool:
-    return (line.startswith("# ") or line.startswith("## ")
+    return (line.startswith("# ") or line.startswith("## ") or line.startswith("### ")
             or line.startswith("- ") or line.startswith("|")
             or bool(re.match(r"^\d+\.\s", line)))
 
@@ -184,6 +188,10 @@ def convert_markdown(md: str) -> str:
             continue
         if line.startswith("## "):
             out.append(convert_h2(line[3:].strip()))
+            i += 1
+            continue
+        if line.startswith("### "):
+            out.append(convert_h3(line[4:].strip()))
             i += 1
             continue
         if line.startswith("|"):
@@ -405,7 +413,19 @@ def main():
     src = OUT_DIR / "book.pdf"
     dst = OUT_DIR / pdf_name
     if src.exists():
-        src.replace(dst)
+        try:
+            src.replace(dst)
+        except PermissionError:
+            import shutil
+            alt = OUT_DIR / (dst.stem + "-new" + dst.suffix)
+            if alt.exists():
+                try:
+                    alt.unlink()
+                except PermissionError:
+                    alt = OUT_DIR / (dst.stem + "-new2" + dst.suffix)
+            shutil.move(str(src), str(alt))
+            dst = alt
+            print("Target PDF is locked (is it open in a viewer?). Saved new version to:", dst)
     print("PDF:", dst)
     try:
         import pymupdf

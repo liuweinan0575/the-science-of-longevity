@@ -39,9 +39,16 @@ the-science-of-longevity/
 │   │       ├── D-references-and-reading.md
 │   │       └── E-a-week-of-self-discipline.md
 │   └── en/                    # 英文（计划中，路径与 zh-CN 完全镜像）
-├── website/                   # 网站规划与互动地图原型
+├── website/                   # 完整静态网站（可直接发 GitHub Pages）
 │   ├── index.html             # 首页
 │   ├── map.html               # 世界地图 / 地球（可点击地区）
+│   ├── read/                  # 全书静态阅读页（由 build_site.py 生成）
+│   │   ├── index.html         # 全书目录
+│   │   ├── full.html          # 单页全文
+│   │   ├── 00-introduction.html
+│   │   ├── part1-.../ ...     # 52 章
+│   │   ├── 90-conclusion.html
+│   │   └── appendices/
 │   ├── assets/style.css
 │   ├── assets/map.js
 │   ├── data/regions.json      # 14 个示例地区（含杭州）
@@ -50,6 +57,8 @@ the-science-of-longevity/
 ├── scripts/
 │   ├── build_book.py          # 合并单语言全书
 │   ├── build_pdf.py           # 生成中文 PDF（XeLaTeX + ctex）
+│   ├── build_site.py          # 生成 website/read/ 静态阅读页
+│   ├── deploy_pages.py        # 把 website/ 推送到 gh-pages 分支
 │   └── check_content.py       # 校验目录、章节数与必备小节
 ├── assets/
 │   ├── cover/                 # 封面图
@@ -120,7 +129,7 @@ the-science-of-longevity/
 
 ## 6. 网站规划
 
-- **当前原型（v0.1）**：`website/index.html` + `website/map.html`，纯静态 HTML/CSS/JS + 本地 D3/TopoJSON。包含首页、可切换「地球 / 平面地图」的互动世界地图、14 个示例地区（杭州、蓝区及不同气候带城市）和地区建议卡。在仓库根目录运行 `python -m http.server 8000 --directory website` 即可预览。详见 `website/README.md`。
+- **当前静态站点（已生成）**：`website/` 是完整纯静态站点：首页（`index.html`）、互动世界地图/地球（`map.html`）、全书阅读页（`read/`，59 个章节/附录页面 + 目录 + 单页全文）。阅读页由 `scripts/build_site.py` 从 `content/zh-CN/` 生成；地图为本地 D3 + TopoJSON，包含 14 个示例地区（杭州、蓝区及不同气候带城市）和地区建议卡。在仓库根目录运行 `python -m http.server 8000 --directory website` 即可预览。详见 `website/README.md`。
 - **框架**：VitePress（静态站点生成，原生支持多语言 locale、侧边栏、全文搜索、深色模式）。
 - **内容来源**：`content/<lang>/` 为单一来源；网站不复制内容，而是通过脚本将 `content/` 同步/映射到 VitePress 的页面目录，并生成侧边栏。
 - **URL 规划**：
@@ -134,7 +143,7 @@ the-science-of-longevity/
   4. 全文搜索；
   5. 在线阅读体验（字体、行距、深色模式）；
   6. 下载 PDF/EPUB。
-- **部署**：仓库公开后可使用 GitHub Pages；也可选择 Cloudflare Pages 或 Vercel。
+- **部署**：`scripts/deploy_pages.py` 把 `website/` 推送到 `gh-pages` 分支；在 GitHub 仓库 Settings → Pages 选择 `gh-pages` 分支 `/` 即可。当前主仓库为私有 + GitHub Free，启用 Pages 前需要把仓库设为公开（或另建公开站点仓库）。
 
 ## 7. 构建与校验
 

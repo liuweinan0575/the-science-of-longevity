@@ -10,15 +10,16 @@
 - [x] 建立 `book.yaml` 元数据与 `README.md` / `README.zh-CN.md`。
 - [x] 建立 `build_book.py`（合并全书）与 `check_content.py`（结构校验）。
 - [x] 建立 GitHub 仓库：`liuweinan0575/the-science-of-longevity`。
-- [x] 中文版 PDF 初版编译（XeLaTeX + ctexbook，168 页，脚本 `scripts/build_pdf.py`）。
+- [x] 中文版 PDF 初版编译（XeLaTeX + ctexbook，172 页，脚本 `scripts/build_pdf.py`）。
+- [x] 静态网站完成：`website/` 首页 + `read/` 全书阅读页（59 页 + 目录 + 单页全文）+ 互动世界地图/地球；`scripts/build_site.py` + `scripts/deploy_pages.py`。
 
 ## 近期
 
 - [ ] 通读校对中文初稿（事实、引用、错别字、格式统一）。
 - [ ] 选取许可证（如 CC BY-NC-SA 4.0 用于正文，MIT 用于脚本）。
 - [ ] 制作封面与基础插图（`assets/cover/`、`assets/images/`）。
-- [ ] 建立网站 MVP：VitePress + 中文版 + 侧边栏/搜索。
-- [ ] 配置 GitHub Pages / Cloudflare Pages 部署。
+- [ ] 启用 GitHub Pages（仓库公开或另建公开站点仓库）；运行 `scripts/deploy_pages.py`，选择 `gh-pages` 分支。
+- [ ] 网站全文搜索、更多地区数据、语言切换。
 
 ## 中期
 

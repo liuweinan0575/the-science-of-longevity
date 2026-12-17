@@ -11,7 +11,7 @@
 | 简体中文初稿（`zh-CN`） | **已完成**：导论 + 6 篇 52 章 + 结语 + 5 个附录，约 8.2 万汉字正文 |
 | 英文翻译（`en`） | 计划中 |
 | 其他语言 | 计划中 |
-| 网站 | 计划中（VitePress） |
+| 网站 | **已完成静态版**：`website/`（全书阅读页 + 互动地球/平面地图）；`scripts/deploy_pages.py` 可推送到 `gh-pages` |
 | PDF 导出（`zh-CN`） | 已完成：172 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`（若被阅读器占用，脚本输出 `...-new.pdf`） |
 | EPUB 导出 | 计划中 |
 
@@ -50,6 +50,9 @@
 │   └── en/                    # 英文翻译（计划中，结构镜像 zh-CN）
 ├── scripts/
 │   ├── build_book.py          # 合并单语言全书为 build/<lang>/full-book.md
+│   ├── build_pdf.py           # 生成中文 PDF（XeLaTeX + ctex）
+│   ├── build_site.py          # 生成网站静态阅读页 website/read/*.html
+│   ├── deploy_pages.py        # 把 website/ 推送到 gh-pages 分支
 │   └── check_content.py       # 校验章节数量、命名与必备小节
 ├── assets/                    # 封面、图片、字体
 ├── docs/                      # 架构、翻译规范、路线图
@@ -62,6 +65,9 @@
 ```bash
 python scripts/build_book.py      # 合并为 build/zh-CN/full-book.md
 python scripts/build_pdf.py       # 生成 build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf（需 XeLaTeX + ctex）
+python scripts/build_site.py      # 生成 website/read/*.html 静态阅读页（需 markdown-it-py）
+python -m http.server 8000 --directory website   # 本地预览网站
+python scripts/deploy_pages.py    # 推送 website/ 到 gh-pages 分支
 python scripts/check_content.py   # 检查结构
 ```
 

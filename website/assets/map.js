@@ -160,7 +160,7 @@
     }).join("");
     const tags = r.tags.map(function (t) { return '<span class="tag">' + t + "</span>"; }).join("");
     const link = r.id === "hangzhou"
-      ? '<a class="region-link" href="../content/zh-CN/appendices/E-a-week-of-self-discipline.md" target="_blank" rel="noopener">查看附录 E「自律的一周」全文 →</a>'
+      ? '<a class="region-link" href="read/appendices/E-a-week-of-self-discipline.html" target="_blank" rel="noopener">查看附录 E「自律的一周」全文 →</a>'
       : "";
     panelEl.innerHTML =
       '<div class="panel-head"><div><h2>' + r.name + '</h2><p class="sub">' + r.name_en + " · " + r.country + '</p></div>'

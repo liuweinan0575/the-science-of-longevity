@@ -14,7 +14,7 @@ An evidence-based popular-science book about why we age, which anti-aging method
 | Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 5 appendices (~82,000 Chinese characters) |
 | English translation (`en`) | Planned |
 | Other languages | Planned |
-| Website | Planned (VitePress) |
+| Website | **Built (static)** — `website/`: book reader pages + interactive globe/flat map; deploy to `gh-pages` |
 | PDF export (`zh-CN`) | Done — 172 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`; if locked by a viewer, the script writes `...-new.pdf`) |
 | EPUB export | Planned |
 
@@ -52,6 +52,9 @@ Every chapter ends with **Key Points** and **References**. Evidence levels (A–
 │   └── en/                    # English translation (planned, mirrors zh-CN)
 ├── scripts/
 │   ├── build_book.py          # Merge a language into build/<lang>/full-book.md
+│   ├── build_pdf.py           # Build the Chinese PDF via XeLaTeX
+│   ├── build_site.py          # Generate static HTML pages under website/read/
+│   ├── deploy_pages.py        # Push website/ to the gh-pages branch
 │   └── check_content.py       # Validate chapter structure and numbering
 ├── assets/                    # Covers, images, fonts
 ├── docs/                      # Architecture, translation guide, roadmap
@@ -77,6 +80,15 @@ python scripts/build_book.py           # -> build/zh-CN/full-book.md
 
 # Build the Chinese PDF (requires XeLaTeX with ctex)
 python scripts/build_pdf.py            # -> build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf
+
+# Generate the static website's book pages (requires markdown-it-py)
+python scripts/build_site.py           # -> website/read/*.html
+
+# Preview the static site
+python -m http.server 8000 --directory website
+
+# Publish website/ to the gh-pages branch (after enabling Pages on GitHub)
+python scripts/deploy_pages.py
 
 # Validate chapter count and required sections
 python scripts/check_content.py

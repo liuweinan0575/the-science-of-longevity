@@ -16,6 +16,15 @@ SITE = ROOT / "website"
 APPENDIX = ROOT / "content" / "zh-CN" / "appendices" / "H-a-life-from-cell-to-person.md"
 
 
+def enrich():
+    for lv in ld.LEVELS:
+        for st in lv["stages"]:
+            st.setdefault("keys", ld.STAGE_KEYS.get(lv["id"], {}).get(st["id"], []))
+        for comp in ld.EXTRA_COMPONENTS.get(lv["id"], []):
+            if not any(c["id"] == comp["id"] for c in lv["components"]):
+                lv["components"].append(comp)
+
+
 def validate():
     seen = set()
     for lv in ld.LEVELS:
@@ -41,7 +50,7 @@ def build_appendix():
     lines = [
         "# 附录 H 一生：从细胞到人",
         "",
-        "本附录把生命按层级拆开：**细胞 → 组织 → 器官 → 器官系统 → 人体**。每个层级都选择一个非性相关的普通代表——普通体细胞（以成纤维细胞为例）、真皮结缔组织、心脏、循环系统和人体——描述它从形成到老年的生命阶段，并列出各个组成部件在不同阶段的特征。",
+        "本附录把生命按层级拆开：**细胞 → 组织 → 器官 → 器官系统 → 人体**。每个层级都选取一个普通代表——普通体细胞（以成纤维细胞为例）、真皮结缔组织、心脏、循环系统和人体——描述它从形成到老年的生命阶段，并列出各个组成部件在不同阶段的特征。",
         "",
         "这些阶段是示意性的科普概括，不是严格的医学分期；具体到每个人，衰老的速度和表现会因遗传、生活方式和环境而不同。本附录不构成医疗建议。",
         "",
@@ -57,6 +66,8 @@ def build_appendix():
         lines.append("")
         for j, st in enumerate(lv["stages"], 1):
             lines.append(f"{j}. **{st['name']}（{st['label']}）**：{st['summary']}")
+            for key in st.get("keys", []):
+                lines.append(f"   - {key}")
         lines.append("")
         lines.append("### 组成部件与不同阶段的特征")
         lines.append("")
@@ -71,6 +82,7 @@ def build_appendix():
 
 
 def main():
+    enrich()
     validate()
     j = build_json()
     a = build_appendix()

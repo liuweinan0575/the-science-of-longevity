@@ -1048,3 +1048,16 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.25; margin: 0; color: var
   .life-stage-head h2 { font-size: 24px; }
   .life-canvas { min-height: 280px; }
 }
+
+/* Life page refinements: key points & selected component highlight */
+.life-keypoints {
+  margin: 8px 0 0;
+  padding-left: 1.2em;
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.life-keypoints li { margin: 3px 0; }
+.life-canvas svg [data-part] { transition: opacity 0.3s ease, filter 0.3s ease; }
+.life-canvas svg [data-part].part-lo { opacity: 0.26; }
+.life-canvas svg [data-part].part-hi { filter: drop-shadow(0 0 6px rgba(191, 125, 59, 0.85)); }

@@ -8,11 +8,11 @@
 
 | 项目 | 状态 |
 |------|------|
-| 简体中文初稿（`zh-CN`） | **已完成**：导论 + 6 篇 52 章 + 结语 + 7 个附录，约 9 万汉字正文 |
+| 简体中文初稿（`zh-CN`） | **已完成**：导论 + 6 篇 52 章 + 结语 + 8 个附录，约 9 万汉字正文 |
 | 英文翻译（`en`） | 计划中 |
 | 其他语言 | 计划中 |
 | 网站 | **已完成静态版**：四个入口——阅读全书 (`read/`)、长寿地图 (`bluezones.html`)、自律一周 (`map.html`)、知识图谱 (`knowledge.html`)；已上线：https://liuweinan0575.github.io/the-science-of-longevity/ |
-| PDF 导出（`zh-CN`） | 已完成：194 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`（若被阅读器占用，脚本输出 `...-new.pdf`） |
+| PDF 导出（`zh-CN`） | 已完成：201 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`（若被阅读器占用，脚本输出 `...-new.pdf`） |
 | EPUB 导出 | 计划中 |
 
 ## 全书结构
@@ -24,7 +24,7 @@
 - **第四篇 不同年龄层的策略**（39–44 章）：20–35、35–50、50–65、65–80、80+ 及行动清单。
 - **第五篇 富人与普通人**（45–48 章）：富人的抗衰实践、金钱能买与不能买的东西、普通人的优先级、健康不平等。
 - **第六篇 全球长寿村**（49–52 章）：五大「蓝区」、共同特征、解释与争议、能否复制。
-- **结语 + 附录 A–G**：健康寿命自评表、分年龄段筛查参考、抗衰补剂与疗法证据速查表、参考文献与延伸阅读、自律的一周（含杭州四季案例）、研究论文专题（按主题与年份）、难懂概念与术语解释。
+- **结语 + 附录 A–H**：健康寿命自评表、分年龄段筛查参考、抗衰补剂与疗法证据速查表、参考文献与延伸阅读、自律的一周（含杭州四季案例）、研究论文专题（按主题与年份）、难懂概念与术语解释、一生：从细胞到人。
 
 完整目录见 [content/zh-CN/README.md](content/zh-CN/README.md)。
 
@@ -65,6 +65,7 @@
 ```bash
 python scripts/build_book.py      # 合并为 build/zh-CN/full-book.md
 python scripts/build_pdf.py       # 生成 build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf（需 XeLaTeX + ctex）
+python scripts/build_life.py       # 生成 life.json 与附录 H
 python scripts/build_knowledge.py  # 生成 knowledge.json 与附录 F/G
 python scripts/build_site.py      # 生成 website/read/*.html 静态阅读页（需 markdown-it-py）
 python scripts/build_site_data.py # 把 JSON 数据包装成 JS 全局变量（离线可直接打开地图/知识图谱）
@@ -87,9 +88,9 @@ python scripts/check_content.py   # 检查结构
 > 与网站「写作计划」页面（`website/plan.html`）同步。
 > 流程：中文初稿 ✅ → 逐章精修 ⬜ → 中译英（zh → en）⬜。
 
-- [x] 中文初稿完成：52 章 + 7 个附录
+- [x] 中文初稿完成：52 章 + 8 个附录
 - [ ] 逐章精修：0 / 52 章
-- [ ] 附录精修：0 / 7 篇
+- [ ] 附录精修：0 / 8 篇
 - [ ] 中译英（zh → en）：0 / 52 章（全部精修完成后开始）
 
 | 章节 | 精修 | 中译英 |
@@ -153,6 +154,7 @@ python scripts/check_content.py   # 检查结构
 | 附录 E 自律的一周：日常安排、年龄与季节调整及杭州案例 | ⬜ 待办 | ⬜ 待办 |
 | 附录 F 研究论文专题：各主题的关键论文与最新进展 | ⬜ 待办 | ⬜ 待办 |
 | 附录 G 难懂概念与术语解释 | ⬜ 待办 | ⬜ 待办 |
+| 附录 H 一生：从细胞到人 | ⬜ 待办 | ⬜ 待办 |
 <!-- TODOLIST:END -->
 
 ## 后续

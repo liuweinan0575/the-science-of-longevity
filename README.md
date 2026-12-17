@@ -11,11 +11,11 @@ An evidence-based popular-science book about why we age, which anti-aging method
 
 | Item | Status |
 |------|--------|
-| Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 7 appendices (~90,000 Chinese characters) |
+| Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 8 appendices (~90,000 Chinese characters) |
 | English translation (`en`) | Planned |
 | Other languages | Planned |
 | Website | **Built (static)** — four entries: 阅读全书 (`read/`), 长寿地图 (`bluezones.html`), 自律一周 (`map.html`), 知识图谱 (`knowledge.html`); live at https://liuweinan0575.github.io/the-science-of-longevity/ |
-| PDF export (`zh-CN`) | Done — 194 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`; if locked by a viewer, the script writes `...-new.pdf`) |
+| PDF export (`zh-CN`) | Done — 201 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`; if locked by a viewer, the script writes `...-new.pdf`) |
 | EPUB export | Planned |
 
 ## About the book
@@ -82,6 +82,7 @@ python scripts/build_book.py           # -> build/zh-CN/full-book.md
 python scripts/build_pdf.py            # -> build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf
 
 # Regenerate the knowledge base JSON + Appendices F/G
+python scripts/build_life.py          # -> website/data/life.json + Appendix H
 python scripts/build_knowledge.py
 
 # Generate the static website's book pages (requires markdown-it-py)
@@ -107,9 +108,9 @@ python scripts/check_content.py
 > 与网站「写作计划」页面（`website/plan.html`）同步。
 > 流程：中文初稿 ✅ → 逐章精修 ⬜ → 中译英（zh → en）⬜。
 
-- [x] 中文初稿完成：52 章 + 7 个附录
+- [x] 中文初稿完成：52 章 + 8 个附录
 - [ ] 逐章精修：0 / 52 章
-- [ ] 附录精修：0 / 7 篇
+- [ ] 附录精修：0 / 8 篇
 - [ ] 中译英（zh → en）：0 / 52 章（全部精修完成后开始）
 
 | 章节 | 精修 | 中译英 |
@@ -173,6 +174,7 @@ python scripts/check_content.py
 | 附录 E 自律的一周：日常安排、年龄与季节调整及杭州案例 | ⬜ 待办 | ⬜ 待办 |
 | 附录 F 研究论文专题：各主题的关键论文与最新进展 | ⬜ 待办 | ⬜ 待办 |
 | 附录 G 难懂概念与术语解释 | ⬜ 待办 | ⬜ 待办 |
+| 附录 H 一生：从细胞到人 | ⬜ 待办 | ⬜ 待办 |
 <!-- TODOLIST:END -->
 
 ## Roadmap

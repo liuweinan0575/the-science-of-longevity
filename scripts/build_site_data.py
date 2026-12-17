@@ -20,6 +20,7 @@ TARGETS = [
     (SITE / "data" / "regions.json", SITE / "data" / "regions.js", "REGIONS_DATA"),
     (SITE / "data" / "bluezones.json", SITE / "data" / "bluezones.js", "BLUEZONES_DATA"),
     (SITE / "data" / "knowledge.json", SITE / "data" / "knowledge.js", "KNOWLEDGE_DATA"),
+    (SITE / "data" / "life.json", SITE / "data" / "life.js", "LIFE_DATA"),
     (SITE / "vendor" / "countries-110m.json", SITE / "vendor" / "countries-110m.js", "WORLD_ATLAS"),
 ]
 

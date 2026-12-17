@@ -188,6 +188,7 @@ def build_plan_html(parts, appendices, ch_ov, ap_ov):
         <a href="index.html">首页</a>
         <a href="read/index.html">阅读全书</a>
         <a href="bluezones.html">长寿地图</a>
+        <a href="life.html">一生</a>
         <a href="map.html">自律一周</a>
         <a href="knowledge.html">知识图谱</a>
         <a href="plan.html" class="active">写作计划</a>

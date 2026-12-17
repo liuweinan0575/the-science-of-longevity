@@ -142,6 +142,7 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
     mapp = rel_link(page, SITE / "map.html")
     knowledge = rel_link(page, SITE / "knowledge.html")
     bluezones = rel_link(page, SITE / "bluezones.html")
+    life = rel_link(page, SITE / "life.html")
     plan = rel_link(page, SITE / "plan.html")
     book = rel_link(page, READ / "index.html")
     def nav_cls(key):
@@ -168,6 +169,7 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
         <a href="{home}">首页</a>
         <a href="{book}"{nav_cls("read")}>阅读全书</a>
         <a href="{bluezones}">长寿地图</a>
+        <a href="{life}">一生</a>
         <a href="{mapp}">自律一周</a>
         <a href="{knowledge}">知识图谱</a>
         <a href="{plan}">写作计划</a>
@@ -322,7 +324,7 @@ def build_toc_page(items) -> Path:
       <p class="eyebrow">Read the book</p>
       <h1>长寿的科学</h1>
       <p class="subtitle">从衰老机制到抗衰实践</p>
-      <p class="lead">全书共 52 章、7 个附录。可以从导论开始按顺序阅读，也可以直接跳到感兴趣的章节；本页同时提供单页全文、长寿地图、自律一周地图和知识图谱的入口。</p>
+      <p class="lead">全书共 52 章、8 个附录。可以从导论开始按顺序阅读，也可以直接跳到感兴趣的章节；本页同时提供单页全文、长寿地图、自律一周地图和知识图谱的入口。</p>
       <div class="hero-actions">
         <a class="btn primary" href="{rel_link(page, intro['out'])}">从导论开始阅读</a>
         <a class="btn ghost" href="{rel_link(page, READ / 'full.html')}">单页全文</a>

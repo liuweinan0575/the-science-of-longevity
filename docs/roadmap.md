@@ -10,7 +10,7 @@
 - [x] 建立 `book.yaml` 元数据与 `README.md` / `README.zh-CN.md`。
 - [x] 建立 `build_book.py`（合并全书）与 `check_content.py`（结构校验）。
 - [x] 建立 GitHub 仓库：`liuweinan0575/the-science-of-longevity`。
-- [x] 中文版 PDF 初版编译（XeLaTeX + ctexbook，194 页，脚本 `scripts/build_pdf.py`）。
+- [x] 中文版 PDF 初版编译（XeLaTeX + ctexbook，201 页，脚本 `scripts/build_pdf.py`）。
 - [x] 静态网站完成：`website/` 首页 + `read/` 全书阅读页（59 页 + 目录 + 单页全文）+ 互动世界地图/地球；`scripts/build_site.py` + `scripts/deploy_pages.py`。
 - [x] 新增附录 F「研究论文专题」（12 主题、81 篇论文）与附录 G「难懂概念与术语解释」（71 个概念）。
 - [x] 网站知识图谱页 `website/knowledge.html`：概念点线图 + 按年份展开论文 + 章节页「本章难点概念」链接。

@@ -178,9 +178,12 @@ def main():
     out_json = SITE / "data" / "knowledge.json"
     out_json.parent.mkdir(parents=True, exist_ok=True)
     out_json.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    out_js = SITE / "data" / "knowledge.js"
+    out_js.write_text("window.KNOWLEDGE_DATA = " + json.dumps(data, ensure_ascii=False) + ";\n", encoding="utf-8")
     f = build_appendix_f()
     g = build_appendix_g()
     print(f"Wrote {out_json.relative_to(ROOT)}")
+    print(f"Wrote {out_js.relative_to(ROOT)}")
     print(f"Wrote {f.relative_to(ROOT)}")
     print(f"Wrote {g.relative_to(ROOT)}")
     print(f"Concepts: {len(kd.CONCEPTS)}, papers: {len(kd.PAPERS)}, topics: {len(kd.TOPICS)}")

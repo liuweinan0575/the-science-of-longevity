@@ -142,6 +142,7 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
     mapp = rel_link(page, SITE / "map.html")
     knowledge = rel_link(page, SITE / "knowledge.html")
     bluezones = rel_link(page, SITE / "bluezones.html")
+    plan = rel_link(page, SITE / "plan.html")
     book = rel_link(page, READ / "index.html")
     def nav_cls(key):
         return ' class="active"' if active == key else ""
@@ -169,6 +170,7 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
         <a href="{bluezones}">长寿地图</a>
         <a href="{mapp}">自律一周</a>
         <a href="{knowledge}">知识图谱</a>
+        <a href="{plan}">写作计划</a>
         <a href="{home}#support">支持</a>
         <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a>
       </nav>

@@ -27,34 +27,32 @@
   let currentZoom = null;
   let currentSvg = null;
 
-  fetch("data/knowledge.json")
-    .then(function (r) { return r.json(); })
-    .then(function (json) {
-      data = json;
-      concepts = json.concepts || [];
-      graphConcepts = concepts.filter(function (c) { return c.graph !== false; });
-      concepts.forEach(function (c) { conceptById[c.id] = c; });
-      (json.papers || []).forEach(function (p) { paperById[p.id] = p; });
-      (json.categories || []).forEach(function (c) {
-        categoryById[c.id] = c;
-        categoryColors[c.id] = c.color || "#2f7d5b";
-      });
+  data = window.KNOWLEDGE_DATA;
+  if (!data) {
+    graphEl.innerHTML = '<div class="loading-error">知识图谱数据未加载。请确认页面已加载 data/knowledge.js。</div>';
+    return;
+  }
+  const json = data;
+  concepts = json.concepts || [];
+  graphConcepts = concepts.filter(function (c) { return c.graph !== false; });
+  concepts.forEach(function (c) { conceptById[c.id] = c; });
+  (json.papers || []).forEach(function (p) { paperById[p.id] = p; });
+  (json.categories || []).forEach(function (c) {
+    categoryById[c.id] = c;
+    categoryColors[c.id] = c.color || "#2f7d5b";
+  });
 
-      buildFilters();
-      buildLegend();
+  buildFilters();
+  buildLegend();
 
-      const hash = (window.location.hash || "").replace(/^#/, "");
-      if (hash && conceptById[hash]) selectedId = hash;
-      else if (json.meta && json.meta.default_concept && conceptById[json.meta.default_concept]) selectedId = json.meta.default_concept;
-      else if (graphConcepts[0]) selectedId = graphConcepts[0].id;
+  const hash = (window.location.hash || "").replace(/^#/, "");
+  if (hash && conceptById[hash]) selectedId = hash;
+  else if (json.meta && json.meta.default_concept && conceptById[json.meta.default_concept]) selectedId = json.meta.default_concept;
+  else if (graphConcepts[0]) selectedId = graphConcepts[0].id;
 
-      renderGraph();
-      selectConcept(selectedId, false);
-      bindEvents();
-    })
-    .catch(function (err) {
-      graphEl.innerHTML = '<div class="loading-error">知识图谱数据加载失败。请通过本地服务器打开本页，例如在仓库根目录运行 <code>python -m http.server 8000 --directory website</code>。<br><small>' + escapeHtml(err.message) + "</small></div>";
-    });
+  renderGraph();
+  selectConcept(selectedId, false);
+  bindEvents();
 
   function escapeHtml(s) {
     return String(s == null ? "" : s)

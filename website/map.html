@@ -23,6 +23,7 @@
         <a href="bluezones.html">长寿地图</a>
         <a href="map.html" class="active">自律一周</a>
         <a href="knowledge.html">知识图谱</a>
+        <a href="plan.html">写作计划</a>
         <a href="index.html#support">支持</a>
         <a href="https://github.com/liuweinan0575/the-science-of-longevity" target="_blank" rel="noopener">GitHub</a>
       </nav>
@@ -59,7 +60,7 @@
         </aside>
       </div>
 
-      <p class="muted" style="font-size:12px;margin-top:16px">地区建议基于《长寿的科学》附录 E 的方法框架，并结合各地气候带做了简化调整。提示：浏览器直接双击打开 HTML 可能因本地文件限制无法读取数据，请在仓库根目录运行 <code>python -m http.server 8000 --directory website</code> 后访问。</p>
+      <p class="muted" style="font-size:12px;margin-top:16px">地区建议基于《长寿的科学》附录 E 的方法框架，并结合各地气候带做了简化调整。数据已内嵌到页面脚本中，可直接双击本地打开，也可通过本地服务器预览。</p>
     </div>
   </main>
 
@@ -72,6 +73,8 @@
 
   <script src="vendor/d3.min.js"></script>
   <script src="vendor/topojson-client.min.js"></script>
+  <script src="vendor/countries-110m.js"></script>
+  <script src="data/regions.js"></script>
   <script src="assets/map.js"></script>
 </body>
 </html>

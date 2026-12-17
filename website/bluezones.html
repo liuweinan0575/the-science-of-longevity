@@ -23,6 +23,7 @@
         <a href="bluezones.html" class="active">长寿地图</a>
         <a href="map.html">自律一周</a>
         <a href="knowledge.html">知识图谱</a>
+        <a href="plan.html">写作计划</a>
         <a href="index.html#support">支持</a>
         <a href="https://github.com/liuweinan0575/the-science-of-longevity" target="_blank" rel="noopener">GitHub</a>
       </nav>
@@ -34,7 +35,7 @@
       <header class="map-header">
         <p class="eyebrow">Longevity Villages Map</p>
         <h1>探索世界长寿地图</h1>
-        <p class="lead">五大「蓝区」（Blue Zones）——冲绳、撒丁岛、伊卡里亚、尼科亚和洛马林达。拖动地球或切换平面地图，点击标记查看每个长寿村的共同特征、值得借鉴的做法，以及需要注意的争议。</p>
+        <p class="lead">五大「蓝区」（Blue Zones）以及中国的长寿之乡——广西巴马、新疆和田、海南澄迈、湖北钟祥、江苏如皋。默认打开广西巴马；拖动地球或切换平面地图，点击标记查看每个长寿地区的共同特征、值得借鉴的做法，以及需要注意的争议。</p>
       </header>
 
       <div id="zone-chips" class="region-chips" aria-label="长寿村列表"></div>
@@ -52,7 +53,7 @@
             <div id="zone-tooltip" class="map-tooltip"></div>
           </div>
           <div class="legend" aria-label="图例">
-            <span class="legend-item">五大蓝区：冲绳 · 撒丁岛 · 伊卡里亚 · 尼科亚 · 洛马林达</span>
+            <span class="legend-item">中国长寿之乡：巴马（默认）· 和田 · 澄迈 · 钟祥 · 如皋　｜　五大蓝区：冲绳 · 撒丁岛 · 伊卡里亚 · 尼科亚 · 洛马林达</span>
           </div>
         </section>
 
@@ -76,6 +77,8 @@
 
   <script src="vendor/d3.min.js"></script>
   <script src="vendor/topojson-client.min.js"></script>
+  <script src="vendor/countries-110m.js"></script>
+  <script src="data/bluezones.js"></script>
   <script src="assets/bluezones.js"></script>
 </body>
 </html>

@@ -23,6 +23,7 @@
         <a href="bluezones.html">长寿地图</a>
         <a href="map.html">自律一周</a>
         <a href="knowledge.html" class="active">知识图谱</a>
+        <a href="plan.html">写作计划</a>
         <a href="index.html#support">支持</a>
         <a href="https://github.com/liuweinan0575/the-science-of-longevity" target="_blank" rel="noopener">GitHub</a>
       </nav>
@@ -62,8 +63,7 @@
       </div>
 
       <p class="muted" style="font-size:12px;margin-top:16px">
-        本页数据来自 <code>website/data/knowledge.json</code>（由 <code>scripts/build_knowledge.py</code> 生成）；概念解释见附录 G，论文清单见附录 F。
-        提示：请通过本地服务器打开本页，例如在仓库根目录运行 <code>python -m http.server 8000 --directory website</code>。
+        本页数据来自 <code>website/data/knowledge.json</code>（由 <code>scripts/build_knowledge.py</code> 生成并同步为 <code>knowledge.js</code>）；概念解释见附录 G，论文清单见附录 F。数据已内嵌到页面脚本中，可直接双击本地打开，也可通过本地服务器或 GitHub Pages 访问。
       </p>
     </div>
   </main>
@@ -76,6 +76,7 @@
   </footer>
 
   <script src="vendor/d3.min.js"></script>
+  <script src="data/knowledge.js"></script>
   <script src="assets/knowledge.js"></script>
 </body>
 </html>

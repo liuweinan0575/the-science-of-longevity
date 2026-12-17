@@ -43,38 +43,35 @@
 
   const SPHERE = { type: "Sphere" };
 
-  Promise.all([
-    fetch("data/regions.json").then(function (r) { return r.json(); }),
-    fetch("vendor/countries-110m.json").then(function (r) { return r.json(); })
-  ]).then(function (results) {
-    const data = results[0];
-    const topo = results[1];
-    regions = data.regions.map(function (r) {
-      return Object.assign({}, r, { color: CLIMATE_COLORS[r.climate_key] || "#2f7d5b" });
-    });
-    world = topojson.feature(topo, topo.objects.countries);
-
-    buildLegend();
-    buildChips();
-
-    selectedId = data.meta && data.meta.default_region ? data.meta.default_region : (regions[0] && regions[0].id);
-    const params = new URLSearchParams(window.location.search);
-    const qRegion = params.get("region");
-    if (qRegion && regions.some(function (r) { return r.id === qRegion; })) {
-      selectedId = qRegion;
-    }
-    const qView = params.get("view");
-    if (qView === "map" || qView === "globe") view = qView;
-    initViewToggle();
-    const selected = getSelected();
-    if (selected) {
-      globeRotation = [-selected.coords[0], -selected.coords[1], 0];
-    }
-    selectRegion(selectedId, { center: false, rerender: false });
-    render();
-  }).catch(function (err) {
-    mapEl.innerHTML = '<div class="loading-error">地图数据加载失败。请通过本地服务器打开本页，例如在仓库根目录运行 <code>python -m http.server 8000 --directory website</code>。<br><small>' + err.message + "</small></div>";
+  const data = window.REGIONS_DATA;
+  const topo = window.WORLD_ATLAS;
+  if (!data || !topo) {
+    mapEl.innerHTML = '<div class="loading-error">地图数据未加载。请确认页面已加载 data/regions.js 与 vendor/countries-110m.js。</div>';
+    return;
+  }
+  regions = data.regions.map(function (r) {
+    return Object.assign({}, r, { color: CLIMATE_COLORS[r.climate_key] || "#2f7d5b" });
   });
+  world = topojson.feature(topo, topo.objects.countries);
+
+  buildLegend();
+  buildChips();
+
+  selectedId = data.meta && data.meta.default_region ? data.meta.default_region : (regions[0] && regions[0].id);
+  const params = new URLSearchParams(window.location.search);
+  const qRegion = params.get("region");
+  if (qRegion && regions.some(function (r) { return r.id === qRegion; })) {
+    selectedId = qRegion;
+  }
+  const qView = params.get("view");
+  if (qView === "map" || qView === "globe") view = qView;
+  initViewToggle();
+  const selected = getSelected();
+  if (selected) {
+    globeRotation = [-selected.coords[0], -selected.coords[1], 0];
+  }
+  selectRegion(selectedId, { center: false, rerender: false });
+  render();
 
   function getSelected() {
     return regions.find(function (r) { return r.id === selectedId; });

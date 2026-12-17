@@ -17,32 +17,31 @@
 
   const SPHERE = { type: "Sphere" };
 
-  Promise.all([
-    fetch("data/bluezones.json").then(function (r) { return r.json(); }),
-    fetch("vendor/countries-110m.json").then(function (r) { return r.json(); })
-  ]).then(function (results) {
-    const data = results[0];
-    const topo = results[1];
-    zones = data.zones || [];
-    world = topojson.feature(topo, topo.objects.countries);
+  const data = window.BLUEZONES_DATA;
+  const topo = window.WORLD_ATLAS;
+  if (!data || !topo) {
+    mapEl.innerHTML = '<div class="loading-error">长寿村数据未加载。请确认页面已加载 data/bluezones.js 与 vendor/countries-110m.js。</div>';
+    return;
+  }
+  zones = data.zones || [];
+  world = topojson.feature(topo, topo.objects.countries);
 
-    buildChips();
-    initViewToggle();
+  buildChips();
+  initViewToggle();
 
-    const params = new URLSearchParams(window.location.search);
-    const q = params.get("zone");
-    selectedId = (q && zones.some(function (z) { return z.id === q; })) ? q : (zones[0] && zones[0].id);
-    if (params.get("view") === "map") view = "map";
-    Array.prototype.forEach.call(document.querySelectorAll(".view-toggle button"), function (b) {
-      b.classList.toggle("active", b.dataset.view === view);
-    });
-    const sel = getSelected();
-    if (sel) globeRotation = [-sel.coords[0], -sel.coords[1], 0];
-    selectZone(selectedId, false);
-    render();
-  }).catch(function (err) {
-    mapEl.innerHTML = '<div class="loading-error">长寿村数据加载失败。请通过本地服务器打开本页，例如在仓库根目录运行 <code>python -m http.server 8000 --directory website</code>。<br><small>' + err.message + "</small></div>";
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get("zone");
+  const defaultZone = data.meta && data.meta.default_zone && zones.some(function (z) { return z.id === data.meta.default_zone; })
+    ? data.meta.default_zone : (zones[0] && zones[0].id);
+  selectedId = (q && zones.some(function (z) { return z.id === q; })) ? q : defaultZone;
+  if (params.get("view") === "map") view = "map";
+  Array.prototype.forEach.call(document.querySelectorAll(".view-toggle button"), function (b) {
+    b.classList.toggle("active", b.dataset.view === view);
   });
+  const sel = getSelected();
+  if (sel) globeRotation = [-sel.coords[0], -sel.coords[1], 0];
+  selectZone(selectedId, false);
+  render();
 
   function getSelected() {
     return zones.find(function (z) { return z.id === selectedId; });
@@ -105,7 +104,7 @@
     }).join("、");
     panelEl.innerHTML =
       '<div class="panel-head"><div><h2>' + z.name + '</h2><p class="sub">' + z.name_en + " · " + z.country + "</p></div>"
-      + '<span class="climate-pill" style="background:' + z.color + '1f;color:' + z.color + '">蓝区 / 长寿村</span></div>'
+      + '<span class="climate-pill" style="background:' + z.color + '1f;color:' + z.color + '">长寿之乡 / 蓝区</span></div>'
       + '<p class="summary">' + z.tagline + "</p>"
       + '<p class="summary">' + z.description + "</p>"
       + '<div class="tags">' + traits + "</div>"

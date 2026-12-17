@@ -19,9 +19,6 @@ the-science-of-longevity/
 ├── README.zh-CN.md            # 中文项目说明
 ├── book.yaml                  # 书籍元数据（书名、语言、卷章数量、状态）
 ├── .gitignore
-├── .github/
-│   └── workflows/
-│       └── validate.yml       # push/PR 时运行 check_content.py 和 build_book.py
 ├── content/
 │   ├── zh-CN/                 # 简体中文（初稿已完成）
 │   │   ├── README.md          # 中文目录（带章节链接）
@@ -53,7 +50,9 @@ the-science-of-longevity/
 └── docs/
     ├── architecture.md        # 本文件
     ├── translation-guide.md   # 翻译规范与术语表
-    └── roadmap.md             # 路线图
+    ├── roadmap.md             # 路线图
+    └── ci/
+        └── validate.yml.example   # GitHub Actions 校验模板（移到 .github/workflows/ 后启用）
 ```
 
 ## 3. 文件命名约定
@@ -139,9 +138,11 @@ python scripts/check_content.py       # 检查章节数、编号、必备小节
 
 ## 8. CI
 
-`.github/workflows/validate.yml` 在 push / pull request 时运行：
+CI 模板保存在 `docs/ci/validate.yml.example`。把它复制到 `.github/workflows/validate.yml` 后，会在 push / pull request 时运行：
 
 1. `python scripts/check_content.py`
 2. `python scripts/build_book.py`
+
+（首次推送时若使用的 GitHub token 没有 `workflow` 权限，无法直接提交 `.github/workflows/` 下的文件，可稍后在网页端添加或换用有 `workflow` scope 的 token。）
 
 确保新增章节或翻译不会破坏目录结构。

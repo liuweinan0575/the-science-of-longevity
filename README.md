@@ -49,13 +49,13 @@ Every chapter ends with **Key Points** and **References**. Evidence levels (A–
 │   │   ├── 90-conclusion.md
 │   │   └── appendices/
 │   └── en/                    # English translation (planned, mirrors zh-CN)
-├── website/                   # Website plan and future site source
 ├── scripts/
 │   ├── build_book.py          # Merge a language into build/<lang>/full-book.md
 │   └── check_content.py       # Validate chapter structure and numbering
 ├── assets/                    # Covers, images, fonts
 ├── docs/                      # Architecture, translation guide, roadmap
-└── .github/workflows/         # CI: validate content
+│   └── ci/validate.yml.example # CI workflow template
+└── website/                   # Website plan and future site source
 ```
 
 ## Languages

@@ -47,13 +47,13 @@
 │   │   ├── 90-conclusion.md
 │   │   └── appendices/
 │   └── en/                    # 英文翻译（计划中，结构镜像 zh-CN）
-├── website/                   # 网站规划与后续站点源码
 ├── scripts/
 │   ├── build_book.py          # 合并单语言全书为 build/<lang>/full-book.md
 │   └── check_content.py       # 校验章节数量、命名与必备小节
 ├── assets/                    # 封面、图片、字体
 ├── docs/                      # 架构、翻译规范、路线图
-└── .github/workflows/         # CI 校验
+│   └── ci/validate.yml.example # CI 校验模板
+└── website/                   # 网站规划与后续站点源码
 ```
 
 ## 构建与校验

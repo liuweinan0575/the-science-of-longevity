@@ -115,10 +115,8 @@ All links are relative, so the site works under a project subpath such as
 
 3. In GitHub: **Settings → Pages → Source** → branch `gh-pages` → folder `/`.
 
-> The main repository is currently private on a GitHub Free account; GitHub
-> Pages for private repositories requires a paid plan. Make the repository
-> public (or push the site to a separate public repository) before enabling
-> Pages.
+> GitHub Pages is enabled for this repository (public, source branch
+> `gh-pages`). Live site: <https://liuweinan0575.github.io/the-science-of-longevity/>
 
 ## Design notes
 

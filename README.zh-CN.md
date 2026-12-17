@@ -11,7 +11,7 @@
 | 简体中文初稿（`zh-CN`） | **已完成**：导论 + 6 篇 52 章 + 结语 + 7 个附录，约 9 万汉字正文 |
 | 英文翻译（`en`） | 计划中 |
 | 其他语言 | 计划中 |
-| 网站 | **已完成静态版**：四个入口——阅读全书 (`read/`)、长寿地图 (`bluezones.html`)、自律一周 (`map.html`)、知识图谱 (`knowledge.html`)；`scripts/deploy_pages.py` 可推送到 `gh-pages` |
+| 网站 | **已完成静态版**：四个入口——阅读全书 (`read/`)、长寿地图 (`bluezones.html`)、自律一周 (`map.html`)、知识图谱 (`knowledge.html`)；已上线：https://liuweinan0575.github.io/the-science-of-longevity/ |
 | PDF 导出（`zh-CN`） | 已完成：194 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`（若被阅读器占用，脚本输出 `...-new.pdf`） |
 | EPUB 导出 | 计划中 |
 

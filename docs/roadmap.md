@@ -20,7 +20,7 @@
 - [ ] 通读校对中文初稿（事实、引用、错别字、格式统一）。
 - [ ] 选取许可证（如 CC BY-NC-SA 4.0 用于正文，MIT 用于脚本）。
 - [ ] 制作封面与基础插图（`assets/cover/`、`assets/images/`）。
-- [ ] 启用 GitHub Pages（仓库公开或另建公开站点仓库）；运行 `scripts/deploy_pages.py`，选择 `gh-pages` 分支。
+- [x] 启用 GitHub Pages：仓库已设为公开，`gh-pages` 分支已部署，线上地址 https://liuweinan0575.github.io/the-science-of-longevity/
 - [ ] 网站全文搜索、更多地区数据、语言切换。
 
 ## 中期

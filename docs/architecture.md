@@ -42,6 +42,7 @@ the-science-of-longevity/
 │   └── README.md
 ├── scripts/
 │   ├── build_book.py          # 合并单语言全书
+│   ├── build_pdf.py           # 生成中文 PDF（XeLaTeX + ctex）
 │   └── check_content.py       # 校验目录、章节数与必备小节
 ├── assets/
 │   ├── cover/                 # 封面图
@@ -131,6 +132,7 @@ the-science-of-longevity/
 
 ```bash
 python scripts/build_book.py          # 生成 build/zh-CN/full-book.md
+python scripts/build_pdf.py           # 生成 build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf
 python scripts/check_content.py       # 检查章节数、编号、必备小节
 ```
 

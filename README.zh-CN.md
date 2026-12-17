@@ -12,7 +12,8 @@
 | 英文翻译（`en`） | 计划中 |
 | 其他语言 | 计划中 |
 | 网站 | 计划中（VitePress） |
-| PDF / EPUB 导出 | 计划中 |
+| PDF 导出（`zh-CN`） | 已完成：168 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf` |
+| EPUB 导出 | 计划中 |
 
 ## 全书结构
 
@@ -60,6 +61,7 @@
 
 ```bash
 python scripts/build_book.py      # 合并为 build/zh-CN/full-book.md
+python scripts/build_pdf.py       # 生成 build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf（需 XeLaTeX + ctex）
 python scripts/check_content.py   # 检查结构
 ```
 

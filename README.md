@@ -15,7 +15,8 @@ An evidence-based popular-science book about why we age, which anti-aging method
 | English translation (`en`) | Planned |
 | Other languages | Planned |
 | Website | Planned (VitePress) |
-| PDF / EPUB export | Planned |
+| PDF export (`zh-CN`) | Done — 168 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`) |
+| EPUB export | Planned |
 
 ## About the book
 
@@ -73,6 +74,9 @@ All translations mirror the same file paths and chapter numbering, so the websit
 ```bash
 # Merge the Chinese chapters into one Markdown file
 python scripts/build_book.py           # -> build/zh-CN/full-book.md
+
+# Build the Chinese PDF (requires XeLaTeX with ctex)
+python scripts/build_pdf.py            # -> build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf
 
 # Validate chapter count and required sections
 python scripts/check_content.py

@@ -8,6 +8,7 @@
 - [x] 建立 `book.yaml` 元数据与 `README.md` / `README.zh-CN.md`。
 - [x] 建立 `build_book.py`（合并全书）与 `check_content.py`（结构校验）。
 - [x] 建立 GitHub 仓库：`liuweinan0575/the-science-of-longevity`。
+- [x] 中文版 PDF 初版编译（XeLaTeX + ctexbook，168 页，脚本 `scripts/build_pdf.py`）。
 
 ## 近期
 

@@ -11,11 +11,11 @@ An evidence-based popular-science book about why we age, which anti-aging method
 
 | Item | Status |
 |------|--------|
-| Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 5 appendices (~82,000 Chinese characters) |
+| Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 7 appendices (~90,000 Chinese characters) |
 | English translation (`en`) | Planned |
 | Other languages | Planned |
-| Website | **Built (static)** — `website/`: book reader pages + interactive globe/flat map; deploy to `gh-pages` |
-| PDF export (`zh-CN`) | Done — 172 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`; if locked by a viewer, the script writes `...-new.pdf`) |
+| Website | **Built (static)** — four entries: 阅读全书 (`read/`), 长寿地图 (`bluezones.html`), 自律一周 (`map.html`), 知识图谱 (`knowledge.html`); deploy to `gh-pages` |
+| PDF export (`zh-CN`) | Done — 193 pages (`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`; if locked by a viewer, the script writes `...-new.pdf`) |
 | EPUB export | Planned |
 
 ## About the book
@@ -80,6 +80,9 @@ python scripts/build_book.py           # -> build/zh-CN/full-book.md
 
 # Build the Chinese PDF (requires XeLaTeX with ctex)
 python scripts/build_pdf.py            # -> build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf
+
+# Regenerate the knowledge base JSON + Appendices F/G
+python scripts/build_knowledge.py
 
 # Generate the static website's book pages (requires markdown-it-py)
 python scripts/build_site.py           # -> website/read/*.html

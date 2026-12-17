@@ -8,11 +8,11 @@
 
 | 项目 | 状态 |
 |------|------|
-| 简体中文初稿（`zh-CN`） | **已完成**：导论 + 6 篇 52 章 + 结语 + 5 个附录，约 8.2 万汉字正文 |
+| 简体中文初稿（`zh-CN`） | **已完成**：导论 + 6 篇 52 章 + 结语 + 7 个附录，约 9 万汉字正文 |
 | 英文翻译（`en`） | 计划中 |
 | 其他语言 | 计划中 |
-| 网站 | **已完成静态版**：`website/`（全书阅读页 + 互动地球/平面地图）；`scripts/deploy_pages.py` 可推送到 `gh-pages` |
-| PDF 导出（`zh-CN`） | 已完成：172 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`（若被阅读器占用，脚本输出 `...-new.pdf`） |
+| 网站 | **已完成静态版**：四个入口——阅读全书 (`read/`)、长寿地图 (`bluezones.html`)、自律一周 (`map.html`)、知识图谱 (`knowledge.html`)；`scripts/deploy_pages.py` 可推送到 `gh-pages` |
+| PDF 导出（`zh-CN`） | 已完成：193 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`（若被阅读器占用，脚本输出 `...-new.pdf`） |
 | EPUB 导出 | 计划中 |
 
 ## 全书结构
@@ -24,7 +24,7 @@
 - **第四篇 不同年龄层的策略**（39–44 章）：20–35、35–50、50–65、65–80、80+ 及行动清单。
 - **第五篇 富人与普通人**（45–48 章）：富人的抗衰实践、金钱能买与不能买的东西、普通人的优先级、健康不平等。
 - **第六篇 全球长寿村**（49–52 章）：五大「蓝区」、共同特征、解释与争议、能否复制。
-- **结语 + 附录 A–E**：健康寿命自评表、分年龄段筛查参考、抗衰补剂与疗法证据速查表、参考文献与延伸阅读、自律的一周（含杭州四季案例）。
+- **结语 + 附录 A–G**：健康寿命自评表、分年龄段筛查参考、抗衰补剂与疗法证据速查表、参考文献与延伸阅读、自律的一周（含杭州四季案例）、研究论文专题（按主题与年份）、难懂概念与术语解释。
 
 完整目录见 [content/zh-CN/README.md](content/zh-CN/README.md)。
 
@@ -65,6 +65,7 @@
 ```bash
 python scripts/build_book.py      # 合并为 build/zh-CN/full-book.md
 python scripts/build_pdf.py       # 生成 build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf（需 XeLaTeX + ctex）
+python scripts/build_knowledge.py  # 生成 knowledge.json 与附录 F/G
 python scripts/build_site.py      # 生成 website/read/*.html 静态阅读页（需 markdown-it-py）
 python -m http.server 8000 --directory website   # 本地预览网站
 python scripts/deploy_pages.py    # 推送 website/ 到 gh-pages 分支

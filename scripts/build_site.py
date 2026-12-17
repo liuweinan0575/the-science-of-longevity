@@ -9,6 +9,7 @@ The output is plain static HTML that can be served by GitHub Pages.
 """
 from pathlib import Path
 import html
+import json
 import os
 import re
 
@@ -18,6 +19,19 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content" / "zh-CN"
 SITE = ROOT / "website"
 READ = SITE / "read"
+KNOWLEDGE_PATH = SITE / "data" / "knowledge.json"
+
+
+def load_knowledge():
+    if KNOWLEDGE_PATH.exists():
+        return json.loads(KNOWLEDGE_PATH.read_text(encoding="utf-8"))
+    return {"concepts": [], "categories": []}
+
+
+KNOWLEDGE = load_knowledge()
+CONCEPTS = KNOWLEDGE.get("concepts", [])
+CATEGORY_COLORS = {c["id"]: c.get("color", "#2f7d5b") for c in KNOWLEDGE.get("categories", [])}
+NAME_TO_CONCEPT = {c["name"]: c["id"] for c in CONCEPTS}
 
 PART_TITLES = {
     "part1-aging-mechanisms": ("第一篇", "衰老的机制：身体是如何一点点变老的"),
@@ -81,10 +95,23 @@ def short_label(title: str) -> str:
     return title
 
 
+def add_glossary_ids(rendered: str) -> str:
+    def repl(m):
+        inner = m.group(1)
+        text = re.sub(r"<[^>]+>", "", inner)
+        name = text.split("（")[0].strip()
+        cid = NAME_TO_CONCEPT.get(name)
+        if cid:
+            return f'<h3 id="term-{cid}">{inner}</h3>'
+        return m.group(0)
+    return re.sub(r"<h3>(.*?)</h3>", repl, rendered)
+
+
 def render_markdown(text: str) -> str:
     rendered = md.render(text)
     rendered = rendered.replace("<table>", '<div class="table-wrap"><table>')
     rendered = rendered.replace("</table>", "</table></div>")
+    rendered = add_glossary_ids(rendered)
     return rendered
 
 
@@ -113,6 +140,8 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
     css = rel_link(page, SITE / "assets" / "style.css")
     home = rel_link(page, SITE / "index.html")
     mapp = rel_link(page, SITE / "map.html")
+    knowledge = rel_link(page, SITE / "knowledge.html")
+    bluezones = rel_link(page, SITE / "bluezones.html")
     book = rel_link(page, READ / "index.html")
     def nav_cls(key):
         return ' class="active"' if active == key else ""
@@ -136,8 +165,10 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
       </a>
       <nav class="nav" aria-label="主导航">
         <a href="{home}">首页</a>
-        <a href="{mapp}">世界地图</a>
-        <a href="{book}"{nav_cls("read")}>全书</a>
+        <a href="{book}"{nav_cls("read")}>阅读全书</a>
+        <a href="{bluezones}">长寿地图</a>
+        <a href="{mapp}">自律一周</a>
+        <a href="{knowledge}">知识图谱</a>
         <a href="{home}#support">支持</a>
         <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a>
       </nav>
@@ -193,6 +224,29 @@ def build_chapter_page(items, idx: int) -> Path:
     it = items[idx]
     page = it["out"]
     body_html = render_markdown(it["text"])
+    if it["category"] == "part":
+        m = re.match(r"^(\d+)-", it["src"].stem)
+        if m:
+            ch = int(m.group(1))
+            related = [c for c in CONCEPTS if ch in c.get("chapters", [])]
+            if related:
+                kpath = rel_link(page, SITE / "knowledge.html")
+                chips = []
+                for c in related:
+                    color = CATEGORY_COLORS.get(c["category"], "#2f7d5b")
+                    chips.append(
+                        f'<a class="concept-chip" href="{kpath}#{c["id"]}" title="{html.escape(c["en"])}" '
+                        f'style="--chip-color:{color}"><span class="dot"></span>{html.escape(c["name"])}</a>'
+                    )
+                concept_box = (
+                    '<div class="concept-box">'
+                    '<div class="concept-box-head"><span>本章难点概念</span>'
+                    f'<a href="{kpath}">打开知识图谱 →</a></div>'
+                    '<div class="concept-box-chips">' + "".join(chips) + '</div>'
+                    '<p class="concept-box-hint">点击概念查看解释、相关概念及按年份排列的研究论文；完整词条见附录 G《难懂概念与术语解释》。</p>'
+                    '</div>'
+                )
+                body_html = body_html.replace("</h1>", "</h1>\n" + concept_box, 1)
     sidebar = build_sidebar(items, page)
     prev_it = items[idx - 1] if idx > 0 else None
     next_it = items[idx + 1] if idx < len(items) - 1 else None
@@ -266,11 +320,11 @@ def build_toc_page(items) -> Path:
       <p class="eyebrow">Read the book</p>
       <h1>长寿的科学</h1>
       <p class="subtitle">从衰老机制到抗衰实践</p>
-      <p class="lead">全书共 52 章、5 个附录。可以从导论开始按顺序阅读，也可以直接跳到感兴趣的章节；本页同时提供单页全文和互动世界地图的入口。</p>
+      <p class="lead">全书共 52 章、7 个附录。可以从导论开始按顺序阅读，也可以直接跳到感兴趣的章节；本页同时提供单页全文、长寿地图、自律一周地图和知识图谱的入口。</p>
       <div class="hero-actions">
         <a class="btn primary" href="{rel_link(page, intro['out'])}">从导论开始阅读</a>
         <a class="btn ghost" href="{rel_link(page, READ / 'full.html')}">单页全文</a>
-        <a class="btn ghost" href="{rel_link(page, SITE / 'map.html')}">世界地图</a>
+        <a class="btn ghost" href="{rel_link(page, SITE / 'bluezones.html')}">长寿地图</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'map.html')}">自律一周</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'knowledge.html')}">知识图谱</a>
       </div>
     </section>
     <section class="toc-block toc-intro">
@@ -307,7 +361,7 @@ def build_full_page(items):
     body = f"""  <main class="container book-full-page">
     <div class="full-toolbar">
       <a class="btn ghost" href="{rel_link(page, READ / 'index.html')}">← 返回全书目录</a>
-      <a class="btn ghost" href="{rel_link(page, SITE / 'map.html')}">世界地图</a>
+      <a class="btn ghost" href="{rel_link(page, SITE / 'bluezones.html')}">长寿地图</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'map.html')}">自律一周</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'knowledge.html')}">知识图谱</a>
     </div>
     <article class="prose">
 {content}

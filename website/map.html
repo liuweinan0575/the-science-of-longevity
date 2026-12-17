@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>世界长寿地图 — 长寿的科学</title>
-  <meta name="description" content="点击世界地图上的地区，查看当地的四季运动、饮食与断食建议。">
+  <title>自律一周：地区建议地图 — 长寿的科学</title>
+  <meta name="description" content="点击世界地图上的地区，查看当地一年四季的运动、饮食与断食建议，并结合附录 E 的「一周模板」安排自律的一周。">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -19,8 +19,10 @@
       </a>
       <nav class="nav" aria-label="主导航">
         <a href="index.html">首页</a>
-        <a href="map.html" class="active">世界地图</a>
-        <a href="read/index.html">全书</a>
+        <a href="read/index.html">阅读全书</a>
+        <a href="bluezones.html">长寿地图</a>
+        <a href="map.html" class="active">自律一周</a>
+        <a href="knowledge.html">知识图谱</a>
         <a href="index.html#support">支持</a>
         <a href="https://github.com/liuweinan0575/the-science-of-longevity" target="_blank" rel="noopener">GitHub</a>
       </nav>
@@ -30,9 +32,9 @@
   <main class="map-page">
     <div class="container">
       <header class="map-header">
-        <p class="eyebrow">World Longevity Map</p>
-        <h1>世界长寿地图</h1>
-        <p class="lead">拖动地球或切换平面地图，点击标记查看当地的四季调整建议。每个地区是一张「地区建议卡」，未来可以继续扩展更多城市、气候带和语言。</p>
+        <p class="eyebrow">Regional Weekly Guide</p>
+        <h1>自律一周：点击地图查看地区建议</h1>
+        <p class="lead">拖动地球或切换平面地图，点击标记查看不同地区一年四季的运动、饮食、断食与补水建议；再套进附录 E 的「一周模板」，就可以安排属于你的自律一周。</p>
       </header>
 
       <div id="region-chips" class="region-chips" aria-label="地区列表"></div>
@@ -57,7 +59,7 @@
         </aside>
       </div>
 
-      <p class="muted" style="font-size:12px;margin-top:16px">本页为网站原型；地区建议基于《长寿的科学》附录 E 的方法框架。提示：浏览器直接双击打开 HTML 可能因本地文件限制无法读取数据，请在仓库根目录运行 <code>python -m http.server 8000 --directory website</code> 后访问 <code>http://localhost:8000/map.html</code>。</p>
+      <p class="muted" style="font-size:12px;margin-top:16px">地区建议基于《长寿的科学》附录 E 的方法框架，并结合各地气候带做了简化调整。提示：浏览器直接双击打开 HTML 可能因本地文件限制无法读取数据，请在仓库根目录运行 <code>python -m http.server 8000 --directory website</code> 后访问。</p>
     </div>
   </main>
 

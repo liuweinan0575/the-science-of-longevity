@@ -48,6 +48,8 @@ appendices:
   - "appendices/C-evidence-cheatsheet.md"
   - "appendices/D-references-and-reading.md"
   - "appendices/E-a-week-of-self-discipline.md"
+  - "appendices/F-research-papers-by-topic.md"
+  - "appendices/G-glossary.md"
 
 website:
   framework: "VitePress"

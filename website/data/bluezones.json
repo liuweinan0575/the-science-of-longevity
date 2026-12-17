@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "title": "探索世界长寿地图 — 蓝区与长寿村",
+    "version": "0.1.0",
+    "updated": "2026-12-17",
+    "note": "蓝区（Blue Zones）是由观察性研究总结出的长寿地区；其数据与解释近年存在方法学争议（见第 51 章），请把这里当作探索长寿生活方式的入口，而不是「长寿保证」。"
+  },
+  "zones": [
+    {
+      "id": "okinawa",
+      "name": "冲绳",
+      "name_en": "Okinawa",
+      "country": "日本",
+      "coords": [127.68, 26.21],
+      "color": "#2f7d5b",
+      "tagline": "八分饱、植物性饮食与「模合」互助小组",
+      "description": "日本南部群岛，以百岁老人比例高、传统饮食清淡著称。传统饮食以红薯、蔬菜、豆腐、鱼和少量肉类为主，热量相对较低；当地有「腹八分目」的习惯——吃到八分饱就停，还有「模合」互助小组，人们互相支持、共同生活。",
+      "traits": ["八分饱（Hara Hachi Bu）", "以植物性食物为主", "模合（Moai）互助小组", "日常步行与园艺"],
+      "learn": ["吃到八分饱，不暴饮暴食", "多吃蔬菜、豆类和鱼类", "建立固定的互助小团体"],
+      "caveat": "随着西式快餐和久坐生活方式普及，年轻一代冲绳人的健康状况已不如从前，不宜把老一代的习惯当作现代冲绳的整体写照。",
+      "chapters": [
+        {"label": "第 49 章 长寿村地图", "path": "read/part6-blue-zones/49-map-of-longevity-villages.html"},
+        {"label": "第 50 章 长寿村的共同特征", "path": "read/part6-blue-zones/50-common-traits-of-longevity-villages.html"}
+      ]
+    },
+    {
+      "id": "sardinia",
+      "name": "撒丁岛",
+      "name_en": "Sardinia",
+      "country": "意大利",
+      "coords": [9.0, 40.0],
+      "color": "#c0843c",
+      "tagline": "山地日常活动、豆类全谷物与紧密社区",
+      "description": "地中海上的意大利岛屿，特别是努奥罗省的山村，以男性百岁老人比例高闻名。当地饮食以全谷物、蔬菜、豆类、绵羊奶酪、橄榄油和适量葡萄酒为主；居民终身保持较高的体力活动，家庭和社区关系紧密。",
+      "traits": ["山地步行与日常体力劳动", "全谷物、豆类、蔬菜", "绵羊奶酪与橄榄油", "紧密的家庭与社区"],
+      "learn": ["把活动融入日常：多走路、爬楼", "以豆类和全谷物为主食", "维持家庭与邻里往来"],
+      "caveat": "红酒不宜作为养生理由；长寿村的经验是观察性总结，不能简单归因于某一种食物。",
+      "chapters": [
+        {"label": "第 49 章 长寿村地图", "path": "read/part6-blue-zones/49-map-of-longevity-villages.html"},
+        {"label": "第 50 章 长寿村的共同特征", "path": "read/part6-blue-zones/50-common-traits-of-longevity-villages.html"}
+      ]
+    },
+    {
+      "id": "ikaria",
+      "name": "伊卡里亚岛",
+      "name_en": "Ikaria",
+      "country": "希腊",
+      "coords": [26.0, 37.6],
+      "color": "#2a8b98",
+      "tagline": "地中海饮食、慢节奏与活跃的社交生活",
+      "description": "爱琴海上的希腊小岛，居民的心血管病和痴呆发生率较低。饮食属于地中海饮食模式（蔬菜、豆类、橄榄油、鱼、香草、羊奶制品），生活节奏慢，午睡和散步常见，社交活跃。",
+      "traits": ["地中海饮食", "慢节奏与午睡", "活跃的社交生活", "步行与山坡活动"],
+      "learn": ["吃饭慢一点，吃到八分饱", "每天留出午休或放松的时间", "保持与朋友邻里的来往"],
+      "caveat": "不要把某一种「超级食物」当作长寿的全部；慢节奏、社会连接和日常活动同样重要。",
+      "chapters": [
+        {"label": "第 49 章 长寿村地图", "path": "read/part6-blue-zones/49-map-of-longevity-villages.html"},
+        {"label": "第 50 章 长寿村的共同特征", "path": "read/part6-blue-zones/50-common-traits-of-longevity-villages.html"}
+      ]
+    },
+    {
+      "id": "nicoya",
+      "name": "尼科亚半岛",
+      "name_en": "Nicoya",
+      "country": "哥斯达黎加",
+      "coords": [-85.45, 10.15],
+      "color": "#b65f2e",
+      "tagline": "玉米豆类、生活计划与日常体力活动",
+      "description": "位于中美洲哥斯达黎加，以百岁老人多著称。传统饮食以玉米、豆类、南瓜、蔬菜和水果为主；居民有「生命计划」（plan de vida）的观念——有明确的生活目标；体力活动贯穿日常，社会网络紧密。",
+      "traits": ["玉米与豆类为主食", "生命计划（Plan de Vida）", "日常体力活动", "紧密的社会网络"],
+      "learn": ["给生活定一个简单的目标", "多吃豆类、玉米和蔬菜", "多做日常体力活动"],
+      "caveat": "数据质量与年龄核验同样存在争议；把当地饮食与生活方式当作启发，而不是照搬。",
+      "chapters": [
+        {"label": "第 49 章 长寿村地图", "path": "read/part6-blue-zones/49-map-of-longevity-villages.html"},
+        {"label": "第 50 章 长寿村的共同特征", "path": "read/part6-blue-zones/50-common-traits-of-longevity-villages.html"}
+      ]
+    },
+    {
+      "id": "loma_linda",
+      "name": "洛马林达",
+      "name_en": "Loma Linda",
+      "country": "美国",
+      "coords": [-117.26, 34.05],
+      "color": "#7a6aa2",
+      "tagline": "素食为主、不吸烟不饮酒与信仰社群",
+      "description": "位于美国南加州，居民中有大量基督复临安息日会（Seventh-day Adventists）信徒。这个群体不吸烟、不饮酒，以素食为主，重视家庭和宗教生活；研究显示他们的寿命明显高于美国平均水平。",
+      "traits": ["以素食为主", "不吸烟、不饮酒", "家庭与信仰社群", "规律的饮食与生活习惯"],
+      "learn": ["多吃植物性食物", "戒烟限酒", "找到属于自己的社群与精神支撑"],
+      "caveat": "洛马林达的长寿优势与文化、宗教社群密切相关；它也不是一个「搬到那里就能长寿」的地方。",
+      "chapters": [
+        {"label": "第 49 章 长寿村地图", "path": "read/part6-blue-zones/49-map-of-longevity-villages.html"},
+        {"label": "第 50 章 长寿村的共同特征", "path": "read/part6-blue-zones/50-common-traits-of-longevity-villages.html"}
+      ]
+    }
+  ]
+}

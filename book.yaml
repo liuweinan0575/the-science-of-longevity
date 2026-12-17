@@ -1,0 +1,57 @@
+title:
+  en: "The Science of Longevity: From Aging Mechanisms to Anti-Aging Practice"
+  zh-CN: "长寿的科学：从衰老机制到抗衰实践"
+version: "0.1.0"
+status: "draft"
+created: "2026-12-17"
+default_language: "zh-CN"
+
+languages:
+  zh-CN:
+    name: "简体中文"
+    path: "content/zh-CN"
+    status: "complete-draft"
+  en:
+    name: "English"
+    path: "content/en"
+    status: "planned"
+    source: "zh-CN"
+
+structure:
+  front:
+    - "00-introduction.md"
+  parts:
+    - id: "part1"
+      path: "part1-aging-mechanisms"
+      chapters: 12
+    - id: "part2"
+      path: "part2-anti-aging-approaches"
+      chapters: 17
+    - id: "part3"
+      path: "part3-how-to-live-longer"
+      chapters: 9
+    - id: "part4"
+      path: "part4-age-specific-strategies"
+      chapters: 6
+    - id: "part5"
+      path: "part5-wealth-and-longevity"
+      chapters: 4
+    - id: "part6"
+      path: "part6-blue-zones"
+      chapters: 4
+  back:
+    - "90-conclusion.md"
+
+appendices:
+  - "appendices/A-healthspan-self-assessment.md"
+  - "appendices/B-screening-by-age.md"
+  - "appendices/C-evidence-cheatsheet.md"
+  - "appendices/D-references-and-reading.md"
+
+website:
+  framework: "VitePress"
+  path: "website"
+  status: "planned"
+
+outputs:
+  full_book: "build/zh-CN/full-book.md"

@@ -1,0 +1,32 @@
+# 路线图（Roadmap）
+
+## 已完成
+
+- [x] 完成中文初稿：导论 + 6 篇 52 章 + 结语 + 4 个附录，约 8 万汉字正文。
+- [x] 建立仓库结构：`content/<lang>/` 多语言目录、`scripts/`、`docs/`、`assets/`、`website/`。
+- [x] 章节文件改为稳定的英文 slug 路径，并按篇分目录。
+- [x] 建立 `book.yaml` 元数据与 `README.md` / `README.zh-CN.md`。
+- [x] 建立 `build_book.py`（合并全书）与 `check_content.py`（结构校验）。
+- [x] 建立 GitHub 仓库：`liuweinan0575/the-science-of-longevity`。
+
+## 近期
+
+- [ ] 通读校对中文初稿（事实、引用、错别字、格式统一）。
+- [ ] 选取许可证（如 CC BY-NC-SA 4.0 用于正文，MIT 用于脚本）。
+- [ ] 制作封面与基础插图（`assets/cover/`、`assets/images/`）。
+- [ ] 建立网站 MVP：VitePress + 中文版 + 侧边栏/搜索。
+- [ ] 配置 GitHub Pages / Cloudflare Pages 部署。
+
+## 中期
+
+- [ ] 英文版翻译：先导论 + 第一篇，再逐步推进全部 52 章。
+- [ ] 其他语言版本（按需求逐个增加）。
+- [ ] 网站多语言切换与翻译状态展示。
+- [ ] 电子书导出：HTML / PDF / EPUB。
+- [ ] 章节内图片、表格和交互元素完善。
+
+## 长期
+
+- [ ] 公开仓库与网站，接受读者反馈。
+- [ ] 定期更新研究进展（特别是抗衰临床试验与监管变化）。
+- [ ] 建立版本号与 changelog 机制。

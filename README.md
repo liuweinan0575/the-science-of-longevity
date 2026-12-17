@@ -1,0 +1,87 @@
+# The Science of Longevity
+
+**From Aging Mechanisms to Anti-Aging Practice**
+
+An evidence-based popular-science book about why we age, which anti-aging methods are supported by evidence, and how to live longer and healthier.
+
+> 中文书名：《长寿的科学：从衰老机制到抗衰实践》
+> 中文版说明见 [README.zh-CN.md](README.zh-CN.md)
+
+## Status
+
+| Item | Status |
+|------|--------|
+| Chinese draft (`zh-CN`) | **Complete** — introduction + 6 parts / 52 chapters + conclusion + 4 appendices (~80,000 Chinese characters) |
+| English translation (`en`) | Planned |
+| Other languages | Planned |
+| Website | Planned (VitePress) |
+| PDF / EPUB export | Planned |
+
+## About the book
+
+The book is organized around five questions:
+
+1. **Why do we age?** — Part I: the hallmarks of aging, from DNA damage and telomeres to mitochondria, cellular senescence, inflammation, stem cells, the gut microbiome and the brain.
+2. **Which anti-aging methods have evidence?** — Part II: caloric restriction and intermittent fasting, keto and protein restriction, rapamycin, metformin, NAD+ precursors, senolytics, hormones, supplements, exercise, sleep, cold/heat/light/oxygen therapies, dietary patterns, skin aging, the gut microbiome and frontier technologies.
+3. **How can we live longer and healthier?** — Part III: healthspan first, modifiable risk factors, prescriptions for exercise, diet, sleep, psychology and social connection, screening and vaccines, chronic-disease management and social conditions.
+4. **What matters at different ages?** — Part IV: 20–35, 35–50, 50–65, 65–80 and 80+.
+5. **What can we learn from the rich, ordinary people and Blue Zones?** — Parts V–VI: inequality in longevity, what money can and cannot buy, and the world's longevity villages.
+
+Every chapter ends with **Key Points** and **References**. Evidence levels (A–E) are used throughout. The book is written for general readers and **does not constitute medical advice**.
+
+## Repository structure
+
+```text
+.
+├── README.md                  # English overview (this file)
+├── README.zh-CN.md            # Chinese overview
+├── book.yaml                  # Book metadata and language status
+├── content/
+│   ├── zh-CN/                 # Simplified Chinese content (complete draft)
+│   │   ├── README.md          # Chinese table of contents with links
+│   │   ├── 00-introduction.md
+│   │   ├── part1-aging-mechanisms/
+│   │   ├── part2-anti-aging-approaches/
+│   │   ├── part3-how-to-live-longer/
+│   │   ├── part4-age-specific-strategies/
+│   │   ├── part5-wealth-and-longevity/
+│   │   ├── part6-blue-zones/
+│   │   ├── 90-conclusion.md
+│   │   └── appendices/
+│   └── en/                    # English translation (planned, mirrors zh-CN)
+├── website/                   # Website plan and future site source
+├── scripts/
+│   ├── build_book.py          # Merge a language into build/<lang>/full-book.md
+│   └── check_content.py       # Validate chapter structure and numbering
+├── assets/                    # Covers, images, fonts
+├── docs/                      # Architecture, translation guide, roadmap
+└── .github/workflows/         # CI: validate content
+```
+
+## Languages
+
+| Language | Status | Path |
+|----------|--------|------|
+| 简体中文 (`zh-CN`) | Complete draft | [`content/zh-CN/`](content/zh-CN/) |
+| English (`en`) | Planned | [`content/en/`](content/en/) |
+| Other languages | Planned | `content/<lang>/` |
+
+All translations mirror the same file paths and chapter numbering, so the website and build scripts can work across languages without special cases. See [docs/translation-guide.md](docs/translation-guide.md).
+
+## Build
+
+```bash
+# Merge the Chinese chapters into one Markdown file
+python scripts/build_book.py           # -> build/zh-CN/full-book.md
+
+# Validate chapter count and required sections
+python scripts/check_content.py
+```
+
+## Roadmap
+
+See [docs/roadmap.md](docs/roadmap.md), [docs/architecture.md](docs/architecture.md) and [website/README.md](website/README.md).
+
+## License
+
+TBD. Until a license is selected, all rights reserved.

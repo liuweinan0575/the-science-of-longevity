@@ -84,6 +84,14 @@ python scripts/check_content.py   # 检查结构
 - 网站：见 [website/README.md](website/README.md) 与 [docs/architecture.md](docs/architecture.md)。
 - 路线图：见 [docs/roadmap.md](docs/roadmap.md)。
 
+## 赞助
+
+本书与网站免费开放。如果它对你有帮助，欢迎通过微信支付或支付宝扫码支持作者，用于后续的多语言翻译、网站维护与内容更新。赞助不附带任何权益承诺，也不影响内容的独立性与证据标准。谢谢！
+
+| 微信支付 | 支付宝 |
+| :---: | :---: |
+| <img src="website/assets/sponsor/weixin_pay.jpg" alt="微信支付" width="200"> | <img src="website/assets/sponsor/alipay.jpg" alt="支付宝" width="200"> |
+
 ## 许可
 
 待定；在选定许可证之前，保留所有权利。

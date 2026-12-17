@@ -138,6 +138,7 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
         <a href="{home}">首页</a>
         <a href="{mapp}">世界地图</a>
         <a href="{book}"{nav_cls("read")}>全书</a>
+        <a href="{home}#support">支持</a>
         <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
@@ -148,7 +149,7 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
   <footer class="site-footer">
     <div class="container footer-inner">
       <p>长寿的科学：从衰老机制到抗衰实践 · 初稿</p>
-      <p class="muted">本书为科普读物，不构成医疗建议。</p>
+      <p class="muted">本书为科普读物，不构成医疗建议。 · <a href="{home}#support">支持这本书</a></p>
     </div>
   </footer>
 </body>

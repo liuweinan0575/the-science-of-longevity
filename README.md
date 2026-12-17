@@ -98,6 +98,14 @@ python scripts/check_content.py
 
 See [docs/roadmap.md](docs/roadmap.md), [docs/architecture.md](docs/architecture.md) and [website/README.md](website/README.md).
 
+## Sponsor / 赞助
+
+This book and its website are free and open. If they are useful to you, you are welcome to support the ongoing work — multilingual translations, website maintenance, and content updates — via WeChat Pay or Alipay. Sponsorship comes with no promise of benefits and does not affect the independence of the content or its evidence standards. Thank you!
+
+| 微信支付 | 支付宝 |
+| :---: | :---: |
+| <img src="website/assets/sponsor/weixin_pay.jpg" alt="微信支付" width="200"> | <img src="website/assets/sponsor/alipay.jpg" alt="支付宝" width="200"> |
+
 ## License
 
 TBD. Until a license is selected, all rights reserved.

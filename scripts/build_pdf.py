@@ -244,6 +244,9 @@ def part_page(num: str, title: str) -> str:
 
 def collect_files() -> list[Path]:
     files = []
+    preface = CONTENT / "00-preface.md"
+    if preface.exists():
+        files.append(preface)
     intro = CONTENT / "00-introduction.md"
     if intro.exists():
         files.append(intro)

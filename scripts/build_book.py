@@ -19,6 +19,9 @@ TITLES = {
 
 def collect_files(lang_dir: Path):
     files = []
+    preface = lang_dir / "00-preface.md"
+    if preface.exists():
+        files.append(preface)
     intro = lang_dir / "00-introduction.md"
     if intro.exists():
         files.append(intro)

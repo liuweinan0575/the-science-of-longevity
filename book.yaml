@@ -19,6 +19,7 @@ languages:
 
 structure:
   front:
+    - "00-preface.md"
     - "00-introduction.md"
   parts:
     - id: "part1"

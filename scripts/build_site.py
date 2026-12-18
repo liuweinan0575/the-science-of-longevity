@@ -53,6 +53,9 @@ def rel_link(from_file: Path, to_file: Path) -> str:
 
 def collect_files():
     files = []
+    preface = CONTENT / "00-preface.md"
+    if preface.exists():
+        files.append(preface)
     intro = CONTENT / "00-introduction.md"
     if intro.exists():
         files.append(intro)
@@ -76,6 +79,8 @@ def h1_of(text: str) -> str:
 
 def out_path_for(src: Path) -> Path:
     rel = src.relative_to(CONTENT)
+    if rel.as_posix() == "00-preface.md":
+        return READ / "00-preface.html"
     if rel.as_posix() == "00-introduction.md":
         return READ / "00-introduction.html"
     if rel.as_posix() == "90-conclusion.md":
@@ -128,6 +133,7 @@ def build_items():
             "out": out_path_for(f),
             "part": rel.parts[0] if rel.parts[0] in PART_TITLES else None,
             "category": ("part" if rel.parts[0] in PART_TITLES
+                         else "preface" if rel.as_posix() == "00-preface.md"
                          else "intro" if rel.as_posix() == "00-introduction.md"
                          else "conclusion" if rel.as_posix() == "90-conclusion.md"
                          else "appendix"),
@@ -195,11 +201,12 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
 def build_sidebar(items, current_out: Path) -> str:
     out = ['<nav class="book-toc" aria-label="全书目录">']
     out.append(f'<a class="toc-home" href="{rel_link(current_out, READ / "index.html")}">全书目录</a>')
-    for it in items:
-        if it["category"] == "intro":
-            cls = "toc-item" + (" active" if it["out"] == current_out else "")
-            out.append(f'<a class="{cls}" href="{rel_link(current_out, it["out"])}">{html.escape(it["label"])}</a>')
-            break
+    for cat in ("preface", "intro"):
+        for it in items:
+            if it["category"] == cat:
+                cls = "toc-item" + (" active" if it["out"] == current_out else "")
+                out.append(f'<a class="{cls}" href="{rel_link(current_out, it["out"])}">{html.escape(it["label"])}</a>')
+                break
     for part_id, (num, ptitle) in PART_TITLES.items():
         out.append(f'<div class="part-label" title="{html.escape(ptitle)}">{html.escape(num)} · {html.escape(ptitle.split("：")[0])}</div>')
         out.append("<ul>")
@@ -293,6 +300,7 @@ def build_chapter_page(items, idx: int) -> Path:
 def build_toc_page(items) -> Path:
     page = READ / "index.html"
     intro = next(it for it in items if it["category"] == "intro")
+    preface = next((it for it in items if it["category"] == "preface"), None)
 
     def part_block(part_id):
         num, ptitle = PART_TITLES[part_id]
@@ -319,19 +327,29 @@ def build_toc_page(items) -> Path:
     )
     conclusion = next(it for it in items if it["category"] == "conclusion")
 
+    preface_block = ""
+    if preface:
+        preface_block = f"""    <section class="toc-block toc-intro">
+      <h2>序</h2>
+      <div class="toc-chapters">
+        <a href="{rel_link(page, preface['out'])}">{html.escape(preface['title'])}</a>
+      </div>
+    </section>
+"""
+
     body = f"""  <main class="container read-home">
     <section class="read-hero">
       <p class="eyebrow">Read the book</p>
       <h1>长寿的科学</h1>
       <p class="subtitle">从衰老机制到抗衰实践</p>
-      <p class="lead">全书共 52 章、8 个附录。可以从导论开始按顺序阅读，也可以直接跳到感兴趣的章节；本页同时提供单页全文、长寿地图、自律一周地图和知识图谱的入口。</p>
+      <p class="lead">全书共 52 章、8 个附录。可以从序言或导论开始按顺序阅读，也可以直接跳到感兴趣的章节；本页同时提供单页全文、长寿地图、自律一周地图和知识图谱的入口。</p>
       <div class="hero-actions">
-        <a class="btn primary" href="{rel_link(page, intro['out'])}">从导论开始阅读</a>
+        <a class="btn primary" href="{rel_link(page, (preface or intro)['out'])}">从序言开始阅读</a>
         <a class="btn ghost" href="{rel_link(page, READ / 'full.html')}">单页全文</a>
         <a class="btn ghost" href="{rel_link(page, SITE / 'bluezones.html')}">长寿地图</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'map.html')}">自律一周</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'knowledge.html')}">知识图谱</a>
       </div>
     </section>
-    <section class="toc-block toc-intro">
+{preface_block}    <section class="toc-block toc-intro">
       <h2>导论</h2>
       <div class="toc-chapters">
         <a href="{rel_link(page, intro['out'])}">{html.escape(intro['title'])}</a>

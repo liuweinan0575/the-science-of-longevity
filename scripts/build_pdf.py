@@ -56,7 +56,7 @@ def escape(text: str) -> str:
     return "".join(CHAR_MAP.get(ch, ch) for ch in text)
 
 
-TOKEN_RE = re.compile(r"(\*\*.+?\*\*|\*[^*\n]+?\*)")
+TOKEN_RE = re.compile(r"(\*\*.+?\*\*|\*[^*\n]+?\*|https?://[^\s，。；、）)]+)")
 
 
 def inline(text: str) -> str:
@@ -70,6 +70,8 @@ def inline(text: str) -> str:
             out.append(r"\textbf{" + inline(part[2:-2]) + "}")
         elif part.startswith("*") and part.endswith("*") and len(part) >= 2:
             out.append(r"\emph{" + inline(part[1:-1]) + "}")
+        elif part.startswith("http://") or part.startswith("https://"):
+            out.append(r"\url{" + part + "}")
         else:
             out.append(escape(part))
     return "".join(out)
@@ -166,9 +168,26 @@ def convert_table(rows: list[str]) -> str:
     return "\n".join(lines)
 
 
+def convert_image(alt: str, src: str) -> str:
+    img = ROOT / src
+    if not img.exists():
+        return inline(alt)
+    path = str(img).replace("\\", "/")
+    return "\n".join([
+        r"\begin{center}",
+        r"\vspace{0.3em}",
+        r"\includegraphics[width=0.94\linewidth,keepaspectratio]{" + path + "}",
+        r"\par\vspace{0.25em}",
+        r"{\small\color{headgray} " + inline(alt) + "}",
+        r"\vspace{0.4em}",
+        r"\end{center}",
+    ])
+
+
 def is_block_start(line: str) -> bool:
     return (line.startswith("# ") or line.startswith("## ") or line.startswith("### ")
             or line.startswith("- ") or line.startswith("|")
+            or line.startswith("![")
             or bool(re.match(r"^\d+\.\s", line)))
 
 
@@ -192,6 +211,11 @@ def convert_markdown(md: str) -> str:
             continue
         if line.startswith("### "):
             out.append(convert_h3(line[4:].strip()))
+            i += 1
+            continue
+        m_img = re.match(r"^!\[(.*?)\]\((.*?)\)$", line)
+        if m_img:
+            out.append(convert_image(m_img.group(1), m_img.group(2)))
             i += 1
             continue
         if line.startswith("|"):
@@ -270,6 +294,7 @@ PREAMBLE = r"""\documentclass[UTF8, a4paper, 11pt, oneside, openany, fontset=win
 \setmainfont{Times New Roman}
 \setsansfont{Arial}
 
+\usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{longtable}
 \usepackage{array}
@@ -278,6 +303,7 @@ PREAMBLE = r"""\documentclass[UTF8, a4paper, 11pt, oneside, openany, fontset=win
 \usepackage{amssymb}
 \usepackage{fancyhdr}
 \usepackage[hidelinks, bookmarksnumbered, bookmarksopen, bookmarksopenlevel=0]{hyperref}
+\usepackage{xurl}
 
 \definecolor{headgray}{gray}{0.42}
 
@@ -303,7 +329,7 @@ PREAMBLE = r"""\documentclass[UTF8, a4paper, 11pt, oneside, openany, fontset=win
   },
 }
 
-\setcounter{tocdepth}{0}
+\setcounter{tocdepth}{1}
 \setlength{\parindent}{2em}
 \setlength{\parskip}{0.25em}
 \linespread{1.32}
@@ -360,7 +386,7 @@ PREAMBLE = r"""\documentclass[UTF8, a4paper, 11pt, oneside, openany, fontset=win
     {\heiti\zihao{3} 从衰老机制到抗衰实践}\\[3.2em]
     {\large\itshape The Science of Longevity}\\[0.4em]
     {\large\itshape From Aging Mechanisms to Anti-Aging Practice}\\[5.5em]
-    {\large 初稿}\\[0.5em]
+    {\large Handbook v0.2（精修版）}\\[0.5em]
     {\large 2026 年 12 月}
   \end{center}
   \vfill
@@ -368,6 +394,21 @@ PREAMBLE = r"""\documentclass[UTF8, a4paper, 11pt, oneside, openany, fontset=win
     {\small\color{headgray} 本书为科普读物，不构成医疗建议。}
   \end{center}
 \end{titlepage}
+
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{flushleft}
+{\heiti\zihao{4} 版权与版本信息}\\[0.9em]
+{\small
+《长寿的科学：从衰老机制到抗衰实践》\\
+Handbook v0.2（精修版）· 2026 年 12 月\\
+配套网站：\url{https://liuweinan0575.github.io/the-science-of-longevity/}\\[0.9em]
+版本记录见仓库 CHANGELOG.md，引用信息见 CITATION.cff。\\
+本书为科普读物，不构成医疗建议。\\
+版权归作者所有；许可协议待定，详见仓库 README。}
+\end{flushleft}
+\vspace*{\fill}
+\clearpage
 
 \tableofcontents
 

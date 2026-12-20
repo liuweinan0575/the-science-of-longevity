@@ -1,38 +1,42 @@
 # 路线图（Roadmap）
 
-## 已完成
+> 当前版本：**Handbook v0.2（精修版）**，2026-12-20。版本变化见 [CHANGELOG.md](../CHANGELOG.md)。
 
-- [x] 完成中文初稿：导论 + 6 篇 52 章 + 结语 + 5 个附录，约 8.2 万汉字正文。
-- [x] 新增附录 E「自律的一周」（含年龄、季节调整与杭州案例）。
-- [x] 网站原型 v0.1：首页 + 互动世界地图/地球（14 个地区，含杭州四季案例与地区建议卡）。
-- [x] 建立仓库结构：`content/<lang>/` 多语言目录、`scripts/`、`docs/`、`assets/`、`website/`。
-- [x] 章节文件改为稳定的英文 slug 路径，并按篇分目录。
-- [x] 建立 `book.yaml` 元数据与 `README.md` / `README.zh-CN.md`。
-- [x] 建立 `build_book.py`（合并全书）与 `check_content.py`（结构校验）。
-- [x] 建立 GitHub 仓库：`liuweinan0575/the-science-of-longevity`。
-- [x] 中文版 PDF 初版编译（XeLaTeX + ctexbook，206 页，脚本 `scripts/build_pdf.py`）。
-- [x] 静态网站完成：`website/` 首页 + `read/` 全书阅读页（59 页 + 目录 + 单页全文）+ 互动世界地图/地球；`scripts/build_site.py` + `scripts/deploy_pages.py`。
-- [x] 新增附录 F「研究论文专题」（12 主题、81 篇论文）与附录 G「难懂概念与术语解释」（71 个概念）。
-- [x] 网站知识图谱页 `website/knowledge.html`：概念点线图 + 按年份展开论文 + 章节页「本章难点概念」链接。
+## 已完成（截至 Handbook v0.2）
 
-## 近期
+- [x] 中文版结构：序 + 导论 + 6 篇 52 章 + 结语 + 8 个附录（A–H），约 12 万汉字。
+- [x] 导论新增「如何使用这本手册」；附录 D「自律的一周」含年龄、季节调整与杭州案例。
+- [x] 统一章末体例：每章含「本章要点」「常见误区」「行动清单」「参考文献与延伸阅读」。
+- [x] 扩充 19 个偏短章节，平均每章汉字数由约 1465 提升至约 1940。
+- [x] 参考文献按第一作者排序；253 条文献经 Crossref 核对补充 DOI。
+- [x] 12 幅核心概念图（`assets/images/fig-*.png`，由 `scripts/make_figures.py` 生成）。
+- [x] 仓库结构：`content/<lang>/` 多语言目录、`scripts/`、`docs/`、`assets/`、`website/`；章节使用英文 slug 路径。
+- [x] 元数据与版本：`book.yaml`、`CHANGELOG.md`、`CITATION.cff`、`docs/handbook-style-guide.md`。
+- [x] 构建脚本：`build_book.py`、`check_content.py`、`build_pdf.py`、`build_site.py`、`build_search.py`、`build_epub.py`、`build_plan.py`、`audit_handbook.py`。
+- [x] 静态网站：双版本入口（Handbook / Masterpiece）、`read/` 全书阅读、`masterpiece/` 第一卷在线阅读（10 章，Python 自动生成）、全文搜索、长寿地图、自律一周、知识图谱、一生、写作计划；GitHub Pages 已上线：https://liuweinan0575.github.io/the-science-of-longevity/
+- [x] 网站支持 PDF / EPUB 下载与「Handbook v0.2」版本标识；移动端导航优化。
+- [x] PDF：266 页（XeLaTeX + ctexbook），含版权与版本页、小节级目录、插图；0 错误、0 overfull、0 缺字。
+- [x] EPUB 3：`build/epub/The-Science-of-Longevity-zh-CN.epub`（63 个文档）。
+- [x] 网站知识库：附录 E（12 主题、81 篇论文）、附录 F（71 个概念）、附录 G（一生），章节页自动链接难点概念。
 
-- [ ] 通读校对中文初稿（事实、引用、错别字、格式统一）。
-- [ ] 选取许可证（如 CC BY-NC-SA 4.0 用于正文，MIT 用于脚本）。
-- [ ] 制作封面与基础插图（`assets/cover/`、`assets/images/`）。
-- [x] 启用 GitHub Pages：仓库已设为公开，`gh-pages` 分支已部署，线上地址 https://liuweinan0575.github.io/the-science-of-longevity/
-- [ ] 网站全文搜索、更多地区数据、语言切换。
+## 下一步（P2：接近 Masterpiece）
+
+- [x] 建立 Masterpiece「知识单元表」：概念 → 对应章节 → 关键论文 → 图表 → 扩写方向 → 分卷（`docs/masterpiece-plan.md`，26 个知识单元示例）。
+- [x] 确定 Masterpiece 的定位、读者、卷册结构与发布形式（建议 7 卷，见 `docs/masterpiece-plan.md`）。
+- [x] 试点卷《细胞衰老：从「僵尸细胞」到 Senolytics》完成 10 章初稿（约 3 万汉字；第一章为 6,000 字样章，PDF 样张 13 页），目录与正文在 `masterpiece/vol1-cell-senescence/`。
+- [x] 制定 Handbook 与 Masterpiece 的差异规范（深度、叙事、证据、图表、审校、版式；见 `docs/masterpiece-plan.md` 第 1 节）。
+- [ ] 建立共享资料库、引用库与知识图谱，实现 Handbook ↔ Masterpiece 双向关联。
 
 ## 中期
 
-- [ ] 英文版翻译：先导论 + 第一篇，再逐步推进全部 52 章。
+- [ ] 英文版翻译：先序言 + 导论 + 第一篇，再逐步推进其余章节。
 - [ ] 其他语言版本（按需求逐个增加）。
 - [ ] 网站多语言切换与翻译状态展示。
-- [ ] 电子书导出：HTML / PDF / EPUB。
-- [ ] 章节内图片、表格和交互元素完善。
+- [ ] 补充表题与图目录（PDF 的图表索引）；视需要增加交互式图表。
+- [ ] 根据专家审读和读者反馈继续修订 Handbook v0.3。
 
 ## 长期
 
-- [ ] 公开仓库与网站，接受读者反馈。
-- [ ] 定期更新研究进展（特别是抗衰临床试验与监管变化）。
-- [ ] 建立版本号与 changelog 机制。
+- [ ] 定期更新研究进展（特别是抗衰老临床试验与监管变化）。
+- [ ] 接受公开反馈，维护勘误表与版本日志。
+- [ ] 确定正文与代码的开放许可协议（当前：保留所有权利，待作者决定）。

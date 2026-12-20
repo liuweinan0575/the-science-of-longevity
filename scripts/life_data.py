@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Data for Appendix H and website/life.html: life from cell to human.
+"""Data for Appendix G and website/life.html: life from cell to human.
 
 Representative subjects:
 - cell: ordinary somatic cell (fibroblast as example)

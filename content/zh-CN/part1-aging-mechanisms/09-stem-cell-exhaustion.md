@@ -43,6 +43,18 @@
 
 对后者，目前的证据非常有限：没有可靠的随机对照试验证明输注干细胞能延长健康寿命；存在感染、免疫排斥、异常增殖甚至肿瘤的潜在风险；不同机构的细胞来源、制备质量和剂量也缺乏统一标准。干细胞治疗与第 28 章要讲的重编程技术是两回事，后者还在实验室和早期临床阶段。对普通人来说，最实际的建议是：不要把干细胞输注当作抗衰手段，参与相关临床试验要确认其合规性和伦理审查。
 
+## 常见误区
+
+- **误区：打干细胞针可以「补充干细胞」、实现抗衰。** 事实：干细胞输注抗衰缺乏人体证据，并有感染、免疫排斥等风险。
+- **误区：禁食越久越能激活干细胞。** 事实：适度运动和充足睡眠更重要，极端禁食反而有害。
+- **误区：干细胞耗竭只是老年人的问题。** 事实：DNA 损伤、炎症和微环境变化从年轻时就开始累积。
+
+## 行动清单
+
+- [ ] 规律运动、充足睡眠、避免烟酒，保护干细胞的微环境。
+- [ ] 不轻信干细胞抗衰广告；确有疾病适应证的干细胞治疗应走正规临床路径。
+- [ ] 如正在使用可能影响骨髓的药物，按医嘱监测血常规。
+
 ## 本章要点
 
 - 成体干细胞负责组织的日常更新和损伤修复，其功能依赖干细胞的微环境。
@@ -50,10 +62,9 @@
 - 干细胞耗竭由内在损伤和外在微环境（炎症、信号改变）共同造成。
 - 运动、适度禁食、睡眠和避免烟酒有助于保护干细胞；干细胞输注抗衰老缺乏证据且有风险。
 
-## 参考文献
-
-- Brunet, A., & Rando, T. A. (2023). Ageing and rejuvenation of tissue stem cells and their niches. *Nature Reviews Molecular Cell Biology*, 24(1), 45–62.
-- Cheng, C.-W., Adams, G. B., Perin, L., et al. (2014). Prolonged fasting reduces IGF-1/PKA to promote hematopoietic-stem-cell-based regeneration and reverse immunosuppression. *Cell Stem Cell*, 14(6), 810–823.
-- Ermolaeva, M., Neri, F., Ori, A., & Rudolph, K. L. (2018). Cellular and epigenetic drivers of stem cell ageing. *Nature Reviews Molecular Cell Biology*, 19(9), 594–610.
-- Goodell, M. A., & Rando, T. A. (2015). Stem cells and healthy aging. *Science*, 350(6265), 1199–1204.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+## 参考文献与延伸阅读
+- Brunet, A., & Rando, T. A. (2023). Ageing and rejuvenation of tissue stem cells and their niches. *Nature Reviews Molecular Cell Biology*, 24(1), 45–62. https://doi.org/10.1038/s41580-022-00510-w
+- Cheng, C.-W., Adams, G. B., Perin, L., et al. (2014). Prolonged fasting reduces IGF-1/PKA to promote hematopoietic-stem-cell-based regeneration and reverse immunosuppression. *Cell Stem Cell*, 14(6), 810–823. https://doi.org/10.1016/j.stem.2014.04.014
+- Ermolaeva, M., Neri, F., Ori, A., & Rudolph, K. L. (2018). Cellular and epigenetic drivers of stem cell ageing. *Nature Reviews Molecular Cell Biology*, 19(9), 594–610. https://doi.org/10.1038/s41580-018-0020-3
+- Goodell, M. A., & Rando, T. A. (2015). Stem cells and healthy aging. *Science*, 350(6265), 1199–1204. https://doi.org/10.1126/science.aab3388
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001

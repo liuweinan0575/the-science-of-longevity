@@ -15,6 +15,7 @@
 
 还要注意**终点指标**：血液里的某个指标下降，不等于人更健康、活得更久。许多抗衰产品用「抗氧化能力」「端粒长度」「NAD+ 水平」等替代指标作为卖点，但这些指标与寿命的关系并不直接。
 
+![图 29-1 证据等级与常见研究类型](assets/images/fig-6-1-evidence-ladder.png)
 ## 29.2 相关不等于因果
 
 观察性研究经常发现「A 与 B 相关」，但这可能是第三因素造成的，比如：
@@ -72,6 +73,18 @@
 
 遇到健康问题，最可靠的依然是与医生或营养师讨论。网络信息可以作为了解知识的起点，但不能替代个体化的医疗建议。
 
+## 常见误区
+
+- **误区：动物实验成功就等于对人类有效。** 事实：物种差异很大，必须经过人体随机对照试验。
+- **误区：观察性研究显示「相关」就说明因果。** 事实：健康用户偏倚、反向因果和混杂因素都可能造成虚假关联。
+- **误区：媒体说「风险降低 20%」就意味着个人获益很大。** 事实：还要看绝对风险、研究人群和终点指标。
+
+## 行动清单
+
+- [ ] 读研究先看：研究类型、样本量、人群、终点、资助方和是否被重复。
+- [ ] 遇到「诺贝尔奖」「纯天然」「无副作用」「排毒」等话术时提高警惕。
+- [ ] 使用可靠信息来源，必要时咨询医生或药师。
+
 ## 本章要点
 
 - 证据等级从基础研究、观察性研究、随机对照试验到系统综述逐渐增强，但要结合样本量、设计、终点指标和重复性来判断。
@@ -79,9 +92,8 @@
 - 媒体常把动物实验说成人体结论、把相对风险说成绝对收益；看论文要看方法、样本、资助和风险。
 - 遇到「诺贝尔奖」「纯天然」「无副作用」「排毒」、名人案例和限时促销要保持警惕；用八个问题和可靠信息来源帮助判断。
 
-## 参考文献
-
-- Button, K. S., Ioannidis, J. P. A., Mokrysz, C., et al. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. *Nature Reviews Neuroscience*, 14(5), 365–376.
-- Ioannidis, J. P. A. (2005). Why most published research findings are false. *PLoS Medicine*, 2(8), e124.
-- Ioannidis, J. P. A. (2005). Contradicted and initially stronger effects in highly cited clinical research. *JAMA*, 294(2), 218–228.
-- Sumner, P., Vivian-Griffiths, S., Boivin, J., et al. (2014). The association between exaggeration in health related science news and academic press releases: Retrospective observational study. *BMJ*, 349, g7015.
+## 参考文献与延伸阅读
+- Button, K. S., Ioannidis, J. P. A., Mokrysz, C., et al. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. *Nature Reviews Neuroscience*, 14(5), 365–376. https://doi.org/10.1038/nrn3475
+- Ioannidis, J. P. A. (2005). Contradicted and initially stronger effects in highly cited clinical research. *JAMA*, 294(2), 218–228. https://doi.org/10.1001/jama.294.2.218
+- Ioannidis, J. P. A. (2005). Why most published research findings are false. *PLoS Medicine*, 2(8), e124. https://doi.org/10.1371/journal.pmed.0020124
+- Sumner, P., Vivian-Griffiths, S., Boivin, J., et al. (2014). The association between exaggeration in health related science news and academic press releases: Retrospective observational study. *BMJ*, 349, g7015. https://doi.org/10.1136/bmj.g7015

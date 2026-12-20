@@ -1,8 +1,8 @@
 title:
   en: "The Science of Longevity: From Aging Mechanisms to Anti-Aging Practice"
   zh-CN: "长寿的科学：从衰老机制到抗衰实践"
-version: "0.1.0"
-status: "draft"
+version: "0.2.0"
+status: "handbook-v0.2"
 created: "2026-12-17"
 default_language: "zh-CN"
 
@@ -10,7 +10,7 @@ languages:
   zh-CN:
     name: "简体中文"
     path: "content/zh-CN"
-    status: "complete-draft"
+    status: "handbook-v0.2"
   en:
     name: "English"
     path: "content/en"
@@ -47,16 +47,25 @@ appendices:
   - "appendices/A-healthspan-self-assessment.md"
   - "appendices/B-screening-by-age.md"
   - "appendices/C-evidence-cheatsheet.md"
-  - "appendices/D-references-and-reading.md"
-  - "appendices/E-a-week-of-self-discipline.md"
-  - "appendices/F-research-papers-by-topic.md"
-  - "appendices/G-glossary.md"
-  - "appendices/H-a-life-from-cell-to-person.md"
+  - "appendices/D-a-week-of-self-discipline.md"
+  - "appendices/E-research-papers-by-topic.md"
+  - "appendices/F-glossary.md"
+  - "appendices/G-a-life-from-cell-to-person.md"
+  - "appendices/H-references-and-reading.md"
 
 website:
-  framework: "VitePress"
+  framework: "Static HTML/CSS/JS"
   path: "website"
-  status: "planned"
+  status: "live"
+  url: "https://liuweinan0575.github.io/the-science-of-longevity/"
+  features:
+    - "read/"
+    - "search.html"
+    - "bluezones.html"
+    - "map.html"
+    - "knowledge.html"
+    - "life.html"
+    - "plan.html"
 
 outputs:
   full_book: "build/zh-CN/full-book.md"

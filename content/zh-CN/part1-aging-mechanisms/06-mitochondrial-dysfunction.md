@@ -30,6 +30,18 @@
 
 实际建议可以概括为三句话：保持运动，避免长期过度进食，远离烟草和污染。这些做法对线粒体功能的改善有合理证据，而且没有专门的「线粒体抗衰补剂」那样的风险。
 
+## 常见误区
+
+- **误区：抗氧化剂吃得越多，抗衰效果越好。** 事实：大型抗氧化剂试验没有显示抗衰效果，大剂量反而可能有害。
+- **误区：辅酶 Q10、NAD+ 前体等「线粒体补剂」能修复线粒体。** 事实：人体结局证据有限，部分研究只观察了替代指标。
+- **误区：疲乏、没力气都是线粒体问题。** 事实：疲劳原因多样，需要医学评估。
+
+## 行动清单
+
+- [ ] 每周进行有氧和力量训练，这是目前证据最充分的「护线粒体」方式。
+- [ ] 不自行大剂量服用抗氧化补充剂。
+- [ ] 若长期疲劳、运动不耐受或出现不明原因肌无力，先就医排查。
+
 ## 本章要点
 
 - 线粒体是细胞的能量工厂，也是活性氧的主要来源，参与钙稳态、细胞死亡和炎症信号。
@@ -37,11 +49,10 @@
 - 随年龄增长，线粒体功能下降、mtDNA 突变累积、线粒体自噬减弱；动物实验支持线粒体损伤推动衰老。
 - 运动是目前证据最充分的「护线粒体」方法；所谓线粒体抗衰补剂的证据仍有限。
 
-## 参考文献
-
-- Harman, D. (1956). Aging: A theory based on free radical and radiation chemistry. *Journal of Gerontology*, 11(3), 298–300.
-- Harman, D. (1998). The free radical theory of aging matures. *Physiological Reviews*, 78(2), 547–581.
-- Kujoth, G. C., Hiona, A., Pugh, T. D., et al. (2005). Mitochondrial DNA mutations, oxidative stress, and apoptosis in mammalian aging. *Science*, 309(5733), 481–484.
-- Trifunovic, A., Wredenberg, A., Falkenberg, M., et al. (2004). Premature ageing in mice expressing defective mitochondrial DNA polymerase. *Nature*, 429(6990), 417–423.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
-- Wallace, D. C. (2010). Mitochondrial DNA mutations in disease and aging. *Environmental and Molecular Mutagenesis*, 51(5), 440–450.
+## 参考文献与延伸阅读
+- Harman, D. (1956). Aging: A theory based on free radical and radiation chemistry. *Journal of Gerontology*, 11(3), 298–300. https://doi.org/10.1093/geronj/11.3.298
+- Harman, D. (1998). The free radical theory of aging matures. *Physiological Reviews*, 78(2), 547–581. https://doi.org/10.1152/physrev.1998.78.2.547
+- Kujoth, G. C., Hiona, A., Pugh, T. D., et al. (2005). Mitochondrial DNA mutations, oxidative stress, and apoptosis in mammalian aging. *Science*, 309(5733), 481–484. https://doi.org/10.1126/science.1112125
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Trifunovic, A., Wredenberg, A., Falkenberg, M., et al. (2004). Premature ageing in mice expressing defective mitochondrial DNA polymerase. *Nature*, 429(6990), 417–423. https://doi.org/10.1038/nature02517
+- Wallace, D. C. (2010). Mitochondrial DNA mutations in disease and aging. *Environmental and Molecular Mutagenesis*, 51(5), 440–450. https://doi.org/10.1002/em.20586

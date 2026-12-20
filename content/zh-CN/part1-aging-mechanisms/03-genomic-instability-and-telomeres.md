@@ -43,6 +43,18 @@ DNA 损伤的来源分为内源和外源两类。内源损伤主要来自细胞�
 
 这一章讲的损伤，是衰老的「上游」。接下来几章会看到，损伤如何改变基因的开关、如何影响蛋白质和细胞器，最终在组织和器官层面表现出来。
 
+## 常见误区
+
+- **误区：端粒越长越长寿，吃端粒保健品能抗衰。** 事实：端粒长度与寿命关系复杂，端粒酶激活有潜在癌症风险，没有获批的「延长端粒」产品。
+- **误区：端粒长度检测能预测个人寿命。** 事实：个体预测误差大，受检测方法和细胞类型影响。
+- **误区：端粒缩短只与年龄有关。** 事实：氧化应激、炎症、吸烟、心理压力也影响端粒长度。
+
+## 行动清单
+
+- [ ] 戒烟、规律运动、保证睡眠、减轻压力，减少对端粒的损伤来源。
+- [ ] 不购买宣称「延长端粒」「激活端粒酶」的口服产品。
+- [ ] 如果看到端粒检测广告，问清检测的是哪种细胞、临床意义是什么、能否指导治疗。
+
 ## 本章要点
 
 - 基因组不稳定是衰老的基础标志之一：DNA 损伤持续发生，修复效率随年龄下降。
@@ -50,14 +62,13 @@ DNA 损伤的来源分为内源和外源两类。内源损伤主要来自细胞�
 - 端粒与癌症、干细胞耗竭之间存在两面性，不是越长越好。
 - 目前没有经人体证实能「延长端粒」的抗衰产品；减少损伤来源、保持健康生活方式是更可靠的策略。
 
-## 参考文献
-
-- Bodnar, A. G., Ouellette, M., Frolkis, M., et al. (1998). Extension of life-span by introduction of telomerase into normal human cells. *Science*, 279(5349), 349–352.
-- Burtner, C. R., & Kennedy, B. K. (2010). Progeria syndromes and ageing: What is the connection? *Nature Reviews Molecular Cell Biology*, 11(8), 567–578.
-- de Jesus, B. B., Vera, E., Schneeberger, K., et al. (2012). Telomerase gene therapy in adult and old mice delays aging and increases longevity without increased cancer risk. *EMBO Molecular Medicine*, 4(8), 691–704.
-- Epel, E. S., Blackburn, E. H., Lin, J., et al. (2004). Accelerated telomere shortening in response to life stress. *Proceedings of the National Academy of Sciences*, 101(49), 17312–17315.
-- Haycock, P. C., Heydon, E. E., Heydon, S., et al. (2014). Leucocyte telomere length and risk of cardiovascular disease: Systematic review and meta-analysis. *BMJ*, 349, g4227.
-- Hayflick, L., & Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
-- Blackburn, E. H., Epel, E. S., & Lin, J. (2015). Human telomere biology: A contributory and interactive factor in aging, disease risks, and protection. *Science*, 350(6265), 1193–1198.
-- Sanders, J. L., & Newman, A. B. (2013). Telomere length in epidemiology: A biomarker of aging, age-related disease, both, or neither? *Epidemiologic Reviews*, 35, 112–131.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+## 参考文献与延伸阅读
+- Blackburn, E. H., Epel, E. S., & Lin, J. (2015). Human telomere biology: A contributory and interactive factor in aging, disease risks, and protection. *Science*, 350(6265), 1193–1198. https://doi.org/10.1126/science.aab3389
+- Bodnar, A. G., Ouellette, M., Frolkis, M., et al. (1998). Extension of life-span by introduction of telomerase into normal human cells. *Science*, 279(5349), 349–352. https://doi.org/10.1126/science.279.5349.349
+- Burtner, C. R., & Kennedy, B. K. (2010). Progeria syndromes and ageing: What is the connection? *Nature Reviews Molecular Cell Biology*, 11(8), 567–578. https://doi.org/10.1038/nrm2944
+- de Jesus, B. B., Vera, E., Schneeberger, K., et al. (2012). Telomerase gene therapy in adult and old mice delays aging and increases longevity without increased cancer risk. *EMBO Molecular Medicine*, 4(8), 691–704. https://doi.org/10.1002/emmm.201200245
+- Epel, E. S., Blackburn, E. H., Lin, J., et al. (2004). Accelerated telomere shortening in response to life stress. *Proceedings of the National Academy of Sciences*, 101(49), 17312–17315. https://doi.org/10.1073/pnas.0407162101
+- Haycock, P. C., Heydon, E. E., Heydon, S., et al. (2014). Leucocyte telomere length and risk of cardiovascular disease: Systematic review and meta-analysis. *BMJ*, 349, g4227. https://doi.org/10.1136/bmj.g4227
+- Hayflick, L., & Moorhead, P. S. (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621. https://doi.org/10.1016/0014-4827(61)90192-6
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Sanders, J. L., & Newman, A. B. (2013). Telomere length in epidemiology: A biomarker of aging, age-related disease, both, or neither? *Epidemiologic Reviews*, 35, 112–131. https://doi.org/10.1093/epirev/mxs008

@@ -42,6 +42,18 @@
 
 如果预算有限，把买补充剂的钱花在优质食物、运动装备和体检上，回报更高。
 
+## 常见误区
+
+- **误区：天然补充剂没有副作用，可以长期大量吃。** 事实：补充剂可能与其他药物相互作用，脂溶性维生素过量有毒。
+- **误区：有动物研究支持就说明人体有效。** 事实：补充剂上市前不要求证明有效，许多「抗衰」宣传缺乏人体试验。
+- **误区：补充剂可以代替健康饮食。** 事实：食物提供多种营养素和膳食纤维，整体饮食模式更重要。
+
+## 行动清单
+
+- [ ] 坚持「缺才补，不缺不补」；有明确缺乏时按医生或营养师建议补充。
+- [ ] 购买前查看第三方检测标识（如 USP、NSF）和剂量。
+- [ ] 列出所有正在服用的补充剂，请医生或药师核对相互作用。
+
 ## 本章要点
 
 - 补充剂受食品级监管，上市前不要求证明有效；「抗衰老」宣传大多缺乏人体试验支持。
@@ -49,14 +61,13 @@
 - 维生素 D 和 Omega-3 对特定人群有用（缺乏者、高甘油三酯者），对健康人没有明确的抗衰作用。
 - 基本原则是「缺才补，不缺不补」；优先食物来源，注意剂量、药物相互作用和价格陷阱。
 
-## 参考文献
-
-- Asserin, J., Lati, E., Shioya, T., & Prawitt, J. (2015). The effect of oral collagen peptide supplementation on skin moisture and the dermal collagen network: Evidence from an ex vivo model and randomized, placebo-controlled clinical trials. *Journal of Cosmetic Dermatology*, 14(4), 291–301.
-- Baur, J. A., Pearson, K. J., Price, N. L., et al. (2006). Resveratrol improves health and survival of mice on a high-calorie diet. *Nature*, 444(7117), 337–342.
-- Bhatt, D. L., Steg, P. G., Miller, M., et al. (2019). Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia. *New England Journal of Medicine*, 380(1), 11–22.
-- Kiechl, S., Agarwal, B., Lang, F., et al. (2018). Higher spermidine intake is linked to lower mortality: A prospective population-based study. *American Journal of Clinical Nutrition*, 108(2), 371–380.
-- Madeo, F., Eisenberg, T., Pietrocola, F., & Kroemer, G. (2018). Spermidine in health and disease. *Science*, 359(6374), eaan2788.
-- Manson, J. E., Cook, N. R., Lee, I.-M., et al. (2019). Vitamin D supplements and prevention of cancer and cardiovascular disease. *New England Journal of Medicine*, 380(1), 33–44.
-- Manson, J. E., Cook, N. R., Lee, I.-M., et al. (2019). Marine n-3 fatty acids and prevention of cardiovascular disease and cancer. *New England Journal of Medicine*, 380(1), 23–32.
-- Shahmirzadi, A. A., Edgar, D., Liao, C.-Y., et al. (2020). Alpha-ketoglutarate, an endogenous metabolite, extends lifespan and compresses morbidity in aging mice. *Cell Metabolism*, 32(3), 447–456.e6.
-- Timmers, S., Konings, E., Bilet, L., et al. (2011). Calorie restriction-like effects of 30 days of resveratrol supplementation on energy metabolism and metabolic profile in obese humans. *Cell Metabolism*, 14(5), 612–622.
+## 参考文献与延伸阅读
+- Asserin, J., Lati, E., Shioya, T., & Prawitt, J. (2015). The effect of oral collagen peptide supplementation on skin moisture and the dermal collagen network: Evidence from an ex vivo model and randomized, placebo-controlled clinical trials. *Journal of Cosmetic Dermatology*, 14(4), 291–301. https://doi.org/10.1111/jocd.12174
+- Baur, J. A., Pearson, K. J., Price, N. L., et al. (2006). Resveratrol improves health and survival of mice on a high-calorie diet. *Nature*, 444(7117), 337–342. https://doi.org/10.1038/nature05354
+- Bhatt, D. L., Steg, P. G., Miller, M., et al. (2019). Cardiovascular risk reduction with icosapent ethyl for hypertriglyceridemia. *New England Journal of Medicine*, 380(1), 11–22. https://doi.org/10.1056/nejmoa1812792
+- Kiechl, S., Agarwal, B., Lang, F., et al. (2018). Higher spermidine intake is linked to lower mortality: A prospective population-based study. *American Journal of Clinical Nutrition*, 108(2), 371–380. https://doi.org/10.1093/ajcn/nqy102
+- Madeo, F., Eisenberg, T., Pietrocola, F., & Kroemer, G. (2018). Spermidine in health and disease. *Science*, 359(6374), eaan2788. https://doi.org/10.1126/science.aan2788
+- Manson, J. E., Cook, N. R., Lee, I.-M., et al. (2019). Marine n-3 fatty acids and prevention of cardiovascular disease and cancer. *New England Journal of Medicine*, 380(1), 23–32. https://doi.org/10.1056/nejmoa1811403
+- Manson, J. E., Cook, N. R., Lee, I.-M., et al. (2019). Vitamin D supplements and prevention of cancer and cardiovascular disease. *New England Journal of Medicine*, 380(1), 33–44. https://doi.org/10.1056/nejmoa1809944
+- Shahmirzadi, A. A., Edgar, D., Liao, C.-Y., et al. (2020). Alpha-ketoglutarate, an endogenous metabolite, extends lifespan and compresses morbidity in aging mice. *Cell Metabolism*, 32(3), 447–456.e6. https://doi.org/10.1016/j.cmet.2020.08.004
+- Timmers, S., Konings, E., Bilet, L., et al. (2011). Calorie restriction-like effects of 30 days of resveratrol supplementation on energy metabolism and metabolic profile in obese humans. *Cell Metabolism*, 14(5), 612–622. https://doi.org/10.1016/j.cmet.2011.10.002

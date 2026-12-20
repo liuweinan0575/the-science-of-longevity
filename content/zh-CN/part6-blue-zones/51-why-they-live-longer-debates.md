@@ -40,6 +40,18 @@
 
 对个人来说，值得借鉴的是：以植物为主的饮食、日常体力活动、保持社交和家庭联系、有生活目标、不吸烟、适度饮酒（最好不喝）。对一个地区来说，更重要的是建设有利于健康生活的环境：步行的社区、新鲜的蔬菜市场、社区活动中心、基层医疗。
 
+## 常见误区
+
+- **误区：蓝区长寿已经经过严格科学验证。** 事实：数据存在年龄核验、记录误差和事后选择等问题，部分长寿数字可能被高估。
+- **误区：长寿村的长寿完全靠饮食。** 事实：饮食、活动、社会连接、目的感、吸烟率和医疗条件共同作用，遗传作用有限。
+- **误区：只要复制蓝区生活方式，就一定能长寿。** 事实：观察性关联不能保证个体结果，可借鉴的是健康生活方式和社会环境。
+
+## 行动清单
+
+- [ ] 读蓝区报道时，区分生活方式观察和因果结论。
+- [ ] 不神化某个地区或某一种「长寿食物」。
+- [ ] 把可迁移的习惯（植物为主、日常活动、社交、目的感）融入自己的生活。
+
 ## 本章要点
 
 - 长寿村的长寿与植物为主的饮食、日常体力活动、社会连接、目的感、低吸烟率和医疗条件有关。
@@ -47,9 +59,8 @@
 - 「蓝区」数据存在年龄核验、记录误差和事后选择等问题，部分长寿数字可能被高估。
 - 可以借鉴的是健康生活方式和社会环境，而不是把「蓝区」当作长寿的保证。
 
-## 参考文献
-
+## 参考文献与延伸阅读
 - Buettner, D., & Skemp, S. (2016). Blue Zones: Lessons from the world's longest lived. *American Journal of Lifestyle Medicine*, 10(5), 318–321.
 - Newman, S. J. (2024). Supercentenarian and remarkable age records exhibit patterns indicative of clerical errors and pension fraud. *bioRxiv*. https://doi.org/10.1101/704080
-- Poulain, M., Pes, G., Grasland, C., et al. (2004). Identification of a geographic area characterized by extreme longevity in the Sardinia island: The AKEA study. *Experimental Gerontology*, 39(9), 1423–1429.
-- Willcox, D. C., Willcox, B. J., Todoriki, H., & Suzuki, M. (2006). Caloric restriction and human longevity: What can we learn from the Okinawans? *Biogerontology*, 7(3), 173–177.
+- Poulain, M., Pes, G., Grasland, C., et al. (2004). Identification of a geographic area characterized by extreme longevity in the Sardinia island: The AKEA study. *Experimental Gerontology*, 39(9), 1423–1429. https://doi.org/10.1016/j.exger.2004.06.016
+- Willcox, D. C., Willcox, B. J., Todoriki, H., & Suzuki, M. (2006). Caloric restriction and human longevity: What can we learn from the Okinawans? *Biogerontology*, 7(3), 173–177. https://doi.org/10.1007/s10522-006-9008-z

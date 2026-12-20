@@ -37,9 +37,25 @@
 
 **纯消费或伪科学**：昂贵的「抗衰补剂」、没有监管的「抗衰针」、量子/磁场类产品、自称「返老还童」的疗法。这些对健康没有可靠益处，甚至可能有害。
 
+![图 45-1 抗衰干预的证据与风险定位（示意）](assets/images/fig-12-1-evidence-risk-matrix.png)
 ## 45.5 富人经验对普通人的启示
 
-富人的实践提供了两个启示。第一，当资源充足时，最值得做的仍然是最基础的健康管理：睡眠、运动、饮食、体检和心理健康。第二，财富带来的一个真实优势是「时间和选择」：可以规律锻炼、吃优质食物、减少经济压力、获得更好的照护。普通人无法复制他们的消费，但可以复制他们的好习惯；而且研究表明，健康生活方式的收益对所有人都存在，并不需要巨额投入（Olshansky et al., 2002; Li et al., 2020）。
+富人的实践提供了两个启示。第一，当资源充足时，最值得做的仍然是最基础的健康管理：睡眠、运动、饮食、体检和心理健康。第二，财富带来的一个真实优势是「时间和选择」：可以规律锻炼、吃优质食物、减少经济压力、获得更好的照护。普通人无法复制他们的消费，但可以复制他们的好习惯；而且研究表明，健康生活方式的收益对所有人都存在，并不需要巨额投入（Olshansky et al., 2002；Li et al., 2020）。衰老研究本身也在提醒我们：目前没有任何单一干预被证明能显著延长人类的最大寿命，抗衰需要长期、综合的管理（Partridge et al., 2018）。
+
+## 常见误区
+
+- **误区：富人花大钱做的抗衰项目，一定比普通人的运动饮食更有效。** 事实：富人清单中证据最充分的仍是基础健康管理；全身影像、年轻血浆、干细胞等大多缺乏人体结局证据。
+- **误区：生物年龄检测结果可以指导抗衰治疗。** 事实：表观遗传时钟等指标目前主要用于研究，尚不能作为个体治疗决策的依据；一次检测结果也不等于「真实年龄」。
+- **误区：只要有钱，就能买到长寿。** 事实：财富能改善医疗、营养和生活条件，但无法消除遗传、环境和行为风险；长寿没有可以购买的「捷径」。
+- **误区：Bryan Johnson 的做法值得普通人模仿。** 事实：那是缺乏对照的个人自我实验，部分做法风险未知；他的数据不能证明某一项干预有效。
+
+## 行动清单
+
+- [ ] 把注意力放在「富人清单」中真正有证据的部分：运动、睡眠、饮食、体检和慢病管理。
+- [ ] 对任何「生物年龄检测」「抗衰针」「年轻血浆」服务，先问证据、风险和费用，再决定是否尝试。
+- [ ] 每年与医生做一次基于年龄和风险的体检，不盲目追求全身 MRI 或基因检测套餐。
+- [ ] 如果预算允许，把有限的支出用于优质食物、运动环境、心理健康和正规医疗，而不是昂贵补剂。
+- [ ] 记录一个月的睡眠、运动和饮食，看看自己能否先做到「基础版」的健康管理。
 
 ## 本章要点
 
@@ -48,8 +64,8 @@
 - 富人的清单中，有证据的是基础健康管理；全身影像、生物年龄检测、年轻血浆、干细胞、基因治疗等证据不足或风险未知。
 - 财富能买到更好的医疗和生活条件，但买不到已被证明的「长寿药」；普通人可以复制的是好习惯。
 
-## 参考文献
-
-- Li, Y., Schoufour, J., Wang, D. D., et al. (2020). Healthy lifestyle and life expectancy free of cancer, cardiovascular disease, and type 2 diabetes: Prospective cohort study. *BMJ*, 368, l6669.
-- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297.
-- Chetty, R., Stepner, M., Abraham, S., et al. (2016). The association between income and life expectancy in the United States, 2001–2014. *JAMA*, 315(16), 1750–1766.
+## 参考文献与延伸阅读
+- Chetty, R., Stepner, M., Abraham, S., et al. (2016). The association between income and life expectancy in the United States, 2001–2014. *JAMA*, 315(16), 1750–1766. https://doi.org/10.1001/jama.2016.4226
+- Li, Y., Schoufour, J., Wang, D. D., et al. (2020). Healthy lifestyle and life expectancy free of cancer, cardiovascular disease, and type 2 diabetes: Prospective cohort study. *BMJ*, 368, l6669. https://doi.org/10.1136/bmj.l6669
+- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297. https://doi.org/10.1093/gerona/57.8.b292
+- Partridge, L., Deelen, J., & Slagboom, P. E. (2018). Facing up to the global challenges of ageing. *Nature*, 561(7721), 45–56. https://doi.org/10.1038/s41586-018-0457-8

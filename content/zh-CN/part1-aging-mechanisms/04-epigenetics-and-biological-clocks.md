@@ -40,6 +40,18 @@
 
 更务实的理解是：生物时钟是衰老研究的一个「仪表盘」，帮助研究者评估干预有没有在分子层面产生影响；对普通人来说，它提供了一个提醒——衰老速度受生活方式影响，但这种影响需要长期积累，而不是靠某一次「逆转年龄」的检测结果。
 
+## 常见误区
+
+- **误区：生物年龄检测能告诉你「真实年龄」，并指导治疗。** 事实：表观遗传时钟是群体层面的统计工具，个体误差较大，目前主要用于研究。
+- **误区：短时间让生物钟「年轻几岁」就等于寿命延长。** 事实：指标波动不等于健康结局或寿命改善。
+- **误区：表观遗传意味着基因决定一切。** 事实：表观遗传受到饮食、运动、睡眠、压力和环境的持续影响。
+
+## 行动清单
+
+- [ ] 把生物年龄检测视为研究性信息，不据此购买昂贵疗法。
+- [ ] 重点关注可改变因素：睡眠、运动、饮食、吸烟和压力。
+- [ ] 读研究时区分「生物年龄变年轻」和「寿命或疾病结局改善」。
+
 ## 本章要点
 
 - 表观遗传调控（DNA 甲基化、组蛋白修饰、非编码 RNA、染色质重塑）决定基因的开关状态，随年龄出现规律性漂移。
@@ -47,13 +59,12 @@
 - 生物时钟是群体层面的统计工具，个体预测存在误差，商业检测不能当作「真实年龄」。
 - 短期的表观遗传年龄变化不等于寿命延长；目前没有可靠的「逆龄」方法。
 
-## 参考文献
-
+## 参考文献与延伸阅读
 - Belsky, D. W., Caspi, A., Corcoran, D. L., et al. (2022). DunedinPACE, a DNA methylation algorithm to quantify the pace of aging. *eLife*, 11, e73420.
-- Fahy, G. M., Brooke, R. T., Watson, J. P., et al. (2019). Reversal of epigenetic aging and immunosenescent trends in humans. *Aging Cell*, 18(6), e13028.
-- Hannum, G., Guinney, J., Zhao, L., et al. (2013). Genome-wide methylation profiles reveal quantitative views of human aging rates. *Molecular Cell*, 49(2), 359–367.
-- Horvath, S. (2013). DNA methylation age of human tissues and cell types. *Genome Biology*, 14(10), R115.
-- Horvath, S., & Raj, K. (2018). DNA methylation-based biomarkers and the epigenetic clock theory of ageing. *Nature Reviews Genetics*, 19(6), 371–384.
-- Levine, M. E., Lu, A. T., Quach, A., et al. (2018). An epigenetic biomarker of aging for lifespan and healthspan. *Aging*, 10(4), 573–591.
-- Lu, A. T., Quach, A., Wilson, J. G., et al. (2019). DNA methylation GrimAge strongly predicts lifespan and healthspan. *Aging*, 11(2), 303–327.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+- Fahy, G. M., Brooke, R. T., Watson, J. P., et al. (2019). Reversal of epigenetic aging and immunosenescent trends in humans. *Aging Cell*, 18(6), e13028. https://doi.org/10.1111/acel.13028
+- Hannum, G., Guinney, J., Zhao, L., et al. (2013). Genome-wide methylation profiles reveal quantitative views of human aging rates. *Molecular Cell*, 49(2), 359–367. https://doi.org/10.1016/j.molcel.2012.10.016
+- Horvath, S. (2013). DNA methylation age of human tissues and cell types. *Genome Biology*, 14(10), R115. https://doi.org/10.1186/gb-2013-14-10-r115
+- Horvath, S., & Raj, K. (2018). DNA methylation-based biomarkers and the epigenetic clock theory of ageing. *Nature Reviews Genetics*, 19(6), 371–384. https://doi.org/10.1038/s41576-018-0004-3
+- Levine, M. E., Lu, A. T., Quach, A., et al. (2018). An epigenetic biomarker of aging for lifespan and healthspan. *Aging*, 10(4), 573–591. https://doi.org/10.18632/aging.101414
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Lu, A. T., Quach, A., Wilson, J. G., et al. (2019). DNA methylation GrimAge strongly predicts lifespan and healthspan. *Aging*, 11(2), 303–327. https://doi.org/10.18632/aging.101684

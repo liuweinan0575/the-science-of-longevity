@@ -36,6 +36,18 @@
 - **接受帮助**：孤独、抑郁、焦虑不是软弱的证明，向医生、心理咨询师或朋友求助是解决问题的第一步。
 - **关注社会层面**：孤独不仅是个人问题，也与社区设计、交通、工作和退休制度有关；支持社区建设和老年人的社会参与，是社会的责任。
 
+## 常见误区
+
+- **误区：社交只是可有可无的消遣，对健康没影响。** 事实：社会关系良好与生存率较高相关，孤独和社会隔离会增加死亡风险。
+- **误区：压力只是心理问题，忍一忍就过去。** 事实：慢性压力会通过激素、炎症和免疫系统影响身体健康。
+- **误区：目的感一定是宏大的理想，普通人没有。** 事实：目的感可以来自照顾家人、志愿服务、爱好和学习等日常小事。
+
+## 行动清单
+
+- [ ] 本周主动联系一位朋友或家人，安排一次见面或通话。
+- [ ] 参加一个固定的兴趣小组或社区活动，先坚持一个月。
+- [ ] 每天做 5–10 分钟呼吸或正念练习；持续情绪低落时寻求专业帮助。
+
 ## 本章要点
 
 - 社会关系良好与生存率较高相关；孤独和社会隔离的增加与死亡风险升高有关，其影响可与吸烟等因素相比。
@@ -43,11 +55,10 @@
 - 生活目的感与较低的死亡风险相关；目的感不怕小，重要的是让人感到有意义和被需要。
 - 心理干预可以改善情绪和生活质量；维持社交、管理压力、必要时寻求专业帮助，是健康老龄化的重要部分。
 
-## 参考文献
-
-- Alimujiang, A., Wiensch, A., Boss, J., et al. (2019). Association between life purpose and mortality among US adults older than 50 years. *JAMA Network Open*, 2(5), e194270.
-- Epel, E. S., Blackburn, E. H., Lin, J., et al. (2004). Accelerated telomere shortening in response to life stress. *Proceedings of the National Academy of Sciences*, 101(49), 17312–17315.
-- Hill, P. L., & Turiano, N. A. (2014). Purpose in life as a predictor of mortality across adulthood. *Psychological Science*, 25(7), 1482–1486.
-- Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. *PLoS Medicine*, 7(7), e1000316.
+## 参考文献与延伸阅读
+- Alimujiang, A., Wiensch, A., Boss, J., et al. (2019). Association between life purpose and mortality among US adults older than 50 years. *JAMA Network Open*, 2(5), e194270. https://doi.org/10.1001/jamanetworkopen.2019.4270
+- Epel, E. S., Blackburn, E. H., Lin, J., et al. (2004). Accelerated telomere shortening in response to life stress. *Proceedings of the National Academy of Sciences*, 101(49), 17312–17315. https://doi.org/10.1073/pnas.0407162101
+- Hill, P. L., & Turiano, N. A. (2014). Purpose in life as a predictor of mortality across adulthood. *Psychological Science*, 25(7), 1482–1486. https://doi.org/10.1177/0956797614531799
+- Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. *PLoS Medicine*, 7(7), e1000316. https://doi.org/10.1371/journal.pmed.1000316
 - Office of the U.S. Surgeon General. (2023). *Our epidemic of loneliness and isolation: The U.S. Surgeon General's advisory on the healing effects of social connection and community*. Washington, DC: U.S. Department of Health and Human Services.
-- Steptoe, A., Shankar, A., Demakakos, P., & Wardle, J. (2013). Social isolation, loneliness, and all-cause mortality in older men and women. *Proceedings of the National Academy of Sciences*, 110(15), 5797–5801.
+- Steptoe, A., Shankar, A., Demakakos, P., & Wardle, J. (2013). Social isolation, loneliness, and all-cause mortality in older men and women. *Proceedings of the National Academy of Sciences*, 110(15), 5797–5801. https://doi.org/10.1073/pnas.1219686110

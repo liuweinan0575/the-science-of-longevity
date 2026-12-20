@@ -87,7 +87,7 @@ the-science-of-longevity/
 | `part5-wealth-and-longevity` | 45–48 | 4 |
 | `part6-blue-zones` | 49–52 | 4 |
 
-- 附录：`appendices/A-…md` 到 `appendices/D-…md`。
+- 附录：`appendices/A…md` 到 `appendices/H…md`。
 - 未来插入新章时，尽量追加在篇末并顺延编号；若必须插入中间，需要同步更新 `book.yaml`、`check_content.py`、`content/<lang>/README.md` 和正文中的交叉引用。
 
 ## 4. 章节格式约定

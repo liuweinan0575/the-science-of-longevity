@@ -42,6 +42,18 @@
 
 更重要的是，运动的效果是多系统的：它同时改善心肺、肌肉、骨骼、大脑、免疫和心理健康，还附带社交和户外的好处。单一药物很难复制这种综合性效果。至少目前，没有任何「运动替代丸」可以代替每周的锻炼。
 
+## 常见误区
+
+- **误区：只有高强度运动才算运动。** 事实：任何活动都比不动好，快走、骑车、家务和跳舞都有益。
+- **误区：运动可以靠药物或补剂替代。** 事实：运动模拟物仍在实验阶段，没有可以替代运动的药物。
+- **误区：老了才开始运动太晚。** 事实：任何年龄开始运动都有收益，老年人尤其需要力量和平衡训练。
+
+## 行动清单
+
+- [ ] 每周至少 150–300 分钟中等强度有氧，加 2 次力量训练。
+- [ ] 65 岁以上或跌倒风险较高者，每周加 3 次平衡训练。
+- [ ] 把运动拆成每次 10 分钟的小段，逐步增加，不追求一次到位。
+
 ## 本章要点
 
 - 运动是对衰老多个标志都有影响的干预，也是降低全因死亡风险证据最强的生活方式因素。
@@ -49,11 +61,10 @@
 - 世卫组织建议每周 150–300 分钟中等强度有氧、至少 2 次力量训练，老年人加平衡训练；任何活动都比不动好。
 - 运动模拟物还在实验阶段，不存在可以替代运动的药物。
 
-## 参考文献
-
+## 参考文献与延伸阅读
 - Arem, H., Moore, S. C., Patel, A., et al. (2015). Leisure time physical activity and mortality: A detailed pooled analysis of the dose-response relationship. *JAMA Internal Medicine*, 175(6), 959–967.
-- Garatachea, N., Pareja-Galeano, H., Sanchis-Gomar, F., et al. (2015). Exercise attenuates the major hallmarks of aging. *Rejuvenation Research*, 18(1), 57–89.
-- Mandsager, K., Harb, S., Cremer, P., et al. (2018). Association of cardiorespiratory fitness with long-term mortality among adults undergoing exercise treadmill testing. *JAMA Network Open*, 1(6), e183605.
-- O'Donovan, G., Lee, I.-M., Hamer, M., & Stamatakis, E. (2017). Association of "weekend warrior" and other leisure time physical activity patterns with risks for all-cause, cardiovascular disease, and cancer mortality. *JAMA Internal Medicine*, 177(3), 335–342.
-- Pedersen, B. K., & Saltin, B. (2015). Exercise as medicine—evidence for prescribing exercise as therapy in 26 different chronic diseases. *Scandinavian Journal of Medicine & Science in Sports*, 25(Suppl. 3), 1–72.
+- Garatachea, N., Pareja-Galeano, H., Sanchis-Gomar, F., et al. (2015). Exercise attenuates the major hallmarks of aging. *Rejuvenation Research*, 18(1), 57–89. https://doi.org/10.1089/rej.2014.1623
+- Mandsager, K., Harb, S., Cremer, P., et al. (2018). Association of cardiorespiratory fitness with long-term mortality among adults undergoing exercise treadmill testing. *JAMA Network Open*, 1(6), e183605. https://doi.org/10.1001/jamanetworkopen.2018.3605
+- O'Donovan, G., Lee, I.-M., Hamer, M., & Stamatakis, E. (2017). Association of "weekend warrior" and other leisure time physical activity patterns with risks for all-cause, cardiovascular disease, and cancer mortality. *JAMA Internal Medicine*, 177(3), 335–342. https://doi.org/10.1001/jamainternmed.2016.8014
+- Pedersen, B. K., & Saltin, B. (2015). Exercise as medicine—evidence for prescribing exercise as therapy in 26 different chronic diseases. *Scandinavian Journal of Medicine & Science in Sports*, 25(Suppl. 3), 1–72. https://doi.org/10.1111/sms.12581
 - World Health Organization. (2020). *WHO guidelines on physical activity and sedentary behaviour*. Geneva: World Health Organization.

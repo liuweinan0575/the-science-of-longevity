@@ -21,3 +21,6 @@ Thumbs.db
 # Local workbuddy metadata
 .workbuddy/
 .wbapp_*.genie
+
+# Local reference lookup cache
+scripts/.crossref_cache.json

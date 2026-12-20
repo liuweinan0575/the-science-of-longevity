@@ -39,6 +39,18 @@
 
 它们都不能替代运动、饮食、睡眠和戒烟。把「冷热交替」「光疗」「氧气舱」当作抗衰套餐的核心，很可能是在为概念花钱。
 
+## 常见误区
+
+- **误区：冷水澡、冷冻疗法越冷越抗衰。** 事实：缺乏长期健康结局证据，突然冷水刺激有心血管事件和溺水风险。
+- **误区：桑拿能让人长寿。** 事实：芬兰队列研究显示频繁桑拿与较低死亡风险相关，但属于观察性研究，不能证明因果。
+- **误区：高压氧、红光可以全身抗衰。** 事实：高压氧是医疗手段，抗衰证据来自小样本无对照研究；红光对局部皮肤有一定证据，全身抗衰没有可靠证据。
+
+## 行动清单
+
+- [ ] 不贸然进行极端冷热暴露；有心血管病或未控制高血压者先咨询医生。
+- [ ] 如果喜欢桑拿，注意补水、控制时长，不要饮酒后蒸桑拿。
+- [ ] 对红光、高压氧、间歇性低氧抗衰广告，先看是否有随机对照人体研究。
+
 ## 本章要点
 
 - 冷暴露激活棕色脂肪和应激反应，但缺乏长期健康效果证据，突然冷水刺激有心血管和溺水风险。
@@ -46,12 +58,11 @@
 - 红光/近红外光对局部皮肤有一定证据，全身抗衰没有可靠证据。
 - 高压氧是医疗手段，抗衰证据来自小样本无对照研究；间歇性低氧需严格控制，睡眠呼吸暂停是有害的间歇性低氧。
 
-## 参考文献
-
-- de Freitas, L. F., & Hamblin, M. R. (2016). Proposed mechanisms of photobiomodulation or low-level light therapy. *IEEE Journal of Selected Topics in Quantum Electronics*, 22(3), 7000417.
-- Dompe, C., Moncrieff, L., Matin, E., et al. (2020). Photobiomodulation—underlying mechanism and clinical applications. *Journal of Clinical Medicine*, 9(6), 1724.
-- Hachmo, Y., Hadanny, A., Abu Hamed, R., et al. (2020). Hyperbaric oxygen therapy increases telomere length and decreases immunosenescence in isolated blood cells: A prospective trial. *Aging*, 12(22), 22445–22456.
+## 参考文献与延伸阅读
+- de Freitas, L. F., & Hamblin, M. R. (2016). Proposed mechanisms of photobiomodulation or low-level light therapy. *IEEE Journal of Selected Topics in Quantum Electronics*, 22(3), 7000417. https://doi.org/10.1109/jstqe.2016.2561201
+- Dompe, C., Moncrieff, L., Matin, E., et al. (2020). Photobiomodulation—underlying mechanism and clinical applications. *Journal of Clinical Medicine*, 9(6), 1724. https://doi.org/10.3390/jcm9061724
+- Hachmo, Y., Hadanny, A., Abu Hamed, R., et al. (2020). Hyperbaric oxygen therapy increases telomere length and decreases immunosenescence in isolated blood cells: A prospective trial. *Aging*, 12(22), 22445–22456. https://doi.org/10.18632/aging.202188
 - Laukkanen, J. A., Laukkanen, T., & Kunutsor, S. K. (2017). Sauna bathing and dementia and Alzheimer's disease in middle-aged Finnish men. *Age and Ageing*, 46(2), 245–249.
-- Laukkanen, T., Khan, H., Zaccardi, F., & Laukkanen, J. A. (2015). Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Internal Medicine*, 175(4), 542–548.
-- Navarrete-Opazo, A., & Mitchell, G. S. (2014). Therapeutic potential of intermittent hypoxia: A matter of dose. *American Journal of Physiology-Regulatory, Integrative and Comparative Physiology*, 307(10), R1181–R1197.
-- van Marken Lichtenbelt, W. D., Vanhommerig, J. W., Smulders, N. M., et al. (2009). Cold-activated brown adipose tissue in healthy men. *New England Journal of Medicine*, 360(15), 1500–1508.
+- Laukkanen, T., Khan, H., Zaccardi, F., & Laukkanen, J. A. (2015). Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Internal Medicine*, 175(4), 542–548. https://doi.org/10.1001/jamainternmed.2014.8187
+- Navarrete-Opazo, A., & Mitchell, G. S. (2014). Therapeutic potential of intermittent hypoxia: A matter of dose. *American Journal of Physiology-Regulatory, Integrative and Comparative Physiology*, 307(10), R1181–R1197. https://doi.org/10.1152/ajpregu.00208.2014
+- van Marken Lichtenbelt, W. D., Vanhommerig, J. W., Smulders, N. M., et al. (2009). Cold-activated brown adipose tissue in healthy men. *New England Journal of Medicine*, 360(15), 1500–1508. https://doi.org/10.1056/nejmoa0808718

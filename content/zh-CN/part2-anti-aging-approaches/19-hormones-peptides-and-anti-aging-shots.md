@@ -37,6 +37,18 @@
 - 「抗衰针」「回春针」如果只出现在广告、诊所宣传或有未经验证的个人经历里，而没有随机对照试验和监管批准，应高度警惕。
 - 看到「诺贝尔奖」「哈佛研究」「干细胞」「活性肽」等词汇时，先问：有没有人体随机对照试验？结局是什么？谁资助的？
 
+## 常见误区
+
+- **误区：生长激素能抗衰、让人变年轻。** 事实：生长激素可增加瘦体重，但有水肿、血糖升高、关节痛等副作用，未证明能延长寿命。
+- **误区：睾酮或雌激素可以随便补充，既抗衰又改善精力。** 事实：激素替代有明确适应证和风险，不是健康人的抗衰手段。
+- **误区：「抗衰针」「肽」是高科技，比运动有效。** 事实：许多产品处于灰色市场，安全性和有效性未经验证。
+
+## 行动清单
+
+- [ ] 不自行注射或购买激素、肽类产品；如有相关症状，先到内分泌科评估。
+- [ ] 对更年期症状，与医生讨论有证据的治疗方案，而不是购买「回春针」。
+- [ ] 优先通过力量训练、睡眠和营养改善体能。
+
 ## 本章要点
 
 - 生长激素在健康老年人中可以增加瘦体重，但有明确副作用，未证明能延长寿命，不应作为抗衰老治疗。
@@ -44,11 +56,10 @@
 - DHEA、胸腺肽、胎盘素等「激素补充」缺乏可靠的人体抗衰证据，并可能有副作用。
 - 各种「肽」「抗衰针」多为灰色市场产品，安全性和有效性未经严格验证，应避免自行注射。
 
-## 参考文献
-
-- Bhasin, S., Brito, J. P., Cunningham, G. R., et al. (2018). Testosterone therapy in men with hypogonadism: An Endocrine Society clinical practice guideline. *Journal of Clinical Endocrinology & Metabolism*, 103(5), 1715–1744.
-- Blackman, M. R., Sorkin, J. D., Munzer, T., et al. (2002). Growth hormone and sex steroid administration in healthy aged women and men: A randomized controlled trial. *JAMA*, 288(18), 2282–2292.
-- Liu, H., Bravata, D. M., Olkin, I., et al. (2007). Systematic review: The safety and efficacy of growth hormone in the healthy elderly. *Annals of Internal Medicine*, 146(2), 104–115.
-- Nair, K. S., Rizza, R. A., O'Brien, P., et al. (2006). DHEA in elderly women and DHEA or testosterone in elderly men. *New England Journal of Medicine*, 355(16), 1647–1659.
-- Rudman, D., Feller, A. G., Nagraj, H. S., et al. (1990). Effects of human growth hormone in men over 60 years old. *New England Journal of Medicine*, 323(1), 1–6.
-- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297.
+## 参考文献与延伸阅读
+- Bhasin, S., Brito, J. P., Cunningham, G. R., et al. (2018). Testosterone therapy in men with hypogonadism: An Endocrine Society clinical practice guideline. *Journal of Clinical Endocrinology & Metabolism*, 103(5), 1715–1744. https://doi.org/10.1210/jc.2018-00229
+- Blackman, M. R., Sorkin, J. D., Munzer, T., et al. (2002). Growth hormone and sex steroid administration in healthy aged women and men: A randomized controlled trial. *JAMA*, 288(18), 2282–2292. https://doi.org/10.1177/0115426503018004336a
+- Liu, H., Bravata, D. M., Olkin, I., et al. (2007). Systematic review: The safety and efficacy of growth hormone in the healthy elderly. *Annals of Internal Medicine*, 146(2), 104–115. https://doi.org/10.7326/0003-4819-146-2-200701160-00005
+- Nair, K. S., Rizza, R. A., O'Brien, P., et al. (2006). DHEA in elderly women and DHEA or testosterone in elderly men. *New England Journal of Medicine*, 355(16), 1647–1659. https://doi.org/10.1056/nejmoa054629
+- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297. https://doi.org/10.1093/gerona/57.8.b292
+- Rudman, D., Feller, A. G., Nagraj, H. S., et al. (1990). Effects of human growth hormone in men over 60 years old. *New England Journal of Medicine*, 323(1), 1–6. https://doi.org/10.1056/nejm199007053230101

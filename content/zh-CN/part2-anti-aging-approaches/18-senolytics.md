@@ -42,6 +42,18 @@ Senolytics 的想法就是：暂时抑制这些抗凋亡通路，让衰老细胞
 
 市场上已经出现标榜「senolytic」「清除衰老细胞」的补充剂（通常含有槲皮素、非瑟酮、漆黄素等），剂量和纯度缺乏监管，人体证据不足。把它们当作抗衰老产品购买，可能既花钱又承担未知风险。
 
+## 常见误区
+
+- **误区：清除衰老细胞已经被证明能让人返老还童。** 事实：人体试验仍处于早期、样本量小，尚无 senolytic 获批用于抗衰老。
+- **误区：市售 senolytic 补充剂（槲皮素、非瑟酮等）可以自行长期吃。** 事实：缺乏人体证据和监管，可能与其他药物相互作用。
+- **误区：衰老细胞越少越好。** 事实：衰老细胞在伤口愈合和抑癌中有作用，清除可能干扰组织修复。
+
+## 行动清单
+
+- [ ] 不自行购买处方 senolytics，关注正规临床试验的招募信息。
+- [ ] 通过运动、健康饮食、睡眠和体重管理减少慢性炎症。
+- [ ] 看到「清除僵尸细胞」宣传时，先查看是否有随机对照人体数据。
+
 ## 本章要点
 
 - Senolytics 通过抑制衰老细胞的抗凋亡通路，让衰老细胞走向凋亡；与抑制 SASP 的 senomorphics 不同。
@@ -49,14 +61,13 @@ Senolytics 的想法就是：暂时抑制这些抗凋亡通路，让衰老细胞
 - 人体试验多为小样本、早期阶段；尚无 senolytic 获批用于抗衰老，UBX0101 的二期失败说明转化风险。
 - 衰老细胞在伤口愈合等过程中有生理作用；市场上的「senolytic 补充剂」缺乏证据和监管。
 
-## 参考文献
-
-- Baker, D. J., Childs, B. G., Durik, M., et al. (2016). Naturally occurring p16Ink4a-positive cells shorten healthy lifespan. *Nature*, 530(7589), 184–189.
-- Baker, D. J., Wijshake, T., Tchkonia, T., et al. (2011). Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders. *Nature*, 479(7372), 232–236.
-- Gasek, N. S., Kuchel, G. A., Kirkland, J. L., & Xu, M. (2021). Strategies for targeting senescent cells in human disease. *Nature Aging*, 1(10), 870–879.
-- Hickson, L. T. J., Langhi Prata, L. G. P., Bobart, S. A., et al. (2019). Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease. *EBioMedicine*, 47, 446–456.
-- Justice, J. N., Nambiar, A. M., Tchkonia, T., et al. (2019). Senolytics in idiopathic pulmonary fibrosis: Results from a first-in-human, open-label, pilot study. *EBioMedicine*, 40, 554–563.
-- Kirkland, J. L., & Tchkonia, T. (2020). Senolytic drugs: From discovery to translation. *Journal of Internal Medicine*, 288(5), 518–536.
+## 参考文献与延伸阅读
+- Baker, D. J., Childs, B. G., Durik, M., et al. (2016). Naturally occurring p16Ink4a-positive cells shorten healthy lifespan. *Nature*, 530(7589), 184–189. https://doi.org/10.1038/nature16932
+- Baker, D. J., Wijshake, T., Tchkonia, T., et al. (2011). Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders. *Nature*, 479(7372), 232–236. https://doi.org/10.1038/nature10600
+- Gasek, N. S., Kuchel, G. A., Kirkland, J. L., & Xu, M. (2021). Strategies for targeting senescent cells in human disease. *Nature Aging*, 1(10), 870–879. https://doi.org/10.1038/s43587-021-00121-8
+- Hickson, L. T. J., Langhi Prata, L. G. P., Bobart, S. A., et al. (2019). Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease. *EBioMedicine*, 47, 446–456. https://doi.org/10.1016/j.ebiom.2019.08.069
+- Justice, J. N., Nambiar, A. M., Tchkonia, T., et al. (2019). Senolytics in idiopathic pulmonary fibrosis: Results from a first-in-human, open-label, pilot study. *EBioMedicine*, 40, 554–563. https://doi.org/10.1016/j.ebiom.2018.12.052
+- Kirkland, J. L., & Tchkonia, T. (2020). Senolytic drugs: From discovery to translation. *Journal of Internal Medicine*, 288(5), 518–536. https://doi.org/10.1111/joim.13141
 - Xu, M., Pirtskhalava, T., Farr, J. N., et al. (2018). Senolytics improve physical function and increase lifespan in old age. *Nature Medicine*, 24(8), 1246–1256.
-- Yousefzadeh, M. J., Zhu, Y., McGowan, S. J., et al. (2018). Fisetin is a senotherapeutic that extends health and lifespan. *EBioMedicine*, 36, 18–28.
-- Zhu, Y., Tchkonia, T., Fuhrmann-Stroissnigg, H., et al. (2015). The Achilles' heel of senescent cells: From transcriptome to senolytic drugs. *Aging Cell*, 14(4), 644–658.
+- Yousefzadeh, M. J., Zhu, Y., McGowan, S. J., et al. (2018). Fisetin is a senotherapeutic that extends health and lifespan. *EBioMedicine*, 36, 18–28. https://doi.org/10.1016/j.ebiom.2018.09.015
+- Zhu, Y., Tchkonia, T., Fuhrmann-Stroissnigg, H., et al. (2015). The Achilles' heel of senescent cells: From transcriptome to senolytic drugs. *Aging Cell*, 14(4), 644–658. https://doi.org/10.1111/acel.12344

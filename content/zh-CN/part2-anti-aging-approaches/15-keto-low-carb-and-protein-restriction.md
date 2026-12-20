@@ -37,6 +37,18 @@
 - 任何极端饮食（生酮、长期断食、极大比例限制某种营养素）都要先咨询医生或营养师；
 - 对宣称「模拟断食」「激活自噬」「重启代谢」的昂贵产品保持怀疑。
 
+## 常见误区
+
+- **误区：生酮饮食能抗衰、治百病。** 事实：人类长期健康结局证据不足，可能有血脂异常、营养缺乏等风险。
+- **误区：碳水化合物越低越好。** 事实：碳水质量比数量更重要，全谷物和豆类有益健康。
+- **误区：蛋白质越少越长寿，老年人也该限蛋白。** 事实：老年人需要足够蛋白质预防肌少症，不应自行限制。
+
+## 行动清单
+
+- [ ] 不自行采用生酮或极低碳水饮食；确需使用时，在医生或营养师指导下进行。
+- [ ] 优先选择全谷物、豆类、薯类等优质碳水。
+- [ ] 老年人保证每天约 1.0–1.2 克/公斤蛋白质，分散到三餐。
+
 ## 本章要点
 
 - 生酮饮食在小鼠中延长寿命，但人类缺乏长期证据，且有血脂、营养等方面的潜在风险。
@@ -44,11 +56,10 @@
 - 蛋白质限制在观察性研究中与部分人群的低死亡率相关，但老年人需要足够蛋白质预防肌少症，不应自行限制。
 - 蛋氨酸限制等氨基酸干预仍停留在动物研究阶段，普通人不建议尝试。
 
-## 参考文献
-
-- Bauer, J., Biolo, G., Cederholm, T., et al. (2013). Evidence-based recommendations for optimal dietary protein intake in older people: A position paper from the PROT-AGE Study Group. *Journal of the American Medical Directors Association*, 14(8), 542–559.
+## 参考文献与延伸阅读
+- Bauer, J., Biolo, G., Cederholm, T., et al. (2013). Evidence-based recommendations for optimal dietary protein intake in older people: A position paper from the PROT-AGE Study Group. *Journal of the American Medical Directors Association*, 14(8), 542–559. https://doi.org/10.1016/j.jamda.2013.05.021
 - Gardner, C. D., Trepanowski, J. F., Del Gobbo, L. C., et al. (2018). Effect of low-fat vs low-carbohydrate diet on 12-month weight loss in overweight adults and the association with genotype pattern or insulin secretion: The DIETFITS randomized clinical trial. *JAMA*, 319(7), 667–679.
-- Levine, M. E., Suarez, J. A., Brandhorst, S., et al. (2014). Low protein intake is associated with a major reduction in IGF-1, cancer, and overall mortality in the 65 and younger but not older population. *Cell Metabolism*, 19(3), 407–417.
-- Longo, V. D., & Anderson, R. M. (2022). Nutrition, longevity and disease: From molecular mechanisms to interventions. *Cell*, 185(9), 1455–1470.
-- Orentreich, N., Matias, J. R., DeFelice, A., & Zimmerman, J. A. (1993). Low methionine ingestion by rats extends life span. *Journal of Nutrition*, 123(2), 269–274.
-- Roberts, M. N., Wallace, M. A., Tomilov, A. A., et al. (2017). A ketogenic diet extends longevity and healthspan in adult mice. *Cell Metabolism*, 26(3), 539–546.e5.
+- Levine, M. E., Suarez, J. A., Brandhorst, S., et al. (2014). Low protein intake is associated with a major reduction in IGF-1, cancer, and overall mortality in the 65 and younger but not older population. *Cell Metabolism*, 19(3), 407–417. https://doi.org/10.1016/j.cmet.2014.02.006
+- Longo, V. D., & Anderson, R. M. (2022). Nutrition, longevity and disease: From molecular mechanisms to interventions. *Cell*, 185(9), 1455–1470. https://doi.org/10.1016/j.cell.2022.04.002
+- Orentreich, N., Matias, J. R., DeFelice, A., & Zimmerman, J. A. (1993). Low methionine ingestion by rats extends life span. *Journal of Nutrition*, 123(2), 269–274. https://doi.org/10.1093/jn/123.2.269
+- Roberts, M. N., Wallace, M. A., Tomilov, A. A., et al. (2017). A ketogenic diet extends longevity and healthspan in adult mice. *Cell Metabolism*, 26(3), 539–546.e5. https://doi.org/10.1016/j.cmet.2017.08.005

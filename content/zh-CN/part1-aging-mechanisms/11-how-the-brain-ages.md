@@ -40,6 +40,18 @@
 
 关于「补脑」类保健品，如银杏叶提取物、DHA、各种「健脑」产品，多数没有可靠的人体试验证明能预防痴呆。最有证据的做法，往往是不花钱的那些。
 
+## 常见误区
+
+- **误区：老了记忆力下降就是痴呆。** 事实：正常老化主要是处理速度和工作记忆下降；只有影响日常生活的记忆问题才需要评估。
+- **误区：成年后大脑不能再改变。** 事实：神经可塑性终生存在，运动、社交和认知刺激有助于维持认知储备。
+- **误区：打鼾说明睡得香。** 事实：打鼾伴呼吸暂停会增加高血压、认知下降和心血管风险，应就诊评估。
+
+## 行动清单
+
+- [ ] 每周进行有氧和力量运动，保持社交和学习活动。
+- [ ] 若睡不好、打鼾伴憋醒或白天嗜睡，预约睡眠评估。
+- [ ] 控制血压、保护听力、避免头部外伤；出现影响生活的记忆下降及时就医。
+
 ## 本章要点
 
 - 正常认知老化表现为处理速度和工作记忆下降，而词汇和积累的知识可以保持稳定；个体差异很大。
@@ -47,11 +59,10 @@
 - 睡眠通过类淋巴系统帮助清除脑内代谢废物；睡眠呼吸暂停应及早诊治。
 - 痴呆不是正常衰老，约四成痴呆与可改变风险因素有关；控制血压、保护听力、运动、社交和避免头部外伤是有效的预防方向。
 
-## 参考文献
-
-- Fjell, A. M., & Walhovd, K. B. (2010). Structural brain changes in aging: Courses, causes and cognitive consequences. *Reviews in the Neurosciences*, 21(3), 187–221.
-- Harada, C. N., Natelson Love, M. C., & Triebel, K. L. (2013). Normal cognitive aging. *Clinics in Geriatric Medicine*, 29(4), 737–752.
-- Livingston, G., Huntley, J., Sommerlad, A., et al. (2020). Dementia prevention, intervention, and care: 2020 report of the Lancet Commission. *The Lancet*, 396(10248), 413–446.
-- Livingston, G., Huntley, J., Liu, K. Y., et al. (2024). Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *The Lancet*, 404(10452), 572–628.
-- Xie, L., Kang, H., Xu, Q., et al. (2013). Sleep drives metabolite clearance from the adult brain. *Science*, 342(6156), 373–377.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+## 参考文献与延伸阅读
+- Fjell, A. M., & Walhovd, K. B. (2010). Structural brain changes in aging: Courses, causes and cognitive consequences. *Reviews in the Neurosciences*, 21(3), 187–221. https://doi.org/10.1515/revneuro.2010.21.3.187
+- Harada, C. N., Natelson Love, M. C., & Triebel, K. L. (2013). Normal cognitive aging. *Clinics in Geriatric Medicine*, 29(4), 737–752. https://doi.org/10.1016/j.cger.2013.07.002
+- Livingston, G., Huntley, J., Liu, K. Y., et al. (2024). Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. *The Lancet*, 404(10452), 572–628. https://doi.org/10.1016/s0140-6736(24)01296-0
+- Livingston, G., Huntley, J., Sommerlad, A., et al. (2020). Dementia prevention, intervention, and care: 2020 report of the Lancet Commission. *The Lancet*, 396(10248), 413–446. https://doi.org/10.1016/s0140-6736(20)30367-6
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Xie, L., Kang, H., Xu, Q., et al. (2013). Sleep drives metabolite clearance from the adult brain. *Science*, 342(6156), 373–377. https://doi.org/10.1126/science.1241224

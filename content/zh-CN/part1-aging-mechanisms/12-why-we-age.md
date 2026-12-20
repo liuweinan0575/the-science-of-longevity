@@ -46,6 +46,18 @@
 
 第一篇到这里，我们走过了衰老的十二个标志，从分子损伤到细胞、组织、器官，再到进化和基因。第二篇要回答读者最关心的问题：面对这些机制，有哪些抗衰方法，证据到底如何。
 
+## 常见误区
+
+- **误区：寿命主要由基因决定，家族长寿就可以随便生活。** 事实：寿命的遗传度可能被高估，环境、行为和公共卫生影响很大。
+- **误区：可以检测「长寿基因」并靠补充剂激活。** 事实：长寿是多基因、多因素的结果，商业基因检测不能指导抗衰。
+- **误区：进化一定会让人类活到极限寿命。** 事实：衰老是繁殖优先策略的副作用，不是被设计的「程序」。
+
+## 行动清单
+
+- [ ] 不为「长寿基因检测」花冤枉钱，把注意力放在可改变的生活方式上。
+- [ ] 如家族中有早发疾病，告知医生并按建议提前筛查。
+- [ ] 读长寿基因新闻时，留意样本量、效应大小和是否经过重复验证。
+
 ## 本章要点
 
 - 衰老的进化解释包括突变积累、拮抗多效性和可抛弃体细胞理论；衰老不是「被设计」的程序，而是繁殖优先策略的副作用。
@@ -53,13 +65,12 @@
 - 环境、公共卫生、生活方式对寿命影响巨大，衰老速度具有一定可塑性。
 - 基因检测和「激活长寿基因」的宣传不能被当作抗衰依据，健康的生活方式更加可靠。
 
-## 参考文献
-
-- Fontana, L., & Partridge, L. (2015). Promoting health and longevity through diet: From model organisms to humans. *Cell*, 161(1), 106–118.
-- Kirkwood, T. B. L. (1977). Evolution of ageing. *Nature*, 270(5635), 301–304.
-- Kirkwood, T. B. L., & Austad, S. N. (2000). Why do we age? *Nature*, 408(6809), 233–238.
+## 参考文献与延伸阅读
+- Fontana, L., & Partridge, L. (2015). Promoting health and longevity through diet: From model organisms to humans. *Cell*, 161(1), 106–118. https://doi.org/10.1016/j.cell.2015.02.020
+- Kirkwood, T. B. L. (1977). Evolution of ageing. *Nature*, 270(5635), 301–304. https://doi.org/10.1038/270301a0
+- Kirkwood, T. B. L., & Austad, S. N. (2000). Why do we age? *Nature*, 408(6809), 233–238. https://doi.org/10.1038/35041682
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
 - Medawar, P. B. (1952). *An unsolved problem of biology*. London: H. K. Lewis.
-- Partridge, L., Deelen, J., & Slagboom, P. E. (2018). Facing up to the global challenges of ageing. *Nature*, 561(7721), 45–56.
-- Ruby, J. G., Wright, K. M., Rand, K. A., et al. (2018). Estimates of the heritability of human longevity are substantially inflated due to assortative mating. *Genetics*, 210(3), 1109–1124.
-- Williams, G. C. (1957). Pleiotropy, natural selection, and the evolution of senescence. *Evolution*, 11(4), 398–411.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+- Partridge, L., Deelen, J., & Slagboom, P. E. (2018). Facing up to the global challenges of ageing. *Nature*, 561(7721), 45–56. https://doi.org/10.1038/s41586-018-0457-8
+- Ruby, J. G., Wright, K. M., Rand, K. A., et al. (2018). Estimates of the heritability of human longevity are substantially inflated due to assortative mating. *Genetics*, 210(3), 1109–1124. https://doi.org/10.1534/genetics.118.301613
+- Williams, G. C. (1957). Pleiotropy, natural selection, and the evolution of senescence. *Evolution*, 11(4), 398–411. https://doi.org/10.1111/j.1558-5646.1957.tb02911.x

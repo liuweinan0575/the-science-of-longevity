@@ -6,6 +6,7 @@
 
 细胞感知营养主要靠几条信号通路。它们彼此交叉，形成一张网：**mTOR** 感知氨基酸、生长因子和能量状态，**AMPK** 感知细胞能量是否不足，**胰岛素/IGF-1 信号**传递全身的营养水平，**sirtuins** 则依赖 NAD+ 水平，反映细胞的能量代谢状态。这四条通路的共同特点是：它们都随营养变化，并且与寿命或衰老密切相关。
 
+![图 7-1 营养感应通路：生长与修复的权衡](assets/images/fig-4-1-nutrient-sensing.png)
 ## 7.2 mTOR：生长的总开关
 
 mTOR（mechanistic target of rapamycin，哺乳动物雷帕霉素靶蛋白）是一类丝氨酸/苏氨酸激酶，在细胞中形成 mTORC1 和 mTORC2 两个复合体。mTORC1 是营养感应的核心：当氨基酸充足、生长因子信号强时，mTORC1 被激活，促进蛋白质合成、细胞生长和增殖，同时抑制自噬；当营养不足时，mTORC1 被抑制，细胞转向节省能量、清除受损成分的状态。
@@ -38,6 +39,18 @@ Sirtuins 需要 NAD+ 作为辅因子，而 NAD+ 水平随年龄下降。这引�
 
 把这套网络简单理解成「关掉生长、开启修复就能长寿」是危险的。生长信号对维持肌肉、骨骼和免疫系统同样必要。老年人体重下降、肌肉流失本身就是不良预后的信号。所以，营养感应通路的研究指向的不是「越少吃越好」，而是如何在不损害功能的前提下，避免长期营养过剩、保持代谢灵活性和修复能力。这也是后面讨论饮食与运动处方时的基础。
 
+## 常见误区
+
+- **误区：抑制 mTOR 越多越好，雷帕霉素可以随便吃。** 事实：雷帕霉素有免疫抑制等副作用，未获批用于抗衰老，健康人不应自行服用。
+- **误区：二甲双胍是长寿药，健康人也该吃。** 事实：抗衰证据主要来自观察性研究和动物实验，TAME 试验尚无结论，需医生评估。
+- **误区：白藜芦醇等「Sirtuins 激活剂」能模拟热量限制。** 事实：人体证据薄弱，不能等同于热量限制。
+
+## 行动清单
+
+- [ ] 把运动、控制体重和均衡饮食作为调节营养感应通路的首选。
+- [ ] 不自行购买处方药雷帕霉素或二甲双胍用于抗衰。
+- [ ] 看到药物抗衰新闻时，先分清动物实验、观察性研究和随机对照试验。
+
 ## 本章要点
 
 - 细胞通过 mTOR、AMPK、胰岛素/IGF-1 和 sirtuins 等通路感知营养状态，决定「生长」还是「修复」。
@@ -45,14 +58,13 @@ Sirtuins 需要 NAD+ 作为辅因子，而 NAD+ 水平随年龄下降。这引�
 - 二甲双胍、运动等通过 AMPK 发挥作用，其长期抗衰效果仍在研究中。
 - 「营养感应通路」不是越抑制越好；过度抑制可能损害肌肉和免疫功能。
 
-## 参考文献
-
-- Barzilai, N., Crandall, J. P., Kritchevsky, S. B., & Espeland, M. A. (2016). Metformin as a tool to target aging. *Cell Metabolism*, 23(6), 1060–1065.
-- Fontana, L., & Partridge, L. (2015). Promoting health and longevity through diet: From model organisms to humans. *Cell*, 161(1), 106–118.
-- Harrison, D. E., Strong, R., Sharp, Z. D., et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. *Nature*, 460(7253), 392–395.
-- Kanfi, Y., Naiman, S., Amir, G., et al. (2012). The sirtuin SIRT6 regulates lifespan in male mice. *Nature*, 483(7388), 218–221.
-- Kennedy, B. K., & Lamming, D. W. (2016). The mechanistic target of rapamycin: The grand conductor of metabolism and aging. *Cell Metabolism*, 23(6), 990–1003.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
-- Mannick, J. B., Del Giudice, G., Lattanzi, M., et al. (2014). mTOR inhibition improves immune function in the elderly. *Science Translational Medicine*, 6(268), 268ra179.
-- Mannick, J. B., Morris, M., Hockey, H.-P., et al. (2018). TORC1 inhibition enhances immune function and reduces infections in the elderly. *Science Translational Medicine*, 10(449), eaaq1564.
-- Willcox, B. J., Donlon, T. A., He, Q., et al. (2008). FOXO3A genotype is strongly associated with human longevity. *Proceedings of the National Academy of Sciences*, 105(37), 13987–13992.
+## 参考文献与延伸阅读
+- Barzilai, N., Crandall, J. P., Kritchevsky, S. B., & Espeland, M. A. (2016). Metformin as a tool to target aging. *Cell Metabolism*, 23(6), 1060–1065. https://doi.org/10.1016/j.cmet.2016.05.011
+- Fontana, L., & Partridge, L. (2015). Promoting health and longevity through diet: From model organisms to humans. *Cell*, 161(1), 106–118. https://doi.org/10.1016/j.cell.2015.02.020
+- Harrison, D. E., Strong, R., Sharp, Z. D., et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. *Nature*, 460(7253), 392–395. https://doi.org/10.1038/nature08221
+- Kanfi, Y., Naiman, S., Amir, G., et al. (2012). The sirtuin SIRT6 regulates lifespan in male mice. *Nature*, 483(7388), 218–221. https://doi.org/10.1038/nature10815
+- Kennedy, B. K., & Lamming, D. W. (2016). The mechanistic target of rapamycin: The grand conductor of metabolism and aging. *Cell Metabolism*, 23(6), 990–1003. https://doi.org/10.1016/j.cmet.2016.05.009
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Mannick, J. B., Del Giudice, G., Lattanzi, M., et al. (2014). mTOR inhibition improves immune function in the elderly. *Science Translational Medicine*, 6(268), 268ra179. https://doi.org/10.1126/scitranslmed.3009892
+- Mannick, J. B., Morris, M., Hockey, H.-P., et al. (2018). TORC1 inhibition enhances immune function and reduces infections in the elderly. *Science Translational Medicine*, 10(449), eaaq1564. https://doi.org/10.1126/scitranslmed.aaq1564
+- Willcox, B. J., Donlon, T. A., He, Q., et al. (2008). FOXO3A genotype is strongly associated with human longevity. *Proceedings of the National Academy of Sciences*, 105(37), 13987–13992. https://doi.org/10.1073/pnas.0801030105

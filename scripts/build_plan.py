@@ -83,12 +83,25 @@ def build_readme_block(parts, appendices, ch_ov, ap_ov):
         "## Todolist / 写作计划",
         "",
         "> 与网站「写作计划」页面（`website/plan.html`）同步。",
-        "> 流程：中文初稿 ✅ → 逐章精修 ⬜ → 中译英（zh → en）⬜。",
+        "> 流程：中文初稿 ✅ → 逐章精修（Handbook v0.2）✅ → 中译英（zh → en）⬜。",
         "",
         f"- [x] 中文初稿完成：{ch_total} 章 + {len(appendices)} 个附录",
         f"- [{'x' if ch_ref == ch_total else ' '}] 逐章精修：{ch_ref} / {ch_total} 章",
         f"- [{'x' if ap_ref == len(appendices) else ' '}] 附录精修：{ap_ref} / {len(appendices)} 篇",
         f"- [ ] 中译英（zh → en）：0 / {ch_total} 章（全部精修完成后开始）",
+        "",
+        "### 版本路线：Handbook（简化版）→ Masterpiece（巨作版）",
+        "",
+        "- [x] **Handbook v0.1**：52 章 + 8 个附录的简化版，定位为总纲、索引与公众版。",
+        "- [x] **Handbook v0.2（当前）**：统一章末体例（要点/误区/行动清单/参考文献与延伸阅读）、扩充 19 个短章、新增 12 幅核心图、253 条文献补 DOI、网站全文搜索。",
+        "- [ ] **中译英（zh → en）**：逐章精修完成后启动，并同步网站。",
+        "- [ ] **Masterpiece 规划**：在 Handbook 基础上扩写为多卷本巨作；每个核心知识点可扩展为一卷甚至一本书（如细胞衰老、热量限制与轻断食、运动与长寿、蓝区与长寿村、NAD+ 等）。",
+        "  - [ ] 确定 Masterpiece 的定位、读者、卷册结构与发布形式（建议 6–8 卷：衰老机制、抗衰干预、长寿实践、全生命周期、社会与长寿村、论文与概念、平台与可视化）",
+        "  - [ ] 制定 Handbook 与 Masterpiece 的差异规范（深度、叙事、证据、图表、审校、版式）",
+        "  - [ ] 选择 1 个试点卷（如「细胞衰老」或「热量限制与轻断食」）先做样章",
+        "  - [ ] 建立共享资料库、引用库与知识图谱，Handbook ↔ Masterpiece 双向关联",
+        "  - [ ] 分卷撰写、专家审读、版本冻结（一卷一卷发布）",
+        "  - [ ] 网站增加 Masterpiece 阅读区与版本切换",
         "",
         "| 章节 | 精修 | 中译英 |",
         "|---|---|---|",
@@ -186,11 +199,13 @@ def build_plan_html(parts, appendices, ch_ov, ap_ov):
       </a>
       <nav class="nav" aria-label="主导航">
         <a href="index.html">首页</a>
-        <a href="read/index.html">阅读全书</a>
+        <a href="read/index.html">Handbook</a>
+        <a href="masterpiece/index.html">Masterpiece</a>
         <a href="bluezones.html">长寿地图</a>
         <a href="life.html">一生</a>
         <a href="map.html">自律一周</a>
         <a href="knowledge.html">知识图谱</a>
+        <a href="search.html">搜索</a>
         <a href="plan.html" class="active">写作计划</a>
         <a href="index.html#support">支持</a>
         <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a>
@@ -203,7 +218,7 @@ def build_plan_html(parts, appendices, ch_ov, ap_ov):
       <header class="map-header">
         <p class="eyebrow">Writing Plan</p>
         <h1>写作计划</h1>
-        <p class="lead">当前路线：中文初稿已完成 → 逐章精修 → 中译英（zh → en）。本页与 <a href="{REPO_URL}/blob/main/README.md">README.md 的 Todolist</a> 同步。</p>
+        <p class="lead">当前进度：Handbook v0.2 精修版已完成 → 中译英（zh → en）。本页与 <a href="{REPO_URL}/blob/main/README.md">README.md 的 Todolist</a> 同步。</p>
       </header>
 
       <section class="plan-stages" aria-label="总体阶段">
@@ -216,6 +231,37 @@ def build_plan_html(parts, appendices, ch_ov, ap_ov):
         <strong>精修范围：</strong>逐章核对事实、术语与引用、表述与难度概念，统一体例与证据等级；精修完成后再启动英文翻译（当前仅中译英），英文版保持与中文版相同的文件路径与章节结构。
       </p>
 
+      <section class="plan-roadmap" aria-label="版本路线">
+        <h2>版本路线：Handbook（简化版）→ Masterpiece（巨作版）</h2>
+        <div class="roadmap-grid">
+          <div class="roadmap-card current">
+            <span>V0.2</span>
+            <h3>Handbook（精修版）</h3>
+            <p>当前版本：52 章 + 8 个附录 + 12 幅核心图 + 全文搜索，定位为总纲、索引与公众版。</p>
+          </div>
+          <div class="roadmap-card">
+            <span>V0.3</span>
+            <h3>中译英与持续精修</h3>
+            <p>中译英（zh → en）→ 多语言与网站同步 → 按读者反馈持续修订。</p>
+          </div>
+          <div class="roadmap-card">
+            <span>V2</span>
+            <h3>Masterpiece（巨作版）</h3>
+            <p>在 Handbook 基础上扩写为多卷本巨作；每个核心知识点可扩展为一卷甚至一本书。</p>
+          </div>
+        </div>
+        <ul class="roadmap-list">
+          <li>✅ 已完成 Handbook v0.2：统一章末体例、扩充 19 个短章、新增 12 幅图、253 条文献补 DOI、全文搜索与版本标识。</li>
+          <li>✅ 已建立 Masterpiece 知识单元表与 7 卷结构；试点卷《细胞衰老》完成十章初稿，网站 <a href="masterpiece/index.html">Masterpiece 专区</a> 已由 Python 自动生成。</li>
+          <li>确定 Masterpiece 的定位、读者、卷册结构与发布形式（建议 6–8 卷：衰老机制、抗衰干预、长寿实践、全生命周期、社会与长寿村、论文与概念、平台与可视化）。</li>
+          <li>制定 Handbook 与 Masterpiece 的差异规范（深度、叙事、证据、图表、审校、版式）。</li>
+          <li>选择 1 个试点卷（如「细胞衰老」或「热量限制与轻断食」）先做样章。</li>
+          <li>建立共享资料库、引用库与知识图谱，Handbook ↔ Masterpiece 双向关联。</li>
+          <li>分卷撰写、专家审读、版本冻结（一卷一卷发布）。</li>
+          <li>网站增加 Masterpiece 阅读区与版本切换。</li>
+        </ul>
+      </section>
+
       {''.join(part_html)}
       {ap_html}
     </div>
@@ -223,7 +269,7 @@ def build_plan_html(parts, appendices, ch_ov, ap_ov):
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>长寿的科学：从衰老机制到抗衰实践 · 初稿</p>
+      <p>长寿的科学：从衰老机制到抗衰实践 · Handbook v0.2</p>
       <p class="muted">本书为科普读物，不构成医疗建议。 · <a href="index.html#support">支持这本书</a></p>
     </div>
   </footer>

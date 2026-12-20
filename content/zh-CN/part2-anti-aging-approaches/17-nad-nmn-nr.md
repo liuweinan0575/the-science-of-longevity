@@ -44,6 +44,18 @@ NAD+ 本身不稳定，口服后会被消化酶分解，所以补充剂通常使
 
 所以，如果读者想尝试，最好在了解产品来源和自身健康状况的前提下，把它当作一种「可能有小幅代谢益处」的选择，而不是「抗衰老药」。更可靠的做法仍是运动、合理饮食、充足睡眠和控制体重，这些方法对 NAD+ 通路也有积极影响。
 
+## 常见误区
+
+- **误区：NAD+ 水平越高越好，补 NMN/NR 就能抗衰。** 事实：NAD+ 随年龄下降，但补充前体的人体结局证据有限，没有寿命证据。
+- **误区：NMN 是「不老药」。** 事实：现有研究多为动物实验和短期人体指标研究，监管和产品质量参差不齐。
+- **误区：NAD+ 补剂没有副作用，可以大剂量吃。** 事实：长期安全性未知，并可能与其他药物相互作用。
+
+## 行动清单
+
+- [ ] 不把 NMN/NR 当作确定的抗衰药物；如要尝试，先查产品来源和监管信息。
+- [ ] 优先通过运动、睡眠和健康饮食改善代谢。
+- [ ] 不要仅因「NAD+ 随年龄下降」就购买昂贵补剂。
+
 ## 本章要点
 
 - NAD+ 是能量代谢和 DNA 修复的重要辅酶，也随年龄下降；NMN 和 NR 是它的前体。
@@ -51,12 +63,11 @@ NAD+ 本身不稳定，口服后会被消化酶分解，所以补充剂通常使
 - 人体试验表明 NMN/NR 可以升高 NAD+、短期耐受性良好，但对代谢指标的影响不一致，没有寿命证据。
 - 监管和产品质量参差不齐；不应把 NMN/NR 当作确定的抗衰老药物。
 
-## 参考文献
-
+## 参考文献与延伸阅读
 - Covarrubias, A. J., Perrone, R., Grozio, A., & Verdin, E. (2021). NAD+ metabolism and its roles in health and disease. *Nature Reviews Molecular Cell Biology*, 22(2), 119–141.
-- Dollerup, O. L., Christensen, B., Svart, M., et al. (2018). A randomized placebo-controlled clinical trial of nicotinamide riboside in obese men: Safety, insulin-sensitivity, and lipid-mobilizing effects. *American Journal of Clinical Nutrition*, 108(2), 343–353.
-- Elhassan, Y. S., Kluckova, K., Fletcher, R. S., et al. (2019). Nicotinamide riboside augments the aged human skeletal muscle NAD+ metabolome and induces transcriptomic and anti-inflammatory signatures. *Cell Reports*, 28(7), 1717–1728.e6.
-- Martens, C. R., Denman, B. A., Mazzo, M. R., et al. (2018). Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults. *Nature Communications*, 9(1), 1286.
-- Rajman, L., Chwalek, K., & Sinclair, D. A. (2018). Therapeutic potential of NAD-boosting molecules: The in vivo evidence. *Cell Metabolism*, 27(3), 529–547.
-- Yoshino, M., Yoshino, J., Kayser, B. D., et al. (2021). Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women. *Science*, 372(6547), 1224–1229.
-- Zhang, H., Ryu, D., Wu, Y., et al. (2016). NAD+ repletion improves mitochondrial and stem cell function and enhances life span in mice. *Science*, 352(6292), 1436–1443.
+- Dollerup, O. L., Christensen, B., Svart, M., et al. (2018). A randomized placebo-controlled clinical trial of nicotinamide riboside in obese men: Safety, insulin-sensitivity, and lipid-mobilizing effects. *American Journal of Clinical Nutrition*, 108(2), 343–353. https://doi.org/10.1093/ajcn/nqy132
+- Elhassan, Y. S., Kluckova, K., Fletcher, R. S., et al. (2019). Nicotinamide riboside augments the aged human skeletal muscle NAD+ metabolome and induces transcriptomic and anti-inflammatory signatures. *Cell Reports*, 28(7), 1717–1728.e6. https://doi.org/10.1016/j.celrep.2019.07.043
+- Martens, C. R., Denman, B. A., Mazzo, M. R., et al. (2018). Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults. *Nature Communications*, 9(1), 1286. https://doi.org/10.1038/s41467-018-03421-7
+- Rajman, L., Chwalek, K., & Sinclair, D. A. (2018). Therapeutic potential of NAD-boosting molecules: The in vivo evidence. *Cell Metabolism*, 27(3), 529–547. https://doi.org/10.1016/j.cmet.2018.02.011
+- Yoshino, M., Yoshino, J., Kayser, B. D., et al. (2021). Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women. *Science*, 372(6547), 1224–1229. https://doi.org/10.1126/science.abe9985
+- Zhang, H., Ryu, D., Wu, Y., et al. (2016). NAD+ repletion improves mitochondrial and stem cell function and enhances life span in mice. *Science*, 352(6292), 1436–1443. https://doi.org/10.1126/science.aaf2693

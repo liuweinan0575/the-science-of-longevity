@@ -8,6 +8,7 @@
 
 睡眠需求存在个体差异。判断睡眠是否足够的一个简单标准是：白天是否精神、是否需要靠大量咖啡因维持、周末是否需要补觉很久。如果工作日每天靠闹钟「硬起床」、周末睡到中午，说明平时睡眠不足。
 
+![图 34-1 睡眠时长与健康风险：U 形关系示意](assets/images/fig-9-1-sleep-u.png)
 ## 34.2 规律比总时长更重要
 
 人体生物钟喜欢规律。每天大致在同一时间睡觉、同一时间起床（包括周末），有助于稳定昼夜节律，改善入睡和醒来的质量。如果你需要调整作息，可以每天提前或推迟 15–30 分钟，逐步过渡。
@@ -26,7 +27,19 @@
 - **不要在床上焦虑**：如果躺下约 20 分钟仍睡不着，起来做点平静的事，有困意再回床。
 - **记录睡眠日记**：连续一两周记录上床时间、入睡时间、醒来次数和白天状态，有助于发现规律，也方便就医时提供给医生。
 
-## 34.4 什么时候该看医生
+## 34.4 安眠药、褪黑素与助眠产品
+
+失眠时最容易做的选择是「吃一片药」，但药物并不是首选。美国医师学会的指南建议，慢性失眠的一线治疗是失眠认知行为治疗（CBT-I），包括睡眠限制、刺激控制、认知调整和放松训练等，效果持久且没有药物依赖风险（Qaseem et al., 2016）。CBT-I 可以通过睡眠门诊、心理治疗师或经过验证的在线课程完成，通常需要 4–8 周。
+
+安眠药（如苯二氮䓬类、非苯二氮䓬类镇静催眠药）只能短期、在医生指导下使用，长期使用可能出现耐受、依赖、白天嗜睡和跌倒风险，老年人尤其要谨慎。褪黑素不是「强效安眠药」，它对倒时差、轮班和部分昼夜节律紊乱可能有一定帮助，但对一般慢性失眠的效果有限（Sateia et al., 2017）。市面上各种「助眠软糖」「睡眠喷雾」大多缺乏可靠的人体试验，购买前先问：它解决了什么具体问题？有没有对照研究？
+
+## 34.5 特殊时期：轮班、育儿与倒时差
+
+轮班工作会打乱生物钟，长期夜班与代谢、心血管和情绪问题相关（Kecklund & Axelsson, 2016）。如果必须轮班，可以尽量保持「同一班次连续工作」，夜班后回家的路上戴墨镜、减少早晨强光，白天睡觉时用遮光窗帘，并在医生指导下决定是否需要小睡或咖啡因。夜班后开车要特别警惕困倦，必要时先小睡 20 分钟再上路。
+
+照顾婴儿、跨时区出差或倒时差时，核心策略都是「尽快固定起床时间 + 利用光照」：早晨多晒太阳，晚上减少强光；跨时区旅行时按目的地时间进餐和活动，而不是一直按出发地时间生活。倒时差短期内的褪黑素可能有帮助，但不要把它当作长期助眠药。
+
+## 34.6 什么时候该看医生
 
 如果出现以下情况，建议到睡眠专科或呼吸科就诊：
 
@@ -35,17 +48,35 @@
 - 睡眠中异常行为（如拳打脚踢、梦游）、不宁腿综合征；
 - 长期服用安眠药，需要调整或减停。
 
-慢性失眠的首选治疗是失眠认知行为治疗（CBT-I），它包括睡眠限制、刺激控制、认知调整等，效果持久且没有药物依赖风险（Qaseem et al., 2016）。安眠药只能短期、在医生指导下使用，长期使用可能产生耐受、依赖和跌倒风险。
+如果失眠同时伴有情绪低落、焦虑或对事情失去兴趣，也应告诉医生，因为情绪问题常常与失眠互为因果。
+
+## 常见误区
+
+- **误区：睡得越多越好，周末补觉能补回来。** 事实：长期睡眠超过 9 小时可能与健康风险相关，且常常是疾病的表现；周末补觉不能完全弥补工作日的睡眠债。
+- **误区：喝酒能帮助睡眠。** 事实：酒精可能让人更快入睡，但会破坏后半夜的睡眠结构、加重打鼾和睡眠呼吸暂停。
+- **误区：失眠就吃安眠药，方便有效。** 事实：慢性失眠的首选是 CBT-I；安眠药只适合短期、在医生指导下使用，长期使用有依赖和跌倒风险。
+- **误区：褪黑素是天然的，所以可以随便吃、长期吃。** 事实：褪黑素对倒时差可能有一些帮助，但对一般慢性失眠效果有限，长期安全性数据不足。
+
+## 行动清单
+
+- [ ] 连续一周记录上床时间、起床时间和白天精神状态，找出自己的平均睡眠时长。
+- [ ] 设一个固定的起床时间，包括周末，连续坚持两周。
+- [ ] 起床后 30 分钟内到户外或窗边接触自然光 15–30 分钟。
+- [ ] 把咖啡因截止时间设在下午 2 点前，睡前 3 小时不饮酒。
+- [ ] 如果躺下 20 分钟仍睡不着，起身做安静的事，有困意再回床。
+- [ ] 如果打鼾伴呼吸暂停、白天嗜睡或失眠超过三个月，预约睡眠门诊或呼吸科。
 
 ## 本章要点
 
 - 成年人建议每晚睡 7 小时以上；长期少于 6 小时或超过 9 小时都与健康风险相关。
 - 规律作息和早晨光照是调节生物钟的关键；注意咖啡因、酒精和屏幕光的影响。
 - 改善睡眠的环境和行为措施包括：固定睡前程序、安静凉爽的卧室、规律运动、睡不着就起床。
-- 打鼾伴呼吸暂停、长期失眠等情况应就医；慢性失眠首选 CBT-I，而非长期安眠药。
+- 安眠药只适合短期、在医生指导下使用；褪黑素对倒时差可能有用，但不是慢性失眠的常规治疗。
+- 打鼾伴呼吸暂停、长期失眠等情况应就医；慢性失眠首选 CBT-I。
 
-## 参考文献
-
-- Hirshkowitz, M., Whiton, K., Albert, S. M., et al. (2015). National Sleep Foundation's sleep time duration recommendations: Methodology and results summary. *Sleep Health*, 1(1), 40–43.
-- Qaseem, A., Kansagara, D., Forciea, M. A., et al. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. *Annals of Internal Medicine*, 165(2), 125–133.
-- Watson, N. F., Badr, M. S., Belenky, G., et al. (2015). Recommended amount of sleep for a healthy adult: A joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. *Sleep*, 38(6), 843–844.
+## 参考文献与延伸阅读
+- Hirshkowitz, M., Whiton, K., Albert, S. M., et al. (2015). National Sleep Foundation's sleep time duration recommendations: Methodology and results summary. *Sleep Health*, 1(1), 40–43. https://doi.org/10.1016/j.sleh.2014.12.010
+- Kecklund, G., & Axelsson, J. (2016). Health consequences of shift work and insufficient sleep. *BMJ*, 355, i5210. https://doi.org/10.1136/bmj.i5210
+- Qaseem, A., Kansagara, D., Forciea, M. A., et al. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. *Annals of Internal Medicine*, 165(2), 125–133. https://doi.org/10.7326/m15-2175
+- Sateia, M. J., Buysse, D. J., Krystal, A. D., Neubauer, D. N., & Heald, J. L. (2017). Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: An American Academy of Sleep Medicine clinical practice guideline. *Journal of Clinical Sleep Medicine*, 13(2), 307–349. https://doi.org/10.5664/jcsm.6470
+- Watson, N. F., Badr, M. S., Belenky, G., et al. (2015). Recommended amount of sleep for a healthy adult: A joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. *Sleep*, 38(6), 843–844. https://doi.org/10.5665/sleep.4716

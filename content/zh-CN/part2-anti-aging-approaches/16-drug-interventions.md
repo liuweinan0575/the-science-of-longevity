@@ -44,6 +44,18 @@
 
 另一个需要警惕的现象是「超适应证用药」：一些机构把用于器官移植或糖尿病的药包装成「长寿处方」，给健康人开具。这样的做法既缺乏充分证据，也可能带来健康风险和法律纠纷。对普通人来说，除非参与正规临床试验，或经专科医生评估存在明确适应证，否则不应使用这些药物来「抗衰」。
 
+## 常见误区
+
+- **误区：雷帕霉素、二甲双胍是「长寿药」，健康人应该吃。** 事实：它们未获批用于抗衰老，证据有限且各有副作用，不可自行使用。
+- **误区：老药新用很快就能成功。** 事实：许多候选药物在临床终点失败，衰老本身尚未被监管机构承认为适应证。
+- **误区：动物延寿就等于人类延寿。** 事实：物种、剂量和用药时机差异很大，必须经过人体随机对照试验。
+
+## 行动清单
+
+- [ ] 不自行购买处方药用于抗衰；如因其他疾病正在服用，与医生讨论获益与风险。
+- [ ] 关注正规临床试验（如 TAME）的结果，而不是自媒体标题。
+- [ ] 把预算优先放在运动和饮食上。
+
 ## 本章要点
 
 - 老药新用可以缩短抗衰老药物研发的时间，但衰老不是监管机构承认的适应证，验证仍需具体临床终点。
@@ -51,12 +63,11 @@
 - 二甲双胍的「抗衰」证据主要来自观察性研究和动物实验，TAME 试验尚未给出结论，健康人不应自行服用。
 - 阿卡波糖、17α-雌二醇、SGLT2 抑制剂等仍在研究阶段；任何处方药都需医生评估，不可自行使用。
 
-## 参考文献
-
-- Barzilai, N., Crandall, J. P., Kritchevsky, S. B., & Espeland, M. A. (2016). Metformin as a tool to target aging. *Cell Metabolism*, 23(6), 1060–1065.
-- Harrison, D. E., Strong, R., Sharp, Z. D., et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. *Nature*, 460(7253), 392–395.
-- Harrison, D. E., Strong, R., Allison, D. B., et al. (2014). Acarbose, 17-α-estradiol, and nordihydroguaiaretic acid extend mouse lifespan preferentially in males. *Aging Cell*, 13(2), 273–282.
-- Mannick, J. B., Del Giudice, G., Lattanzi, M., et al. (2014). mTOR inhibition improves immune function in the elderly. *Science Translational Medicine*, 6(268), 268ra179.
-- Mannick, J. B., Morris, M., Hockey, H.-P., et al. (2018). TORC1 inhibition enhances immune function and reduces infections in the elderly. *Science Translational Medicine*, 10(449), eaaq1564.
-- Miller, R. A., Harrison, D. E., Astle, C. M., et al. (2007). An Aging Interventions Testing Program: Study design and interim report. *Aging Cell*, 6(4), 565–575.
+## 参考文献与延伸阅读
+- Barzilai, N., Crandall, J. P., Kritchevsky, S. B., & Espeland, M. A. (2016). Metformin as a tool to target aging. *Cell Metabolism*, 23(6), 1060–1065. https://doi.org/10.1016/j.cmet.2016.05.011
+- Harrison, D. E., Strong, R., Allison, D. B., et al. (2014). Acarbose, 17-α-estradiol, and nordihydroguaiaretic acid extend mouse lifespan preferentially in males. *Aging Cell*, 13(2), 273–282. https://doi.org/10.1111/acel.12170
+- Harrison, D. E., Strong, R., Sharp, Z. D., et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. *Nature*, 460(7253), 392–395. https://doi.org/10.1038/nature08221
+- Mannick, J. B., Del Giudice, G., Lattanzi, M., et al. (2014). mTOR inhibition improves immune function in the elderly. *Science Translational Medicine*, 6(268), 268ra179. https://doi.org/10.1126/scitranslmed.3009892
+- Mannick, J. B., Morris, M., Hockey, H.-P., et al. (2018). TORC1 inhibition enhances immune function and reduces infections in the elderly. *Science Translational Medicine*, 10(449), eaaq1564. https://doi.org/10.1126/scitranslmed.aaq1564
+- Miller, R. A., Harrison, D. E., Astle, C. M., et al. (2007). An Aging Interventions Testing Program: Study design and interim report. *Aging Cell*, 6(4), 565–575. https://doi.org/10.1111/j.1474-9726.2007.00311.x
 - Selvarani, R., Mohammed, S., & Richardson, A. (2021). Effect of rapamycin on aging and age-related diseases—has the time come? *GeroScience*, 43(3), 1135–1158.

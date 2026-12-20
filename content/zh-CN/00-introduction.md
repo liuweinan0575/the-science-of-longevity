@@ -18,6 +18,19 @@
 
 第五，富人、普通人和长寿村的差别，能告诉我们什么？第五篇讨论富人与普通人在抗衰老上的资源差异：钱能买到什么，买不到什么。第六篇把目光投向世界上的长寿地区：冲绳、撒丁岛、伊卡里亚、尼科亚、洛马林达，以及香港、新加坡等高地。长寿村的经验值得看，但也需要拆开看：哪些是真的，哪些是数据造成的假象，哪些可以复制，哪些无法复制。
 
+## 如何使用这本手册
+
+这本书既可以从头读到尾，也可以按需要查阅。几种常见的读法：
+
+- **只想快速抓住重点**：读导论、第 2 章（衰老的十二个标志）、第 30 章（健康寿命优先）、第 44 章（各年龄段行动清单）和第 52 章（如何复制长寿村的经验），大约一个下午可以读完。
+- **想了解衰老机制**：从第一篇第 1–12 章按顺序读；每章末尾的「本章要点」可以当作复习提纲。
+- **想判断某种抗衰方法或产品**：直接查第二篇对应章节和附录 C 的「证据速查表」；先看证据等级，再看适用人群和风险。
+- **想马上开始行动**：读第三篇第 30–38 章（运动、饮食、睡眠、心理社交、体检、慢病管理）和第四篇第 39–44 章（按年龄的行动清单）；附录 D「自律的一周」可以当作执行模板。
+- **关心贫富差距与长寿地区**：读第五篇（第 45–48 章）和第六篇（第 49–52 章）。
+- **想继续查资料**：附录 A（健康寿命自评）、附录 B（分年龄筛查清单）、附录 C（证据速查表）、附录 D（自律的一周）、附录 E（研究论文专题）、附录 F（概念解释）、附录 G（从细胞到人的一生）、附录 H（参考文献与阅读）可供查阅；配套网站的「知识图谱」「一生」「长寿地图」页面也可以交互查看。
+
+每一章的正文之后，依次有「本章要点」「常见误区」「行动清单」和「参考文献与延伸阅读」。时间有限的读者可以先看要点和误区，再决定是否回到正文；「行动清单」里的条目可以逐项勾选，不必一次全部做到。
+
 关于证据，本书做出一个约定。每当提到一种干预或结论，我们尽量标明它来自哪一类研究：
 
 - **A 级**：人体随机对照试验（randomized controlled trial, RCT）及其系统综述与荟萃分析；
@@ -32,10 +45,10 @@
 
 衰老是每个人都无法回避的事。但老得快一点还是慢一点，健康的时间长一点还是短一点，其中有一部分确实掌握在我们手里。这本书想做的，就是把这部分讲清楚。
 
-## 参考文献
+## 参考文献与延伸阅读
 
-- World Health Organization. (2022). *World health statistics 2022: Monitoring health for the SDGs, sustainable development goals*. Geneva: World Health Organization.
 - Fries, J. F. (1980). Aging, natural death, and the compression of morbidity. *New England Journal of Medicine*, 303(3), 130–135.
-- Olshansky, S. J. (2018). From lifespan to healthspan. *JAMA*, 320(13), 1323–1324.
 - López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+- Olshansky, S. J. (2018). From lifespan to healthspan. *JAMA*, 320(13), 1323–1324.
 - Partridge, L., Deelen, J., & Slagboom, P. E. (2018). Facing up to the global challenges of ageing. *Nature*, 561(7721), 45–56.
+- World Health Organization. (2022). *World health statistics 2022: Monitoring health for the SDGs, sustainable development goals*. Geneva: World Health Organization.

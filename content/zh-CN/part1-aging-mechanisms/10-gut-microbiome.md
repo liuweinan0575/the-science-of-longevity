@@ -52,6 +52,18 @@
 
 「肠道排毒」「肠道菌群检测然后定制补剂」等商业方案，目前多为概念营销。检测报告和私人定制的益生菌配方，缺乏足够的临床验证；在大多数情况下，与其花钱买「好菌」，不如先吃够多样的植物性食物。
 
+## 常见误区
+
+- **误区：益生菌、「肠道年轻化」产品能抗衰。** 事实：益生菌作用具有菌株特异性，健康人用于抗衰缺乏证据。
+- **误区：百岁老人的菌群就是「长寿菌群」，照搬就能长寿。** 事实：菌群差异复杂，因果不明，个体差异很大。
+- **误区：排毒、清肠能改善菌群。** 事实：没有科学依据，灌肠等操作还有风险。
+
+## 行动清单
+
+- [ ] 每天吃足量膳食纤维（蔬菜、豆类、全谷物），可适量尝试发酵食品。
+- [ ] 合理使用抗生素，不自行滥用。
+- [ ] 若长期腹泻、便秘、便血或不明原因体重下降，及时就医，而不是只补益生菌。
+
 ## 本章要点
 
 - 肠道菌群参与消化、维生素合成、免疫调节和屏障维护；菌群失调是 2023 年新增的衰老标志。
@@ -59,11 +71,10 @@
 - 菌群可能通过慢性炎症、代谢产物和免疫调节影响衰老，但人体因果证据仍有限。
 - 多吃膳食纤维、适量发酵食品、合理使用抗生素，是目前最可靠的做法；益生菌和粪菌移植抗衰老证据不足。
 
-## 参考文献
-
-- Biagi, E., Franceschi, C., Rampelli, S., et al. (2016). Gut microbiota and extreme longevity. *Current Biology*, 26(11), 1480–1485.
-- Lynch, S. V., & Pedersen, O. (2016). The human intestinal microbiome in health and disease. *New England Journal of Medicine*, 375(24), 2369–2379.
-- O'Toole, P. W., & Jeffery, I. B. (2015). Gut microbiota and aging. *Science*, 350(6265), 1214–1215.
-- Wastyk, H. C., Fragiadakis, G. K., Perelman, D., et al. (2021). Gut-microbiota-targeted diets modulate human immune status. *Cell*, 184(16), 4137–4153.e14.
-- Wilmanski, T., Diener, C., Rappaport, N., et al. (2021). Gut microbiome pattern reflects healthy ageing and predicts survival in humans. *Nature Metabolism*, 3(2), 274–286.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+## 参考文献与延伸阅读
+- Biagi, E., Franceschi, C., Rampelli, S., et al. (2016). Gut microbiota and extreme longevity. *Current Biology*, 26(11), 1480–1485. https://doi.org/10.1016/j.cub.2016.04.016
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Lynch, S. V., & Pedersen, O. (2016). The human intestinal microbiome in health and disease. *New England Journal of Medicine*, 375(24), 2369–2379. https://doi.org/10.1056/nejmra1600266
+- O'Toole, P. W., & Jeffery, I. B. (2015). Gut microbiota and aging. *Science*, 350(6265), 1214–1215. https://doi.org/10.1126/science.aac8469
+- Wastyk, H. C., Fragiadakis, G. K., Perelman, D., et al. (2021). Gut-microbiota-targeted diets modulate human immune status. *Cell*, 184(16), 4137–4153.e14. https://doi.org/10.1016/j.cell.2021.06.019
+- Wilmanski, T., Diener, C., Rappaport, N., et al. (2021). Gut microbiome pattern reflects healthy ageing and predicts survival in humans. *Nature Metabolism*, 3(2), 274–286. https://doi.org/10.1038/s42255-021-00348-0

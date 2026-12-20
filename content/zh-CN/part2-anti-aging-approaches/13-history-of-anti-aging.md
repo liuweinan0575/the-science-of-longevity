@@ -32,6 +32,18 @@
 
 接下来的章节会逐一介绍目前常见的抗衰思路。每一种方法，我们都会问三个问题：它是针对哪个衰老机制；证据来自哪个层次；它可能有什么风险。
 
+## 常见误区
+
+- **误区：古代或传统疗法经过时间检验，所以更安全有效。** 事实：许多曾被广泛使用的疗法后来被证明无效甚至有害。
+- **误区：现代抗衰科学只是另一种商业故事。** 事实：现代衰老研究有可检验的机制和证据标准，但仍需警惕营销。
+- **误区：抗衰是近年才出现的概念。** 事实：人类追求长寿历史悠久，变化的是验证方法。
+
+## 行动清单
+
+- [ ] 遇到抗衰产品时，先查它引用的研究类型、样本和发表时间。
+- [ ] 区分「机制上说得通」和「人体上被证明有效」。
+- [ ] 看历史案例时问一句：当时如何验证？今天有没有更好的研究？
+
 ## 本章要点
 
 - 人类对长寿的追求由来已久，古代炼金术和 20 世纪的器官、激素疗法大多因缺乏验证而失败或造成伤害。
@@ -39,10 +51,9 @@
 - 抗衰老产业往往把「科学」当作营销工具；监管上，衰老本身不是可批准的适应证。
 - 判断一种抗衰方法，要看机制、证据层次和风险，而不是故事和名人效应。
 
-## 参考文献
-
-- Hayflick, L. (1994). *How and why we age*. New York: Ballantine Books.
-- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297.
-- Kennedy, B. K., Berger, S. L., Brunet, A., et al. (2014). Geroscience: Linking aging to chronic disease. *Cell*, 159(4), 709–713.
+## 参考文献与延伸阅读
 - Austad, S. N. (2022). *Methuselah's zoo: What nature can teach us about living longer, healthier lives*. Cambridge, MA: MIT Press.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+- Hayflick, L. (1994). *How and why we age*. New York: Ballantine Books.
+- Kennedy, B. K., Berger, S. L., Brunet, A., et al. (2014). Geroscience: Linking aging to chronic disease. *Cell*, 159(4), 709–713. https://doi.org/10.1016/j.cell.2014.10.039
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297. https://doi.org/10.1093/gerona/57.8.b292

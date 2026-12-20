@@ -156,7 +156,7 @@
         + '</dl></div>';
     }).join("");
     const tags = r.tags.map(function (t) { return '<span class="tag">' + t + "</span>"; }).join("");
-    const link = '<a class="region-link" href="read/appendices/E-a-week-of-self-discipline.html" target="_blank" rel="noopener">查看附录 E「自律的一周」全文 →</a>';
+    const link = '<a class="region-link" href="read/appendices/D-a-week-of-self-discipline.html" target="_blank" rel="noopener">查看附录 D「自律的一周」全文 →</a>';
     panelEl.innerHTML =
       '<div class="panel-head"><div><h2>' + r.name + '</h2><p class="sub">' + r.name_en + " · " + r.country + '</p></div>'
       + '<span class="climate-pill" style="background:' + hexToSoft(r.color) + ';color:' + r.color + '">' + r.climate + "</span></div>"

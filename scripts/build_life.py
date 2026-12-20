@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Generate website/data/life.json and Appendix H from life_data.py.
+"""Generate website/data/life.json and Appendix G from life_data.py.
 
 Usage:
     python scripts/build_life.py
@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import life_data as ld  # noqa: E402
 
 SITE = ROOT / "website"
-APPENDIX = ROOT / "content" / "zh-CN" / "appendices" / "H-a-life-from-cell-to-person.md"
+APPENDIX = ROOT / "content" / "zh-CN" / "appendices" / "G-a-life-from-cell-to-person.md"
 
 
 def enrich():
@@ -48,7 +48,7 @@ def build_json():
 
 def build_appendix():
     lines = [
-        "# 附录 H 一生：从细胞到人",
+        "# 附录 G 一生：从细胞到人",
         "",
         "本附录把生命按层级拆开：**细胞 → 组织 → 器官 → 器官系统 → 人体**。每个层级都选取一个普通代表——普通体细胞（以成纤维细胞为例）、真皮结缔组织、心脏、循环系统和人体——描述它从形成到老年的生命阶段，并列出各个组成部件在不同阶段的特征。",
         "",
@@ -56,7 +56,7 @@ def build_appendix():
         "",
     ]
     for i, lv in enumerate(ld.LEVELS, 1):
-        lines.append(f"## H.{i} {lv['name']}的一生：{lv['representative']}")
+        lines.append(f"## G.{i} {lv['name']}的一生：{lv['representative']}")
         lines.append("")
         lines.append(f"> {lv['tagline']}")
         lines.append("")

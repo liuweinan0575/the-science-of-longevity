@@ -44,6 +44,18 @@ SASP 的作用可以概括为三类。第一，招募免疫细胞来清除衰老
 
 至于抗炎药物（如非甾体抗炎药、糖皮质激素）和 senolytics，不应作为普通人自行使用的「抗衰手段」：长期抗炎可能削弱对感染的防御，senolytics 的安全性数据仍在积累。这个领域的前景值得关注，但把早期试验结果当成成熟疗法，是第二篇要反复提醒的陷阱。
 
+## 常见误区
+
+- **误区：衰老细胞都是坏东西，应该全部清除。** 事实：衰老细胞在抑癌和伤口愈合中有生理作用；senolytics 人体证据有限，清除可能干扰组织修复。
+- **误区：市售「senolytic 补充剂」已经验证有效。** 事实：缺乏人体证据和监管，可能与其他药物相互作用。
+- **误区：抗炎就是吃消炎药。** 事实：慢性低度炎症应通过运动、体重管理、饮食、睡眠和必要时的正规治疗来管理。
+
+## 行动清单
+
+- [ ] 每周运动、控制腰围、保证睡眠，多吃蔬菜、水果和全谷物。
+- [ ] 不自行购买达沙替尼、槲皮素等组合作为「抗衰」用途。
+- [ ] 如有慢性炎症性疾病，遵医嘱治疗，不自行长期使用抗炎药「预防衰老」。
+
 ## 本章要点
 
 - 细胞衰老是细胞停止分裂但保持代谢活跃的状态，会分泌 SASP 因子，造成局部和全身炎症。
@@ -51,14 +63,13 @@ SASP 的作用可以概括为三类。第一，招募免疫细胞来清除衰老
 - 在动物中清除衰老细胞能改善健康寿命；senolytics 的人体试验还处于早期阶段，尚未获批用于抗衰老。
 - 慢性低度炎症（炎症性衰老）与免疫衰老相互促进；运动、健康体重、饮食和睡眠是目前可靠的抗炎措施。
 
-## 参考文献
-
-- Baker, D. J., Childs, B. G., Durik, M., et al. (2016). Naturally occurring p16Ink4a-positive cells shorten healthy lifespan. *Nature*, 530(7589), 184–189.
-- Baker, D. J., Wijshake, T., Tchkonia, T., et al. (2011). Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders. *Nature*, 479(7372), 232–236.
-- Franceschi, C., Bonafè, M., Valensin, S., et al. (2000). Inflamm-aging: An evolutionary perspective on immunosenescence. *Annals of the New York Academy of Sciences*, 908, 244–254.
-- Hickson, L. T. J., Langhi Prata, L. G. P., Bobart, S. A., et al. (2019). Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease. *EBioMedicine*, 47, 446–456.
-- Justice, J. N., Nambiar, A. M., Tchkonia, T., et al. (2019). Senolytics in idiopathic pulmonary fibrosis: Results from a first-in-human, open-label, pilot study. *EBioMedicine*, 40, 554–563.
-- Kirkland, J. L., & Tchkonia, T. (2020). Senolytic drugs: From discovery to translation. *Journal of Internal Medicine*, 288(5), 518–536.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+## 参考文献与延伸阅读
+- Baker, D. J., Childs, B. G., Durik, M., et al. (2016). Naturally occurring p16Ink4a-positive cells shorten healthy lifespan. *Nature*, 530(7589), 184–189. https://doi.org/10.1038/nature16932
+- Baker, D. J., Wijshake, T., Tchkonia, T., et al. (2011). Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders. *Nature*, 479(7372), 232–236. https://doi.org/10.1038/nature10600
+- Franceschi, C., Bonafè, M., Valensin, S., et al. (2000). Inflamm-aging: An evolutionary perspective on immunosenescence. *Annals of the New York Academy of Sciences*, 908, 244–254. https://doi.org/10.1111/j.1749-6632.2000.tb06651.x
+- Hickson, L. T. J., Langhi Prata, L. G. P., Bobart, S. A., et al. (2019). Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease. *EBioMedicine*, 47, 446–456. https://doi.org/10.1016/j.ebiom.2019.08.069
+- Justice, J. N., Nambiar, A. M., Tchkonia, T., et al. (2019). Senolytics in idiopathic pulmonary fibrosis: Results from a first-in-human, open-label, pilot study. *EBioMedicine*, 40, 554–563. https://doi.org/10.1016/j.ebiom.2018.12.052
+- Kirkland, J. L., & Tchkonia, T. (2020). Senolytic drugs: From discovery to translation. *Journal of Internal Medicine*, 288(5), 518–536. https://doi.org/10.1111/joim.13141
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
 - Xu, M., Pirtskhalava, T., Farr, J. N., et al. (2018). Senolytics improve physical function and increase lifespan in old age. *Nature Medicine*, 24(8), 1246–1256.
-- Zhu, Y., Tchkonia, T., Fuhrmann-Stroissnigg, H., et al. (2015). The Achilles' heel of senescent cells: From transcriptome to senolytic drugs. *Aging Cell*, 14(4), 644–658.
+- Zhu, Y., Tchkonia, T., Fuhrmann-Stroissnigg, H., et al. (2015). The Achilles' heel of senescent cells: From transcriptome to senolytic drugs. *Aging Cell*, 14(4), 644–658. https://doi.org/10.1111/acel.12344

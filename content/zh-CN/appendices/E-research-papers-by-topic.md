@@ -1,10 +1,10 @@
-# 附录 F 研究论文专题：各主题的关键论文与最新进展
+# 附录 E 研究论文专题：各主题的关键论文与最新进展
 
 本附录按主题汇总本书各章涉及的代表性研究论文。选取标准以高水平期刊（如 Nature、Science、Cell、Cell Metabolism、Nature Aging、Nature Medicine、NEJM、The Lancet、JAMA 等）的里程碑论文、随机对照试验、系统综述和重要新近研究为主，并尽量覆盖 2023–2025 年的最新进展。
 
-论文按主题分组，组内按年份从新到旧排列。这不是穷尽的文献目录；更完整的引用见各章末尾的参考文献。配套网站的「知识图谱」页（`website/knowledge.html`）可以把概念连起来点击，按年份展开相关论文；每一章的网页也会自动列出本章难点概念并链接到附录 G 的词条。
+论文按主题分组，组内按年份从新到旧排列。这不是穷尽的文献目录；更完整的引用见各章末尾的参考文献。配套网站的「知识图谱」页（`website/knowledge.html`）可以把概念连起来点击，按年份展开相关论文；每一章的网页也会自动列出本章难点概念并链接到附录 F 的词条。
 
-## F.1 衰老生物学总论与衰老标志
+## E.1 衰老生物学总论与衰老标志
 
 衰老研究的总体框架、衰老标志与健康寿命概念。
 
@@ -15,7 +15,7 @@
 - **2013** — López-Otín C, Blasco MA, Partridge L, Serrano M, Kroemer G (2013). The hallmarks of aging. *Cell*, 153(6), 1194–1217.
 - **2000** — Kirkwood TBL, Austad SN (2000). Why do we age? *Nature*, 408(6809), 233–238.
 
-## F.2 基因组、端粒与表观遗传
+## E.2 基因组、端粒与表观遗传
 
 DNA 损伤、端粒缩短、DNA 甲基化与表观遗传时钟。
 
@@ -27,7 +27,7 @@ DNA 损伤、端粒缩短、DNA 甲基化与表观遗传时钟。
 - **1998** — Bodnar AG, Ouellette M, Frolkis M, et al. (1998). Extension of life-span by introduction of telomerase into normal human cells. *Science*, 279(5349), 349–352.
 - **1961** — Hayflick L, Moorhead PS (1961). The serial cultivation of human diploid cell strains. *Experimental Cell Research*, 25, 585–621.
 
-## F.3 蛋白质稳态、自噬与线粒体
+## E.3 蛋白质稳态、自噬与线粒体
 
 蛋白质质量管控、自噬、线粒体功能与氧化应激。
 
@@ -38,7 +38,7 @@ DNA 损伤、端粒缩短、DNA 甲基化与表观遗传时钟。
 - **2004** — Trifunovic A, Wredenberg A, Falkenberg M, et al. (2004). Premature ageing in mice expressing defective mitochondrial DNA polymerase. *Nature*, 429(6990), 417–423.
 - **1956** — Harman D (1956). Aging: A theory based on free radical and radiation chemistry. *Journal of Gerontology*, 11(3), 298–300.
 
-## F.4 营养感应与长寿通路
+## E.4 营养感应与长寿通路
 
 mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 
@@ -49,7 +49,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2009** — Harrison DE, Strong R, Sharp ZD, et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. *Nature*, 460(7253), 392–395.
 - **2008** — Willcox BJ, Donlon TA, He Q, et al. (2008). FOXO3A genotype is strongly associated with human longevity. *PNAS*, 105(37), 13987–13992.
 
-## F.5 细胞衰老、慢性炎症与干细胞
+## E.5 细胞衰老、慢性炎症与干细胞
 
 衰老细胞、SASP、炎症性衰老、免疫衰老与干细胞耗竭。
 
@@ -61,7 +61,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2011** — Baker DJ, Wijshake T, Tchkonia T, et al. (2011). Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders. *Nature*, 479(7372), 232–236.
 - **2000** — Franceschi C, Bonafè M, Valensin S, et al. (2000). Inflamm-aging: An evolutionary perspective on immunosenescence. *Annals of the New York Academy of Sciences*, 908, 244–254.
 
-## F.6 肠道菌群、免疫与大脑衰老
+## E.6 肠道菌群、免疫与大脑衰老
 
 肠道微生物、免疫系统与大脑的衰老。
 
@@ -73,7 +73,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2016** — Biagi E, Franceschi C, Rampelli S, et al. (2016). Gut microbiota and extreme longevity. *Current Biology*, 26(11), 1480–1485.
 - **2013** — Xie L, Kang H, Xu Q, et al. (2013). Sleep drives metabolite clearance from the adult brain. *Science*, 342(6156), 373–377.
 
-## F.7 饮食、热量限制与轻断食
+## E.7 饮食、热量限制与轻断食
 
 热量限制、间歇性禁食、生酮、蛋白质限制与饮食模式。
 
@@ -88,7 +88,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2014** — Levine ME, Suarez JA, Brandhorst S, et al. (2014). Low protein intake is associated with a major reduction in IGF-1, cancer, and overall mortality in the 65 and younger but not older population. *Cell Metabolism*, 19(3), 407–417.
 - **2009** — Colman RJ, Anderson RM, Johnson SC, et al. (2009). Caloric restriction delays disease onset and mortality in rhesus monkeys. *Science*, 325(5937), 201–204.
 
-## F.8 运动、睡眠、心理与生活方式
+## E.8 运动、睡眠、心理与生活方式
 
 运动、睡眠、压力、社交、目的感与皮肤/环境暴露。
 
@@ -102,7 +102,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2009** — Scheer FAJL, Hilton MF, Mantzoros CS, Shea SA (2009). Adverse metabolic and cardiovascular consequences of circadian misalignment. *PNAS*, 106(11), 4453–4458.
 - **2004** — Epel ES, Blackburn EH, Lin J, et al. (2004). Accelerated telomere shortening in response to life stress. *PNAS*, 101(49), 17312–17315.
 
-## F.9 抗衰药物与补充剂
+## E.9 抗衰药物与补充剂
 
 雷帕霉素、二甲双胍、NAD+ 前体、senolytics 与常见补充剂。
 
@@ -115,7 +115,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2006** — Baur JA, Pearson KJ, Price NL, et al. (2006). Resveratrol improves health and survival of mice on a high-calorie diet. *Nature*, 444(7117), 337–342.
 - **1990** — Rudman D, Feller AG, Nagraj HS, et al. (1990). Effects of human growth hormone in men over 60 years old. *New England Journal of Medicine*, 323(1), 1–6.
 
-## F.10 前沿技术：重编程、年轻血液与干细胞
+## E.10 前沿技术：重编程、年轻血液与干细胞
 
 山中因子、部分重编程、年轻血浆、干细胞与高压氧。
 
@@ -127,7 +127,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2006** — Takahashi K, Yamanaka S (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126(4), 663–676.
 - **2005** — Conboy IM, Conboy MJ, Wagers AJ, et al. (2005). Rejuvenation of aged progenitor cells by exposure to a young systemic environment. *Nature*, 433(7027), 760–764.
 
-## F.11 生物标志物、健康寿命与证据方法
+## E.11 生物标志物、健康寿命与证据方法
 
 生物学年龄、生物标志物与循证研究方法。
 
@@ -135,7 +135,7 @@ mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。
 - **2014** — Sumner P, Vivian-Griffiths S, Boivin J, et al. (2014). The association between exaggeration in health related science news and academic press releases: Retrospective observational study. *BMJ*, 349, g7015.
 - **2005** — Ioannidis JPA (2005). Why most published research findings are false. *PLoS Medicine*, 2(8), e124.
 
-## F.12 人群、蓝区与社会因素
+## E.12 人群、蓝区与社会因素
 
 长寿地区、健康不平等、社会决定因素与健康生活方式。
 

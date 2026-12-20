@@ -353,7 +353,7 @@
       + (related ? '<div class="related-wrap"><div class="concept-meta-label">相关概念</div><div class="related-chips">' + related + "</div></div>" : "")
       + '<div class="papers-header"><h3>相关研究论文</h3><span>共 ' + papers.length + " 篇 · 按年份展开</span></div>"
       + papersHtml
-      + '<a class="region-link" href="read/appendices/G-glossary.html#term-' + escapeHtml(c.id) + '" target="_blank" rel="noopener">查看附录 G 词条 →</a>';
+      + '<a class="region-link" href="read/appendices/F-glossary.html#term-' + escapeHtml(c.id) + '" target="_blank" rel="noopener">查看附录 F 词条 →</a>';
 
     Array.prototype.forEach.call(panelEl.querySelectorAll(".related-chip"), function (btn) {
       btn.addEventListener("click", function () {

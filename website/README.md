@@ -10,7 +10,7 @@ The home page presents four large cards / buttons:
 
 | # | Entry | File | What it does |
 |---|-------|------|--------------|
-| 1 | **阅读全书** | `read/index.html` | Full book: 52 chapters + 7 appendices, sidebar TOC, prev/next navigation, plus `read/full.html` single-page version |
+| 1 | **阅读全书** | `read/index.html` | Full book: 52 chapters + 8 appendices, sidebar TOC, prev/next navigation, plus `read/full.html` single-page version |
 | 2 | **探索世界长寿地图** | `bluezones.html` | Interactive globe / flat map: five Blue Zones + Chinese longevity villages (Bama default, Hotan, Chengmai, Zhongxiang, Rugao) |
 | 3 | **自律一周 · 地区建议** | `map.html` | Click the globe / world map to see seasonal activity, diet and fasting advice for 14 regions (incl. Hangzhou) |
 | 4 | **一生** | `life.html` | Animated life course from cell → tissue → organ → organ system → human; stage snapshots and component timelines |
@@ -47,7 +47,7 @@ website/
 │   ├── 00-introduction.html
 │   ├── part1-aging-mechanisms/01-what-is-aging.html ... (52 chapters)
 │   ├── 90-conclusion.html
-│   └── appendices/A...G...html
+│   └── appendices/A...H...html
 ├── assets/
 │   ├── style.css           # design system, reader, map, graph, life, sponsor styles
 │   ├── life.js             # life page animations and interaction
@@ -72,12 +72,12 @@ website/
 
 - **Knowledge base**: edit `scripts/knowledge_data.py`, then run
   `python scripts/build_knowledge.py`. This validates all ids, writes
-  `website/data/knowledge.json`, and generates Appendix F (research papers) and
-  Appendix G (glossary) Markdown under `content/zh-CN/appendices/`.
+  `website/data/knowledge.json`, and generates Appendix E (research papers) and
+  Appendix F (glossary) Markdown under `content/zh-CN/appendices/`.
 - **Book pages**: after editing Markdown content run
   `python scripts/build_site.py` (requires `markdown-it-py`). This also adds
   per-chapter "本章难点概念" boxes linking to `knowledge.html#concept-id`, and
-  heading anchors for Appendix G.
+  heading anchors for Appendix F.
 - **Region data**: edit `website/data/regions.json` (schema: `id`, `name`,
   `coords: [lon, lat]`, `climate_key`, `climate`, `tags`, `summary`,
   `seasons[{label, activity, diet, fasting}]`, `note`, `source`). Add a new

@@ -1,0 +1,793 @@
+[
+  {
+    "file": "part1-aging-mechanisms/01-what-is-aging.md",
+    "title": "第1章 认识衰老：从「变老」到衰老科学",
+    "cjk": 2506,
+    "h2": 9,
+    "refs": 7,
+    "citations": 7,
+    "unmatched": [],
+    "uncited": [
+      "world health organization. (2015)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/02-hallmarks-of-aging.md",
+    "title": "第2章 衰老的十二个标志：一张全景图",
+    "cjk": 2025,
+    "h2": 9,
+    "refs": 4,
+    "citations": 3,
+    "unmatched": [],
+    "uncited": [
+      "kennedy (2014)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/03-genomic-instability-and-telomeres.md",
+    "title": "第3章 基因组不稳定与端粒磨损",
+    "cjk": 2334,
+    "h2": 9,
+    "refs": 9,
+    "citations": 7,
+    "unmatched": [],
+    "uncited": [
+      "blackburn (2015)",
+      "lópez-otín (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/04-epigenetics-and-biological-clocks.md",
+    "title": "第4章 表观遗传改变与「生物时钟」",
+    "cjk": 2100,
+    "h2": 9,
+    "refs": 8,
+    "citations": 7,
+    "unmatched": [],
+    "uncited": [
+      "lópez-otín (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/05-proteostasis-and-autophagy.md",
+    "title": "第5章 蛋白质稳态与自噬：细胞的质量管控系统",
+    "cjk": 1961,
+    "h2": 9,
+    "refs": 8,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "de cabo (2019)",
+      "hartl (2011)",
+      "kaushik (2015)",
+      "lópez-otín (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/06-mitochondrial-dysfunction.md",
+    "title": "第6章 线粒体功能障碍：能量工厂的磨损",
+    "cjk": 1685,
+    "h2": 8,
+    "refs": 6,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "lópez-otín (2023)",
+      "wallace (2010)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/07-nutrient-sensing.md",
+    "title": "第7章 营养感应失调：mTOR、AMPK、Sirtuins 与胰岛素/IGF-1",
+    "cjk": 2097,
+    "h2": 10,
+    "refs": 9,
+    "citations": 6,
+    "unmatched": [],
+    "uncited": [
+      "fontana (2015)",
+      "kennedy (2016)",
+      "lópez-otín (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/08-cellular-senescence-and-inflammation.md",
+    "title": "第8章 细胞衰老与慢性炎症：「僵尸细胞」与炎症性衰老",
+    "cjk": 2219,
+    "h2": 9,
+    "refs": 9,
+    "citations": 8,
+    "unmatched": [],
+    "uncited": [
+      "kirkland (2020)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/09-stem-cell-exhaustion.md",
+    "title": "第9章 干细胞耗竭与组织修复能力下降",
+    "cjk": 1938,
+    "h2": 9,
+    "refs": 5,
+    "citations": 2,
+    "unmatched": [],
+    "uncited": [
+      "ermolaeva (2018)",
+      "goodell (2015)",
+      "lópez-otín (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/10-gut-microbiome.md",
+    "title": "第10章 肠道菌群失调：新上榜的衰老标志",
+    "cjk": 2028,
+    "h2": 9,
+    "refs": 6,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "lópez-otín (2023)",
+      "o'toole (2015)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/11-how-the-brain-ages.md",
+    "title": "第11章 大脑如何变老：认知、睡眠与脑内清理",
+    "cjk": 1859,
+    "h2": 9,
+    "refs": 6,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "fjell (2010)",
+      "lópez-otín (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part1-aging-mechanisms/12-why-we-age.md",
+    "title": "第12章 为什么我们都会老：进化、基因与偶然",
+    "cjk": 2047,
+    "h2": 9,
+    "refs": 8,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "kirkwood (1977)",
+      "lópez-otín (2023)",
+      "medawar (1952)",
+      "williams (1957)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/13-history-of-anti-aging.md",
+    "title": "第13章 抗衰观念史：从长生不老药到循证抗衰",
+    "cjk": 1810,
+    "h2": 9,
+    "refs": 5,
+    "citations": 1,
+    "unmatched": [],
+    "uncited": [
+      "austad (2022)",
+      "hayflick (1994)",
+      "kennedy (2014)",
+      "lópez-otín (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/14-caloric-restriction-and-intermittent-fasting.md",
+    "title": "第14章 热量限制与间歇性禁食：最古老的「长寿药」",
+    "cjk": 2461,
+    "h2": 10,
+    "refs": 10,
+    "citations": 10,
+    "unmatched": [],
+    "uncited": [
+      "longo (2022)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/15-keto-low-carb-and-protein-restriction.md",
+    "title": "第15章 生酮、低碳与蛋白质限制：其他饮食干预",
+    "cjk": 1958,
+    "h2": 9,
+    "refs": 6,
+    "citations": 6,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/16-drug-interventions.md",
+    "title": "第16章 药物干预：雷帕霉素、二甲双胍与「老药新用」",
+    "cjk": 2188,
+    "h2": 9,
+    "refs": 7,
+    "citations": 7,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/17-nad-nmn-nr.md",
+    "title": "第17章 NAD+ 与 NMN、NR：证据到了哪一步",
+    "cjk": 1709,
+    "h2": 9,
+    "refs": 7,
+    "citations": 6,
+    "unmatched": [],
+    "uncited": [
+      "covarrubias (2021)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/18-senolytics.md",
+    "title": "第18章 清除衰老细胞：Senolytics 的现状与前景",
+    "cjk": 1693,
+    "h2": 9,
+    "refs": 9,
+    "citations": 8,
+    "unmatched": [],
+    "uncited": [
+      "zhu (2015)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/19-hormones-peptides-and-anti-aging-shots.md",
+    "title": "第19章 激素、肽类与「抗衰针」：生长激素、IGF-1、胸腺肽及其他",
+    "cjk": 1886,
+    "h2": 9,
+    "refs": 6,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [
+      "olshansky (2002)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/20-supplements-reviewed.md",
+    "title": "第20章 补充剂逐个评：白藜芦醇、亚精胺、AKG、姜黄素、胶原蛋白、维生素 D、Omega-3……",
+    "cjk": 1998,
+    "h2": 9,
+    "refs": 9,
+    "citations": 9,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/21-exercise.md",
+    "title": "第21章 运动：证据最强的抗衰干预",
+    "cjk": 1793,
+    "h2": 9,
+    "refs": 6,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "garatachea (2015)",
+      "pedersen (2015)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/22-cold-heat-light-oxygen.md",
+    "title": "第22章 冷、热、光、氧：物理疗法抗衰的证据",
+    "cjk": 1996,
+    "h2": 9,
+    "refs": 7,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "de freitas (2016)",
+      "dompe (2020)",
+      "navarrete-opazo (2014)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/23-sleep-and-circadian-rhythm.md",
+    "title": "第23章 睡眠与昼夜节律：被低估的长寿因素",
+    "cjk": 1767,
+    "h2": 9,
+    "refs": 6,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [
+      "irwin (2019)",
+      "watson (2015)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/24-psychology-social-connection-and-purpose.md",
+    "title": "第24章 心理、社交与目的感",
+    "cjk": 1762,
+    "h2": 9,
+    "refs": 6,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [
+      "office of the u.s. surgeon general. (2023)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/25-dietary-patterns.md",
+    "title": "第25章 饮食模式：地中海、DASH、MIND 与常见误区",
+    "cjk": 1672,
+    "h2": 8,
+    "refs": 6,
+    "citations": 6,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/26-environmental-exposures-and-skin-aging.md",
+    "title": "第26章 环境暴露与皮肤抗衰老",
+    "cjk": 1948,
+    "h2": 9,
+    "refs": 5,
+    "citations": 3,
+    "unmatched": [],
+    "uncited": [
+      "fisher (1997)",
+      "weiss (1988)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/27-microbiome-interventions.md",
+    "title": "第27章 肠道菌群干预：益生菌、益生元与粪菌移植",
+    "cjk": 1569,
+    "h2": 8,
+    "refs": 6,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [
+      "vrieze (2012)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/28-frontier-technologies.md",
+    "title": "第28章 前沿科技：表观遗传重编程、年轻血液、干细胞与基因治疗",
+    "cjk": 1852,
+    "h2": 9,
+    "refs": 8,
+    "citations": 7,
+    "unmatched": [],
+    "uncited": [
+      "mehdipour (2020)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part2-anti-aging-approaches/29-reading-research-and-spotting-scams.md",
+    "title": "第29章 如何读懂抗衰老研究与识别骗局",
+    "cjk": 1870,
+    "h2": 10,
+    "refs": 4,
+    "citations": 0,
+    "unmatched": [],
+    "uncited": [
+      "button (2013)",
+      "ioannidis (2005)",
+      "sumner (2014)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/30-healthspan-first.md",
+    "title": "第30章 长寿的第一原则：健康寿命优先",
+    "cjk": 1931,
+    "h2": 9,
+    "refs": 6,
+    "citations": 7,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/31-modifiable-factors.md",
+    "title": "第31章 影响寿命的可改变因素：流行病学告诉我们什么",
+    "cjk": 1953,
+    "h2": 9,
+    "refs": 4,
+    "citations": 4,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/32-exercise-prescription.md",
+    "title": "第32章 运动处方：每周该怎么练",
+    "cjk": 1808,
+    "h2": 11,
+    "refs": 4,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/33-diet-prescription.md",
+    "title": "第33章 饮食处方：吃什么、吃多少",
+    "cjk": 2269,
+    "h2": 11,
+    "refs": 4,
+    "citations": 3,
+    "unmatched": [],
+    "uncited": [
+      "中国营养学会. (2022)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/34-sleep-prescription.md",
+    "title": "第34章 睡眠处方：时长、规律与质量",
+    "cjk": 1916,
+    "h2": 10,
+    "refs": 5,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/35-psychology-and-social-prescription.md",
+    "title": "第35章 心理与社交处方：孤独、压力与目的感",
+    "cjk": 2103,
+    "h2": 10,
+    "refs": 5,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/36-checkups-screening-and-vaccines.md",
+    "title": "第36章 体检、筛查与疫苗清单",
+    "cjk": 2203,
+    "h2": 10,
+    "refs": 7,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [
+      "us preventive services task force. (2018)",
+      "world health organization. (2015)",
+      "中华医学会健康管理学分会. (2014)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/37-chronic-disease-management-and-safety.md",
+    "title": "第37章 慢病管理与安全：血压、血糖、血脂、体重与防跌倒",
+    "cjk": 1999,
+    "h2": 12,
+    "refs": 4,
+    "citations": 3,
+    "unmatched": [],
+    "uncited": [
+      "中国高血压防治指南修订委员会. (2019)"
+    ],
+    "ref_dupes": [],
+    "tables": 2,
+    "flags": []
+  },
+  {
+    "file": "part3-how-to-live-longer/38-social-conditions-for-longevity.md",
+    "title": "第38章 长寿的社会条件：医疗、教育与公共卫生",
+    "cjk": 1950,
+    "h2": 9,
+    "refs": 6,
+    "citations": 6,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part4-age-specific-strategies/39-ages-20-35.md",
+    "title": "第39章 20–35 岁：储备期——把身体的「本金」存够",
+    "cjk": 1751,
+    "h2": 8,
+    "refs": 8,
+    "citations": 6,
+    "unmatched": [],
+    "uncited": [
+      "belsky (2015)",
+      "world health organization. (2021)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part4-age-specific-strategies/40-ages-35-50.md",
+    "title": "第40章 35–50 岁：转折期——代谢开始「报警」",
+    "cjk": 1920,
+    "h2": 9,
+    "refs": 6,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [
+      "world health organization. (2020)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part4-age-specific-strategies/41-ages-50-65.md",
+    "title": "第41章 50–65 岁：管理期——筛查前移与慢病防控",
+    "cjk": 2204,
+    "h2": 10,
+    "refs": 8,
+    "citations": 7,
+    "unmatched": [],
+    "uncited": [
+      "world health organization. (2020)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part4-age-specific-strategies/42-ages-65-80.md",
+    "title": "第42章 65–80 岁：维护期——肌肉、骨骼、认知与社交",
+    "cjk": 2124,
+    "h2": 9,
+    "refs": 7,
+    "citations": 6,
+    "unmatched": [],
+    "uncited": [
+      "bauer (2013)",
+      "world health organization. (2020)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part4-age-specific-strategies/43-ages-80-plus.md",
+    "title": "第43章 80 岁以上：衰弱期——独立生活、防跌倒与照护",
+    "cjk": 1749,
+    "h2": 9,
+    "refs": 5,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part4-age-specific-strategies/44-action-checklist-by-age.md",
+    "title": "第44章 一张表看懂：各年龄段行动清单",
+    "cjk": 1698,
+    "h2": 7,
+    "refs": 4,
+    "citations": 3,
+    "unmatched": [],
+    "uncited": [
+      "world health organization. (2015)"
+    ],
+    "ref_dupes": [],
+    "tables": 7,
+    "flags": []
+  },
+  {
+    "file": "part5-wealth-and-longevity/45-how-the-rich-anti-age.md",
+    "title": "第45章 富人如何抗衰老：顶级医疗、生物黑客与长寿产业",
+    "cjk": 1931,
+    "h2": 9,
+    "refs": 4,
+    "citations": 3,
+    "unmatched": [],
+    "uncited": [
+      "chetty (2016)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part5-wealth-and-longevity/46-what-money-can-and-cannot-buy.md",
+    "title": "第46章 钱能买到什么，买不到什么",
+    "cjk": 1460,
+    "h2": 8,
+    "refs": 4,
+    "citations": 1,
+    "unmatched": [],
+    "uncited": [
+      "chetty (2016)",
+      "marmot (2005)",
+      "olshansky (2002)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part5-wealth-and-longevity/47-anti-aging-for-everyone.md",
+    "title": "第47章 普通人如何抗衰老：低成本、高回报的优先级",
+    "cjk": 1875,
+    "h2": 8,
+    "refs": 5,
+    "citations": 3,
+    "unmatched": [],
+    "uncited": [
+      "ford (2009)",
+      "world health organization. (2020)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part5-wealth-and-longevity/48-health-inequality.md",
+    "title": "第48章 健康不平等：为什么贫富寿命差在拉大",
+    "cjk": 1887,
+    "h2": 10,
+    "refs": 5,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part6-blue-zones/49-map-of-longevity-villages.md",
+    "title": "第49章 长寿村地图：五大「蓝区」与其他高寿地区",
+    "cjk": 1963,
+    "h2": 8,
+    "refs": 4,
+    "citations": 0,
+    "unmatched": [],
+    "uncited": [
+      "buettner (2008)",
+      "buettner (2016)",
+      "poulain (2004)",
+      "willcox (2001)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part6-blue-zones/50-common-traits-of-longevity-villages.md",
+    "title": "第50章 长寿村的共同特征",
+    "cjk": 2110,
+    "h2": 10,
+    "refs": 7,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [
+      "poulain (2004)",
+      "willcox (2006)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part6-blue-zones/51-why-they-live-longer-debates.md",
+    "title": "第51章 为什么长寿：解释与争议",
+    "cjk": 1541,
+    "h2": 8,
+    "refs": 4,
+    "citations": 1,
+    "unmatched": [],
+    "uncited": [
+      "buettner (2016)",
+      "poulain (2004)",
+      "willcox (2006)"
+    ],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  },
+  {
+    "file": "part6-blue-zones/52-can-we-replicate-blue-zones.md",
+    "title": "第52章 我们能「复制」长寿村吗",
+    "cjk": 2093,
+    "h2": 10,
+    "refs": 5,
+    "citations": 5,
+    "unmatched": [],
+    "uncited": [],
+    "ref_dupes": [],
+    "tables": 0,
+    "flags": []
+  }
+]

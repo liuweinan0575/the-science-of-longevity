@@ -36,6 +36,13 @@
 
 **排毒饮食**：肝脏和肾脏本身就是身体的解毒和排泄系统，不需要额外「排毒产品」。所谓「排毒果汁」「排毒疗程」营养价值低，还可能导致营养不良。
 
+## 行动清单
+
+- [ ] 对照地中海饮食和 DASH 原则，给本周饮食打分：蔬菜、全谷物、豆类、鱼类、橄榄油、少加工食品。
+- [ ] 用天然食物替换一种超加工食品，坚持两周。
+- [ ] 老年人每餐保证一份优质蛋白质；不盲目跟风「抗糖」「排毒」饮食。
+- [ ] 把选定的饮食模式坚持四周，再评估体力和腰围的变化。
+
 ## 本章要点
 
 - 地中海饮食有高质量随机对照试验支持，可降低心血管事件；DASH 有助于降压，MIND 与认知健康相关但因果证据不足。
@@ -43,11 +50,10 @@
 - 老年人需要足够的蛋白质（约 1.0–1.2 克/公斤/天），不要盲目限制。
 - 「抗糖化」「抗炎」「碱性食物」「排毒」等说法需分清证据；整体饮食模式比单一「神奇食物」更重要。
 
-## 参考文献
-
-- Appel, L. J., Moore, T. J., Obarzanek, E., et al. (1997). A clinical trial of the effects of dietary patterns on blood pressure. *New England Journal of Medicine*, 336(16), 1117–1124.
-- Bauer, J., Biolo, G., Cederholm, T., et al. (2013). Evidence-based recommendations for optimal dietary protein intake in older people: A position paper from the PROT-AGE Study Group. *Journal of the American Medical Directors Association*, 14(8), 542–559.
-- Estruch, R., Ros, E., Salas-Salvadó, J., et al. (2018). Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts. *New England Journal of Medicine*, 378(25), e34.
-- Hall, K. D., Ayuketah, A., Brychta, R., et al. (2019). Ultra-processed diets cause excess calorie intake and weight gain: An inpatient randomized controlled trial of ad libitum food intake. *Cell Metabolism*, 30(1), 67–77.e3.
-- Morris, M. C., Tangney, C. C., Wang, Y., et al. (2015). MIND diet associated with reduced incidence of Alzheimer's disease. *Alzheimer's & Dementia*, 11(9), 1007–1014.
-- Willett, W., Rockström, J., Loken, B., et al. (2019). Food in the Anthropocene: The EAT–Lancet Commission on healthy diets from sustainable food systems. *The Lancet*, 393(10170), 447–492.
+## 参考文献与延伸阅读
+- Appel, L. J., Moore, T. J., Obarzanek, E., et al. (1997). A clinical trial of the effects of dietary patterns on blood pressure. *New England Journal of Medicine*, 336(16), 1117–1124. https://doi.org/10.1056/nejm199704173361601
+- Bauer, J., Biolo, G., Cederholm, T., et al. (2013). Evidence-based recommendations for optimal dietary protein intake in older people: A position paper from the PROT-AGE Study Group. *Journal of the American Medical Directors Association*, 14(8), 542–559. https://doi.org/10.1016/j.jamda.2013.05.021
+- Estruch, R., Ros, E., Salas-Salvadó, J., et al. (2018). Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts. *New England Journal of Medicine*, 378(25), e34. https://doi.org/10.1056/nejmc1809971
+- Hall, K. D., Ayuketah, A., Brychta, R., et al. (2019). Ultra-processed diets cause excess calorie intake and weight gain: An inpatient randomized controlled trial of ad libitum food intake. *Cell Metabolism*, 30(1), 67–77.e3. https://doi.org/10.1016/j.cmet.2019.05.008
+- Morris, M. C., Tangney, C. C., Wang, Y., et al. (2015). MIND diet associated with reduced incidence of Alzheimer's disease. *Alzheimer's & Dementia*, 11(9), 1007–1014. https://doi.org/10.1016/j.jalz.2014.11.009
+- Willett, W., Rockström, J., Loken, B., et al. (2019). Food in the Anthropocene: The EAT–Lancet Commission on healthy diets from sustainable food systems. *The Lancet*, 393(10170), 447–492. https://doi.org/10.1016/s0140-6736(18)31788-4

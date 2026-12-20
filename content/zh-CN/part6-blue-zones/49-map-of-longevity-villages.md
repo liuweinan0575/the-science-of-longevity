@@ -41,6 +41,18 @@
 
 「蓝区」的概念来自观察和描述，而不是严格的对照实验。这些地区并非一直都是长寿的，当地百岁老人的生活方式也并非完全相同。它们提供了一个研究「健康老龄化」的窗口，但不能简单地说是某种饮食或某种运动让那里的人长寿。更何况，随着现代化，这些地区的传统生活方式也在变化。
 
+## 常见误区
+
+- **误区：长寿村的人一定更健康、更少生病。** 事实：长寿是多因素结果，部分数据可能存在年龄记录误差，当地生活方式也在变化。
+- **误区：「长寿之乡」的称号有统一严格的标准。** 事实：不同机构的认定标准不一，百岁老人数据需要审慎看待。
+- **误区：某地是「长寿圣地」，搬过去就能长寿。** 事实：地理不是保证，可借鉴的是生活方式共性。
+
+## 行动清单
+
+- [ ] 了解长寿村时，同时看饮食、活动、社会连接和医疗条件，而不只看「吃了什么」。
+- [ ] 对「长寿之乡」「蓝区」旅游宣传保持理性，不为此支付高昂费用。
+- [ ] 从这些地区借鉴一两个可以落地的日常习惯。
+
 ## 本章要点
 
 - 五个著名的「蓝区」是冲绳、撒丁岛、伊卡里亚、尼科亚和洛马林达，它们以长寿老人比例高著称。
@@ -49,9 +61,8 @@
 - 「蓝区」是一种观察性描述，不是严格的因果证明；当地传统生活方式正在变化。
 - 了解这些地区，重要的是看它们的生活方式共性，而不是简单地把某个地方当作「长寿圣地」。
 
-## 参考文献
-
+## 参考文献与延伸阅读
 - Buettner, D. (2008). *The Blue Zones: Lessons for living longer from the people who've lived the longest*. Washington, DC: National Geographic.
 - Buettner, D., & Skemp, S. (2016). Blue Zones: Lessons from the world's longest lived. *American Journal of Lifestyle Medicine*, 10(5), 318–321.
-- Poulain, M., Pes, G., Grasland, C., et al. (2004). Identification of a geographic area characterized by extreme longevity in the Sardinia island: The AKEA study. *Experimental Gerontology*, 39(9), 1423–1429.
+- Poulain, M., Pes, G., Grasland, C., et al. (2004). Identification of a geographic area characterized by extreme longevity in the Sardinia island: The AKEA study. *Experimental Gerontology*, 39(9), 1423–1429. https://doi.org/10.1016/j.exger.2004.06.016
 - Willcox, B. J., Willcox, D. C., & Suzuki, M. (2001). *The Okinawa program*. New York: Three Rivers Press.

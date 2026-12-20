@@ -49,6 +49,19 @@
 
 如果皮肤出现异常变化，如新生的痣、久治不愈的溃疡、突然增多的出血点，应及时到皮肤科就诊，排查皮肤癌等疾病。
 
+## 常见误区
+
+- **误区：皮肤年轻就等于全身年轻、寿命更长。** 事实：皮肤老化是局部表现；防晒能改善皮肤老化并降低皮肤癌风险，但不改变全身衰老。
+- **误区：贵的护肤品比防晒更重要。** 事实：防晒是证据最充分的皮肤抗衰措施；维 A 类等成分有局部证据，但不能替代防晒。
+- **误区：医美没有风险，可以随便做。** 事实：医美的风险主要来自不规范操作和超范围治疗。
+
+## 行动清单
+
+- [ ] 每天使用广谱防晒（SPF 30+、PA+++），户外活动时戴帽、遮阳。
+- [ ] 不吸烟、少饮酒，减少空气污染暴露。
+- [ ] 选择有证据的护肤成分（维 A 类、维生素 C、烟酰胺、果酸），从低浓度建立耐受。
+- [ ] 医美选择正规医疗机构和有资质的医生。
+
 ## 本章要点
 
 - 吸烟使预期寿命缩短约 10 年并加速皮肤老化；饮酒没有安全剂量；空气污染与心血管、肺癌和痴呆风险相关。
@@ -56,10 +69,9 @@
 - 护肤品中有较好证据的成分包括维 A 类、维生素 C、烟酰胺和果酸；防晒仍是核心。
 - 医美可以改善外观，但不改变全身衰老，风险主要来自不规范操作；皮肤年轻不等于长寿。
 
-## 参考文献
-
-- Doll, R., Peto, R., Boreham, J., & Sutherland, I. (2004). Mortality in relation to smoking: 50 years' observations on male British doctors. *BMJ*, 328(7455), 1519.
-- Fisher, G. J., Wang, Z. Q., Datta, S. C., et al. (1997). Pathophysiology of premature skin aging induced by ultraviolet light. *New England Journal of Medicine*, 337(20), 1419–1428.
+## 参考文献与延伸阅读
+- Doll, R., Peto, R., Boreham, J., & Sutherland, I. (2004). Mortality in relation to smoking: 50 years' observations on male British doctors. *BMJ*, 328(7455), 1519. https://doi.org/10.1136/bmj.38142.554479.ae
+- Fisher, G. J., Wang, Z. Q., Datta, S. C., et al. (1997). Pathophysiology of premature skin aging induced by ultraviolet light. *New England Journal of Medicine*, 337(20), 1419–1428. https://doi.org/10.1056/nejm199711133372003
 - GBD 2016 Alcohol Collaborators. (2018). Alcohol use and burden for 195 countries and territories, 1990–2016: A systematic analysis for the Global Burden of Disease Study 2016. *The Lancet*, 392(10152), 1015–1035.
-- Green, A. C., Williams, G. M., Logan, V., & Strutton, G. M. (2011). Reduced melanoma after regular sunscreen use: Randomized trial follow-up. *Journal of Clinical Oncology*, 29(3), 257–263.
+- Green, A. C., Williams, G. M., Logan, V., & Strutton, G. M. (2011). Reduced melanoma after regular sunscreen use: Randomized trial follow-up. *Journal of Clinical Oncology*, 29(3), 257–263. https://doi.org/10.1200/jco.2010.28.7078
 - Weiss, J. S., Ellis, C. N., Headington, J. T., et al. (1988). Topical tretinoin improves photoaged skin: A double-blind vehicle-controlled study. *JAMA*, 259(4), 527–532.

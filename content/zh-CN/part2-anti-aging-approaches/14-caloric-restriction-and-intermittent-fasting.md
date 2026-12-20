@@ -30,6 +30,7 @@
 
 **禁食模拟饮食（fasting-mimicking diet, FMD）**：由南加州大学 Longo 团队提出的一种周期性饮食方案，每个月连续 5 天吃低热量、低蛋白、高脂肪、以植物为主的特定配方，模拟禁食的代谢效应，其余时间正常饮食。一项小鼠研究发现，周期性 FMD 可以延长健康寿命，改善多系统功能（Brandhorst et al., 2015）；一项小规模人体试验发现，三个月内进行三个周期的 FMD，可以降低体重、血压、IGF-1 等风险指标（Wei et al., 2017）。不过，这些研究规模不大，而且部分研究由相关产品公司资助，需要独立重复。
 
+![图 14-1 常见间歇性禁食模式示意](assets/images/fig-5-1-fasting.png)
 ## 14.5 轻断食有效吗：证据、机制与争议
 
 「轻断食」通常指 5:2 或 16:8 这类温和的间歇性禁食。把它称为「抗衰方法」需要分清两个层次。
@@ -50,6 +51,18 @@
 
 总结起来：轻断食属于热量限制的理念延伸，对代谢指标有中等强度的证据，但不能被当作「抗衰老 magic pill」。决定健康收益的仍然是总热量、食物质量和能否长期坚持。
 
+## 常见误区
+
+- **误区：轻断食能延长人类寿命，所以人人都该做。** 事实：人体证据主要看代谢指标和体重，没有寿命证据；效果主要来自热量减少。
+- **误区：断食越久、越频繁越好。** 事实：长时间断食有低血糖、胆结石和肌肉流失等风险。
+- **误区：断食可以「排毒」。** 事实：没有科学依据，人体依靠肝脏和肾脏清除代谢废物。
+
+## 行动清单
+
+- [ ] 如超重或有代谢风险，可与医生或营养师讨论 16:8、5:2 等模式，以可持续为前提。
+- [ ] 孕期哺乳期、青少年、体重过低、有进食障碍史或正在使用降糖药者，不要自行禁食。
+- [ ] 禁食期间保证饮水和电解质，出现头晕、心慌、出冷汗时立即停止并进食。
+
 ## 本章要点
 
 - 热量限制（CR）是减少总热量摄入；间歇性禁食（IF）是安排进食时间，主要形式有 16:8、5:2、隔日禁食和禁食模拟饮食（FMD）。
@@ -57,15 +70,14 @@
 - 轻断食对代谢健康有随机对照试验支持，但没有人体证据证明它能延长寿命；效果主要来自热量减少。
 - 使用降糖药、孕期哺乳期、青少年、体重过低或老年人、进食障碍病史者不宜自行禁食；长期断食有风险。
 
-## 参考文献
-
-- Brandhorst, S., Choi, I. Y., Wei, M., et al. (2015). A periodic diet that mimics fasting promotes multi-system regeneration, enhanced cognitive performance, and healthspan. *Cell Metabolism*, 22(1), 86–99.
-- Colman, R. J., Anderson, R. M., Johnson, S. C., et al. (2009). Caloric restriction delays disease onset and mortality in rhesus monkeys. *Science*, 325(5937), 201–204.
-- de Cabo, R., & Mattson, M. P. (2019). Effects of intermittent fasting on health, aging, and disease. *New England Journal of Medicine*, 381(26), 2541–2551.
-- Kraus, W. E., Bhapkar, M., Huffman, K. M., et al. (2019). 2 years of calorie restriction and cardiometabolic risk (CALERIE): Exploratory outcomes of a multicentre, phase 2, randomised controlled trial. *The Lancet Diabetes & Endocrinology*, 7(9), 673–683.
-- Liu, D., Huang, Y., Huang, C., et al. (2022). Calorie restriction with or without time-restricted eating in weight loss. *New England Journal of Medicine*, 386(16), 1495–1504.
-- Longo, V. D., & Anderson, R. M. (2022). Nutrition, longevity and disease: From molecular mechanisms to interventions. *Cell*, 185(9), 1455–1470.
+## 参考文献与延伸阅读
+- Brandhorst, S., Choi, I. Y., Wei, M., et al. (2015). A periodic diet that mimics fasting promotes multi-system regeneration, enhanced cognitive performance, and healthspan. *Cell Metabolism*, 22(1), 86–99. https://doi.org/10.1016/j.cmet.2015.05.012
+- Colman, R. J., Anderson, R. M., Johnson, S. C., et al. (2009). Caloric restriction delays disease onset and mortality in rhesus monkeys. *Science*, 325(5937), 201–204. https://doi.org/10.1126/science.1173635
+- de Cabo, R., & Mattson, M. P. (2019). Effects of intermittent fasting on health, aging, and disease. *New England Journal of Medicine*, 381(26), 2541–2551. https://doi.org/10.1056/nejmra1905136
+- Kraus, W. E., Bhapkar, M., Huffman, K. M., et al. (2019). 2 years of calorie restriction and cardiometabolic risk (CALERIE): Exploratory outcomes of a multicentre, phase 2, randomised controlled trial. *The Lancet Diabetes & Endocrinology*, 7(9), 673–683. https://doi.org/10.1016/s2213-8587(19)30151-2
+- Liu, D., Huang, Y., Huang, C., et al. (2022). Calorie restriction with or without time-restricted eating in weight loss. *New England Journal of Medicine*, 386(16), 1495–1504. https://doi.org/10.1056/nejmoa2114833
+- Longo, V. D., & Anderson, R. M. (2022). Nutrition, longevity and disease: From molecular mechanisms to interventions. *Cell*, 185(9), 1455–1470. https://doi.org/10.1016/j.cell.2022.04.002
 - Lowe, D. A., Wu, N., Rohdin-Bibby, L., et al. (2020). Effects of time-restricted eating on weight loss and other metabolic parameters in women and men with overweight and obesity: The TREAT randomized clinical trial. *JAMA Internal Medicine*, 180(11), 1491–1499.
-- Mattison, J. A., Roth, G. S., Beasley, T. M., et al. (2012). Impact of caloric restriction on health and survival in rhesus monkeys from the NIA study. *Nature*, 489(7415), 318–321.
-- Ravussin, E., Gilmore, L. A., Redman, L. M., et al. (2015). A 2-year randomized controlled trial of human caloric restriction: Feasibility and effects on predictors of health span and longevity. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 70(9), 1097–1104.
-- Wei, M., Brandhorst, S., Shelehchi, M., et al. (2017). Fasting-mimicking diet and markers/risk factors for aging, diabetes, cancer, and cardiovascular disease. *Science Translational Medicine*, 9(377), eaai8700.
+- Mattison, J. A., Roth, G. S., Beasley, T. M., et al. (2012). Impact of caloric restriction on health and survival in rhesus monkeys from the NIA study. *Nature*, 489(7415), 318–321. https://doi.org/10.1038/nature11432
+- Ravussin, E., Gilmore, L. A., Redman, L. M., et al. (2015). A 2-year randomized controlled trial of human caloric restriction: Feasibility and effects on predictors of health span and longevity. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 70(9), 1097–1104. https://doi.org/10.1093/gerona/glv057
+- Wei, M., Brandhorst, S., Shelehchi, M., et al. (2017). Fasting-mimicking diet and markers/risk factors for aging, diabetes, cancer, and cardiovascular disease. *Science Translational Medicine*, 9(377), eaai8700. https://doi.org/10.1126/scitranslmed.aai8700

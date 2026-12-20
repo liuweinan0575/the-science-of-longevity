@@ -25,7 +25,7 @@
 
 ## 48.4 政策能做什么
 
-从公共卫生的角度看，提高全民健康寿命的有效措施包括：
+从公共卫生的角度看，提高全民健康寿命的有效措施包括（World Health Organization, 2008）：
 
 - 普及基础医疗和预防保健，降低医疗费用，加强基层医疗机构；
 - 控烟、限酒、改善食品环境（如含糖饮料税、食品标签、限制向儿童营销）；
@@ -34,7 +34,13 @@
 - 提供带薪病假、产假、育儿支持和长期照护保障；
 - 建设适老化的社区和交通系统，支持老年人的社会参与。
 
-## 48.5 对个人的启示
+## 48.5 为什么不能只讲「个人责任」
+
+把寿命差距完全归因于「穷人不会养生」，既不符合证据，也无助于解决问题。首先，行为本身受环境塑造：如果一个社区没有安全的步行空间、只有高热量廉价食品、工作要两班倒，个人很难仅凭意志坚持健康生活。其次，同样的行为在不同社会经济群体中的「回报」不同：低社会经济地位者面临更多压力、更差的医疗和更高的职业暴露，即使做到不吸烟、规律运动，风险也未必完全相同。第三，健康不平等具有代际传递性：儿童时期的营养、教育和家庭环境会影响一生的健康轨迹。
+
+承认结构性因素，不是否认个人努力，而是为了把资源用在真正有效的地方：让健康的选择更容易做出，让所有人都能获得基本的预防和医疗服务。对个人来说，在力所能及的范围内改善生活方式、利用可及的公共资源，仍然有意义；同时，理解「不是所有问题都能靠个人意志解决」，也能减少自责和污名化。
+
+## 48.6 对个人的启示
 
 个人无法改变整个社会结构，但可以：
 
@@ -43,6 +49,21 @@
 - 支持社区、学校和政府中有利于健康的政策；
 - 遇到健康问题时，积极寻求帮助，不要因为经济原因拖延就医。
 
+## 常见误区
+
+- **误区：贫富寿命差主要是富人吃得好、用得起保健品。** 事实：医疗可及性、教育、工作条件、住房、环境和社会支持等结构性因素才是主因；补剂的作用非常有限。
+- **误区：穷人短寿是因为自己不自律。** 事实：健康行为受环境、压力、广告和教育影响；低社会经济群体在相同行为下仍可能面临更高风险，不能简单归咎个人。
+- **误区：经济增长自然带来健康改善。** 事实：「绝望之死」说明经济增长不会自动惠及所有人；就业、社区和社会支持的变化会直接影响健康。
+- **误区：健康不平等与自己无关，只要管好自己就行。** 事实：公共卫生政策、医疗资源和社区环境会影响每个人；支持健康政策也是保护自己和家人。
+
+## 行动清单
+
+- [ ] 了解自己所在地区的基本公共卫生服务：免费体检、疫苗、慢病随访和健康咨询。
+- [ ] 如果家中老人或亲友因费用拖延就医，帮他们查询医保报销和社区医疗资源。
+- [ ] 在家庭中建立健康的生活习惯，从孩子的饮食、睡眠和运动开始。
+- [ ] 关注并支持所在社区的健康政策，例如控烟、步道建设、食品安全和老人助餐。
+- [ ] 遇到健康信息时，分辨「个人责任」和「结构因素」，不要被简单化的指责带偏。
+
 ## 本章要点
 
 - 收入和社会经济地位与预期寿命显著相关，且贫富寿命差距在扩大。
@@ -50,9 +71,9 @@
 - 「绝望之死」反映了社会经济因素对健康的深刻影响，健康不只是个人选择的问题。
 - 政策层面需要改善基层医疗、公共卫生、教育、住房和环境；个人可利用可及资源并支持健康政策。
 
-## 参考文献
-
-- Case, A., & Deaton, A. (2015). Rising morbidity and mortality in midlife among white non-Hispanic Americans in the 21st century. *Proceedings of the National Academy of Sciences*, 112(49), 15078–15083.
-- Chetty, R., Stepner, M., Abraham, S., et al. (2016). The association between income and life expectancy in the United States, 2001–2014. *JAMA*, 315(16), 1750–1766.
-- Marmot, M. (2005). Social determinants of health inequalities. *The Lancet*, 365(9464), 1099–1104.
-- Stringhini, S., Carmeli, C., Jokela, M., et al. (2017). Socioeconomic status and the 25 × 25 risk factors as determinants of premature mortality: A multicohort study and meta-analysis of 1.7 million men and women. *The Lancet*, 389(10075), 1229–1237.
+## 参考文献与延伸阅读
+- Case, A., & Deaton, A. (2015). Rising morbidity and mortality in midlife among white non-Hispanic Americans in the 21st century. *Proceedings of the National Academy of Sciences*, 112(49), 15078–15083. https://doi.org/10.1073/pnas.1518393112
+- Chetty, R., Stepner, M., Abraham, S., et al. (2016). The association between income and life expectancy in the United States, 2001–2014. *JAMA*, 315(16), 1750–1766. https://doi.org/10.1001/jama.2016.4226
+- Marmot, M. (2005). Social determinants of health inequalities. *The Lancet*, 365(9464), 1099–1104. https://doi.org/10.1016/s0140-6736(05)71146-6
+- Stringhini, S., Carmeli, C., Jokela, M., et al. (2017). Socioeconomic status and the 25 × 25 risk factors as determinants of premature mortality: A multicohort study and meta-analysis of 1.7 million men and women. *The Lancet*, 389(10075), 1229–1237. https://doi.org/10.1016/s0140-6736(16)32380-7
+- World Health Organization. (2008). *Closing the gap in a generation: Health equity through action on the social determinants of health*. Geneva: World Health Organization. https://doi.org/10.1111/j.1365-2214.2008.00935_10.x

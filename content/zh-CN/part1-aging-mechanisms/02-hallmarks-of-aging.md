@@ -10,6 +10,7 @@
 
 2023 年更新的十二个标志，分为三组。第一组是**原发标志**，即造成损伤的根源；第二组是**拮抗标志**，即身体对损伤的反应，这些反应在年轻时有用、过量时有害；第三组是**整合标志**，即损伤积累后导致的功能衰退和组织层面后果。
 
+![图 2-1 衰老的十二个标志及其三组功能分类](assets/images/fig-2-1-hallmarks.png)
 ## 2.2 五个原发标志：损伤从哪里来
 
 **基因组不稳定**（genomic instability）。细胞每天都会受到来自内外环境的 DNA 损伤：紫外线、自由基、环境毒素、复制错误。年轻时修复系统运转良好，随着年龄增长，损伤累积、修复效率下降，基因突变和染色体异常增多。这是衰老最基础的驱动力之一。
@@ -46,6 +47,18 @@
 
 对读者来说，这十二个标志的价值在于提供一个判断框架。当某种抗衰方法说「能激活长寿基因」「能清除衰老细胞」「能改善线粒体功能」时，你可以把它放到这张地图上看：它针对的是哪个标志？有没有针对这个标志的人体试验？效果是只改善一个指标，还是真正延长了健康寿命？后面每一章，我们都会回到这张地图。
 
+## 常见误区
+
+- **误区：十二个标志就是十二个可以逐个「修复」的开关。** 事实：标志相互关联，框架是研究地图，不是治疗清单。
+- **误区：衰老完全由基因决定。** 事实：环境、行为和偶然因素都显著影响衰老速度。
+- **误区：干预某个标志就能延长寿命。** 事实：动物和机制研究不能直接推出人体疗效，需要临床试验验证。
+
+## 行动清单
+
+- [ ] 列出自己正在考虑或使用的干预，标注它对应的衰老标志和证据等级。
+- [ ] 先选一个证据最强、风险最低的习惯（如运动、睡眠）开始做。
+- [ ] 看到健康产品宣传时，检查它是否把动物实验说成人体结论。
+
 ## 本章要点
 
 - 衰老的标志经过 2013 年（9 个）和 2023 年（12 个）两次归纳，是理解衰老机制的总览。
@@ -53,9 +66,8 @@
 - 「拮抗」标志说明：某些机制在适度水平下是有益的，过度才会造成伤害。
 - 标志框架是地图，不是完整的衰老理论；判断抗衰方法时要看它对应哪个标志、证据来自哪一层。
 
-## 参考文献
-
-- Gems, D., & de Magalhães, J. P. (2021). The hoverfly and the wasp: A critique of the hallmarks of aging as a paradigm. *Ageing Research Reviews*, 70, 101407.
-- Kennedy, B. K., Berger, S. L., Brunet, A., et al. (2014). Geroscience: Linking aging to chronic disease. *Cell*, 159(4), 709–713.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2013). The hallmarks of aging. *Cell*, 153(6), 1194–1217.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+## 参考文献与延伸阅读
+- Gems, D., & de Magalhães, J. P. (2021). The hoverfly and the wasp: A critique of the hallmarks of aging as a paradigm. *Ageing Research Reviews*, 70, 101407. https://doi.org/10.1016/j.arr.2021.101407
+- Kennedy, B. K., Berger, S. L., Brunet, A., et al. (2014). Geroscience: Linking aging to chronic disease. *Cell*, 159(4), 709–713. https://doi.org/10.1016/j.cell.2014.10.039
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2013). The hallmarks of aging. *Cell*, 153(6), 1194–1217. https://doi.org/10.1016/j.cell.2013.05.039
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001

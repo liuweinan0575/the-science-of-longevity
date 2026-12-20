@@ -42,6 +42,18 @@
 6. **社交和爱好**：兴趣班、旅行、社区活动；
 7. **谨慎对待**：昂贵的补剂、抗衰诊所、干细胞、年轻血浆等缺乏证据的项目。
 
+## 常见误区
+
+- **误区：有钱就能买到长寿。** 事实：钱能买到更好的医疗和生活条件，但买不到基因、已被证实的「长寿药」和健康习惯的替代品。
+- **误区：贵的体检和补剂一定更有用。** 事实：过度检查可能带来伤害；证据最充分的仍是基础健康管理。
+- **误区：穷人做什么都没用。** 事实：基本公共卫生改善和低成本生活方式对最贫困人群的收益最大。
+
+## 行动清单
+
+- [ ] 如果预算有限，按优先级投入：不吸烟、运动、饮食、睡眠、疫苗和规范筛查。
+- [ ] 对昂贵抗衰项目，要求出示随机对照试验等人体证据。
+- [ ] 把资源放在能长期坚持的健康习惯上。
+
 ## 本章要点
 
 - 钱能买到更好的医疗、健康的生活条件、时间和健康资源，这些对健康确实有影响。
@@ -49,9 +61,8 @@
 - 收入与健康的关系存在边际递减，最贫困人群通过基本公共卫生的改善收益最大。
 - 如果预算有限，应优先投资于有证据的基础健康管理，对昂贵而缺乏证据的抗衰项目保持谨慎。
 
-## 参考文献
-
-- Chetty, R., Stepner, M., Abraham, S., et al. (2016). The association between income and life expectancy in the United States, 2001–2014. *JAMA*, 315(16), 1750–1766.
-- Marmot, M. (2005). Social determinants of health inequalities. *The Lancet*, 365(9464), 1099–1104.
-- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297.
-- Stringhini, S., Carmeli, C., Jokela, M., et al. (2017). Socioeconomic status and the 25 × 25 risk factors as determinants of premature mortality: A multicohort study and meta-analysis of 1.7 million men and women. *The Lancet*, 389(10075), 1229–1237.
+## 参考文献与延伸阅读
+- Chetty, R., Stepner, M., Abraham, S., et al. (2016). The association between income and life expectancy in the United States, 2001–2014. *JAMA*, 315(16), 1750–1766. https://doi.org/10.1001/jama.2016.4226
+- Marmot, M. (2005). Social determinants of health inequalities. *The Lancet*, 365(9464), 1099–1104. https://doi.org/10.1016/s0140-6736(05)71146-6
+- Olshansky, S. J., Hayflick, L., & Carnes, B. A. (2002). Position statement on human aging. *Journals of Gerontology Series A: Biological Sciences and Medical Sciences*, 57(8), B292–B297. https://doi.org/10.1093/gerona/57.8.b292
+- Stringhini, S., Carmeli, C., Jokela, M., et al. (2017). Socioeconomic status and the 25 × 25 risk factors as determinants of premature mortality: A multicohort study and meta-analysis of 1.7 million men and women. *The Lancet*, 389(10075), 1229–1237. https://doi.org/10.1016/s0140-6736(16)32380-7

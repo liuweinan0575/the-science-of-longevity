@@ -32,6 +32,18 @@
 
 如果怀疑自己有肠道疾病（如长期腹泻、便血、体重下降、持续腹痛），应去医院消化科就诊，而不是依赖商业检测。对普通人来说，肠道健康的可靠建议仍然朴素：食物多样、纤维充足、适量发酵食品、少用不必要的抗生素、规律运动和睡眠。
 
+## 常见误区
+
+- **误区：益生菌可以抗衰老、解决所有肠道问题。** 事实：益生菌作用具有菌株特异性，健康人用于抗衰缺乏依据，免疫功能低下者需谨慎。
+- **误区：粪菌移植能「重建年轻肠道」。** 事实：粪菌移植仅对复发性艰难梭菌感染等少数情况证据充分，用于抗衰没有证据且有风险。
+- **误区：肠道菌群检测加定制益生菌值得购买。** 事实：检测结果解释不确定，定制产品的疗效缺乏验证。
+
+## 行动清单
+
+- [ ] 通过蔬菜、豆类、全谷物增加膳食纤维（益生元）。
+- [ ] 可适量尝试含活菌的发酵食品（如酸奶、泡菜），观察自己的耐受。
+- [ ] 合理使用抗生素；长期腹泻、便血或体重下降应就医，而不是只补益生菌。
+
 ## 本章要点
 
 - 益生菌的作用具有菌株特异性，证据较好的用途有限；健康人用它「抗衰老」缺乏依据，免疫低下者需谨慎。
@@ -39,11 +51,10 @@
 - 粪菌移植是复发性艰难梭菌感染的有效疗法，但用于抗衰老尚无证据，且有感染和未知风险。
 - 商业肠道检测和定制益生菌缺乏验证，遇到肠道症状应就医。
 
-## 参考文献
-
-- Gibson, G. R., Hutkins, R., Sanders, M. E., et al. (2017). Expert consensus document: The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on the definition and scope of prebiotics. *Nature Reviews Gastroenterology & Hepatology*, 14(8), 491–502.
-- Lynch, S. V., & Pedersen, O. (2016). The human intestinal microbiome in health and disease. *New England Journal of Medicine*, 375(24), 2369–2379.
-- Suez, J., Zmora, N., Segal, E., & Elinav, E. (2019). The pros, cons, and many unknowns of probiotics. *Nature Medicine*, 25(5), 716–729.
-- van Nood, E., Vrieze, A., Nieuwdorp, M., et al. (2013). Duodenal infusion of donor feces for recurrent Clostridium difficile. *New England Journal of Medicine*, 368(5), 407–415.
-- Vrieze, A., Van Nood, E., Holleman, F., et al. (2012). Transfer of intestinal microbiota from lean donors increases insulin sensitivity in individuals with metabolic syndrome. *Gastroenterology*, 143(4), 913–916.e7.
-- Zmora, N., Zilberman-Schapira, G., Suez, J., et al. (2018). Personalized gut mucosal colonization resistance to empiric probiotics is associated with unique host and microbiome features. *Cell*, 174(6), 1388–1405.e21.
+## 参考文献与延伸阅读
+- Gibson, G. R., Hutkins, R., Sanders, M. E., et al. (2017). Expert consensus document: The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on the definition and scope of prebiotics. *Nature Reviews Gastroenterology & Hepatology*, 14(8), 491–502. https://doi.org/10.1038/nrgastro.2017.75
+- Lynch, S. V., & Pedersen, O. (2016). The human intestinal microbiome in health and disease. *New England Journal of Medicine*, 375(24), 2369–2379. https://doi.org/10.1056/nejmra1600266
+- Suez, J., Zmora, N., Segal, E., & Elinav, E. (2019). The pros, cons, and many unknowns of probiotics. *Nature Medicine*, 25(5), 716–729. https://doi.org/10.1038/s41591-019-0439-x
+- van Nood, E., Vrieze, A., Nieuwdorp, M., et al. (2013). Duodenal infusion of donor feces for recurrent Clostridium difficile. *New England Journal of Medicine*, 368(5), 407–415. https://doi.org/10.1056/nejmoa1205037
+- Vrieze, A., Van Nood, E., Holleman, F., et al. (2012). Transfer of intestinal microbiota from lean donors increases insulin sensitivity in individuals with metabolic syndrome. *Gastroenterology*, 143(4), 913–916.e7. https://doi.org/10.1053/j.gastro.2012.06.031
+- Zmora, N., Zilberman-Schapira, G., Suez, J., et al. (2018). Personalized gut mucosal colonization resistance to empiric probiotics is associated with unique host and microbiome features. *Cell*, 174(6), 1388–1405.e21. https://doi.org/10.1016/j.cell.2018.08.041

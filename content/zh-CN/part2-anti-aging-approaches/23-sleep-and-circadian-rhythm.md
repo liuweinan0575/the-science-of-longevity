@@ -42,6 +42,18 @@
 
 最根本的「助眠药」是规律的生活方式和良好的睡眠习惯。它们免费，但需要坚持。
 
+## 常见误区
+
+- **误区：周末补觉能补回一周的睡眠债。** 事实：周末补觉不能完全弥补工作日的睡眠不足，长期睡眠债仍损害代谢和认知。
+- **误区：睡前喝酒能助眠。** 事实：酒精会破坏后半夜睡眠结构，加重打鼾和睡眠呼吸暂停。
+- **误区：褪黑素是天然的，可以长期当安眠药吃。** 事实：褪黑素对一般慢性失眠效果有限，长期安全性数据不足。
+
+## 行动清单
+
+- [ ] 设一个固定的起床时间，周末也尽量保持一致。
+- [ ] 起床后接触自然光 15–30 分钟，睡前一小时减少强光。
+- [ ] 打鼾伴呼吸暂停或失眠超过三个月，预约睡眠门诊；慢性失眠首选 CBT-I。
+
 ## 本章要点
 
 - 长期睡眠不足和睡眠过多都与死亡风险升高相关；睡眠不足损害代谢、免疫、认知和内分泌。
@@ -49,11 +61,10 @@
 - 昼夜节律受光照、进食和作息影响，轮班和夜间强光会打乱生物钟。
 - 规律作息、早上晒太阳、限咖啡因和酒精、改善睡眠环境是基础；慢性失眠首选 CBT-I，安眠药需医生指导；褪黑素不是抗衰老药。
 
-## 参考文献
-
-- Cappuccio, F. P., D'Elia, L., Strazzullo, P., & Miller, M. A. (2010). Sleep duration and all-cause mortality: A systematic review and meta-analysis of prospective studies. *Sleep*, 33(5), 585–592.
-- Irwin, M. R. (2019). Sleep and inflammation: Partners in sickness and in health. *Nature Reviews Immunology*, 19(11), 702–715.
-- Leproult, R., & Van Cauter, E. (2011). Effect of 1 week of sleep restriction on testosterone levels in young healthy men. *JAMA*, 305(21), 2173–2174.
-- Qaseem, A., Kansagara, D., Forciea, M. A., et al. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. *Annals of Internal Medicine*, 165(2), 125–133.
-- Watson, N. F., Badr, M. S., Belenky, G., et al. (2015). Recommended amount of sleep for a healthy adult: A joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. *Sleep*, 38(6), 843–844.
-- Xie, L., Kang, H., Xu, Q., et al. (2013). Sleep drives metabolite clearance from the adult brain. *Science*, 342(6156), 373–377.
+## 参考文献与延伸阅读
+- Cappuccio, F. P., D'Elia, L., Strazzullo, P., & Miller, M. A. (2010). Sleep duration and all-cause mortality: A systematic review and meta-analysis of prospective studies. *Sleep*, 33(5), 585–592. https://doi.org/10.1093/sleep/33.5.585
+- Irwin, M. R. (2019). Sleep and inflammation: Partners in sickness and in health. *Nature Reviews Immunology*, 19(11), 702–715. https://doi.org/10.1038/s41577-019-0190-z
+- Leproult, R., & Van Cauter, E. (2011). Effect of 1 week of sleep restriction on testosterone levels in young healthy men. *JAMA*, 305(21), 2173–2174. https://doi.org/10.1001/jama.2011.710
+- Qaseem, A., Kansagara, D., Forciea, M. A., et al. (2016). Management of chronic insomnia disorder in adults: A clinical practice guideline from the American College of Physicians. *Annals of Internal Medicine*, 165(2), 125–133. https://doi.org/10.7326/m15-2175
+- Watson, N. F., Badr, M. S., Belenky, G., et al. (2015). Recommended amount of sleep for a healthy adult: A joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. *Sleep*, 38(6), 843–844. https://doi.org/10.5665/sleep.4716
+- Xie, L., Kang, H., Xu, Q., et al. (2013). Sleep drives metabolite clearance from the adult brain. *Science*, 342(6156), 373–377. https://doi.org/10.1126/science.1241224

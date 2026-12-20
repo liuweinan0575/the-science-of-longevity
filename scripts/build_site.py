@@ -12,6 +12,7 @@ import html
 import json
 import os
 import re
+import shutil
 
 from markdown_it import MarkdownIt
 
@@ -112,12 +113,57 @@ def add_glossary_ids(rendered: str) -> str:
     return re.sub(r"<h3>(.*?)</h3>", repl, rendered)
 
 
-def render_markdown(text: str) -> str:
+def render_markdown(text: str, page: Path = None) -> str:
     rendered = md.render(text)
     rendered = rendered.replace("<table>", '<div class="table-wrap"><table>')
     rendered = rendered.replace("</table>", "</table></div>")
     rendered = add_glossary_ids(rendered)
+
+    def figure_repl(m):
+        src, alt = m.group(1), m.group(2)
+        name = src.split("/")[-1]
+        if page is not None:
+            img_path = rel_link(page, SITE / "assets" / "images" / name)
+        else:
+            img_path = src
+        return (f'<figure class="book-figure"><img src="{img_path}" alt="{alt}" loading="lazy">'
+                f'<figcaption>{alt}</figcaption></figure>')
+
+    rendered = re.sub(r'<p><img src="(assets/images/[^"]+)" alt="([^"]*)"\s*/?></p>', figure_repl, rendered)
+    rendered = re.sub(r'<img src="(assets/images/[^"]+)" alt="([^"]*)"\s*/?>', figure_repl, rendered)
     return rendered
+
+
+def copy_images():
+    src_dir = ROOT / "assets" / "images"
+    dst_dir = SITE / "assets" / "images"
+    if not src_dir.exists():
+        return
+    dst_dir.mkdir(parents=True, exist_ok=True)
+    for f in src_dir.glob("*.png"):
+        shutil.copy2(f, dst_dir / f.name)
+
+
+def copy_downloads():
+    """Copy built PDF/EPUB into website/download and return available labels."""
+    dst_dir = SITE / "download"
+    dst_dir.mkdir(parents=True, exist_ok=True)
+    items = [
+        ("pdf", ROOT / "build" / "pdf" / "zh-CN" / "The-Science-of-Longevity-zh-CN.pdf",
+         "The-Science-of-Longevity-zh-CN.pdf", "PDF"),
+        ("epub", ROOT / "build" / "epub" / "The-Science-of-Longevity-zh-CN.epub",
+         "The-Science-of-Longevity-zh-CN.epub", "EPUB"),
+    ]
+    found = []
+    for key, src, name, label in items:
+        # build_pdf.py writes "...-new.pdf" when the main PDF is locked by a viewer
+        alt = src.with_name(src.stem + "-new" + src.suffix)
+        if alt.exists() and (not src.exists() or alt.stat().st_mtime > src.stat().st_mtime):
+            src = alt
+        if src.exists():
+            shutil.copy2(src, dst_dir / name)
+            found.append((key, dst_dir / name, label))
+    return found
 
 
 def build_items():
@@ -150,7 +196,9 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
     bluezones = rel_link(page, SITE / "bluezones.html")
     life = rel_link(page, SITE / "life.html")
     plan = rel_link(page, SITE / "plan.html")
+    search = rel_link(page, SITE / "search.html")
     book = rel_link(page, READ / "index.html")
+    mp = rel_link(page, SITE / "masterpiece" / "index.html")
     def nav_cls(key):
         return ' class="active"' if active == key else ""
     return f"""<!DOCTYPE html>
@@ -173,11 +221,13 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
       </a>
       <nav class="nav" aria-label="主导航">
         <a href="{home}">首页</a>
-        <a href="{book}"{nav_cls("read")}>阅读全书</a>
+        <a href="{book}"{nav_cls("read")}>Handbook</a>
+        <a href="{mp}">Masterpiece</a>
         <a href="{bluezones}">长寿地图</a>
         <a href="{life}">一生</a>
         <a href="{mapp}">自律一周</a>
         <a href="{knowledge}">知识图谱</a>
+        <a href="{search}">搜索</a>
         <a href="{plan}">写作计划</a>
         <a href="{home}#support">支持</a>
         <a href="{REPO_URL}" target="_blank" rel="noopener">GitHub</a>
@@ -189,7 +239,7 @@ def page_shell(title: str, page: Path, body: str, active: str = "") -> str:
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>长寿的科学：从衰老机制到抗衰实践 · 初稿</p>
+      <p>长寿的科学：从衰老机制到抗衰实践 · Handbook v0.2</p>
       <p class="muted">本书为科普读物，不构成医疗建议。 · <a href="{home}#support">支持这本书</a></p>
     </div>
   </footer>
@@ -234,7 +284,7 @@ def build_sidebar(items, current_out: Path) -> str:
 def build_chapter_page(items, idx: int) -> Path:
     it = items[idx]
     page = it["out"]
-    body_html = render_markdown(it["text"])
+    body_html = render_markdown(it["text"], page)
     if it["category"] == "part":
         m = re.match(r"^(\d+)-", it["src"].stem)
         if m:
@@ -254,7 +304,7 @@ def build_chapter_page(items, idx: int) -> Path:
                     '<div class="concept-box-head"><span>本章难点概念</span>'
                     f'<a href="{kpath}">打开知识图谱 →</a></div>'
                     '<div class="concept-box-chips">' + "".join(chips) + '</div>'
-                    '<p class="concept-box-hint">点击概念查看解释、相关概念及按年份排列的研究论文；完整词条见附录 G《难懂概念与术语解释》。</p>'
+                    '<p class="concept-box-hint">点击概念查看解释、相关概念及按年份排列的研究论文；完整词条见附录 F《难懂概念与术语解释》。</p>'
                     '</div>'
                 )
                 body_html = body_html.replace("</h1>", "</h1>\n" + concept_box, 1)
@@ -327,6 +377,21 @@ def build_toc_page(items) -> Path:
     )
     conclusion = next(it for it in items if it["category"] == "conclusion")
 
+    download_links = []
+    for key, path, label in copy_downloads():
+        note = "（257 页）" if key == "pdf" else "（适合手机与电子阅读器）"
+        download_links.append(f'<a class="btn ghost" href="{rel_link(page, path)}">{label}{note}</a>')
+    download_block = ""
+    if download_links:
+        download_block = f"""    <section class="toc-block download-block">
+      <h2>下载电子书</h2>
+      <p class="download-note">离线阅读可选择 PDF 或 EPUB；两种格式均随 Handbook 版本更新。</p>
+      <div class="hero-actions">
+        {''.join(download_links)}
+      </div>
+    </section>
+"""
+
     preface_block = ""
     if preface:
         preface_block = f"""    <section class="toc-block toc-intro">
@@ -347,7 +412,9 @@ def build_toc_page(items) -> Path:
         <a class="btn primary" href="{rel_link(page, (preface or intro)['out'])}">从序言开始阅读</a>
         <a class="btn ghost" href="{rel_link(page, READ / 'full.html')}">单页全文</a>
         <a class="btn ghost" href="{rel_link(page, SITE / 'bluezones.html')}">长寿地图</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'map.html')}">自律一周</a>\n        <a class="btn ghost" href="{rel_link(page, SITE / 'knowledge.html')}">知识图谱</a>
+        <a class="btn ghost mp-link" href="{rel_link(page, SITE / 'masterpiece' / 'index.html')}">Masterpiece 深读版 →</a>
       </div>
+      <p class="version-note">当前阅读的是 <strong>Handbook</strong>（总纲与公众版）；想要更深的机制、实验史与证据细节，请进入 <a href="{rel_link(page, SITE / 'masterpiece' / 'index.html')}">Masterpiece 多卷本</a>。</p>
     </section>
 {preface_block}    <section class="toc-block toc-intro">
       <h2>导论</h2>
@@ -368,7 +435,7 @@ def build_toc_page(items) -> Path:
         {appendix_links}
       </div>
     </section>
-  </main>"""
+{download_block}  </main>"""
     page.parent.mkdir(parents=True, exist_ok=True)
     page.write_text(page_shell("全书目录", page, body, active="read"), encoding="utf-8")
     return page
@@ -378,7 +445,7 @@ def build_full_page(items):
     page = READ / "full.html"
     parts = []
     for it in items:
-        parts.append(render_markdown(it["text"]))
+        parts.append(render_markdown(it["text"], page))
     content = '\n<hr class="chapter-sep">\n'.join(parts)
     body = f"""  <main class="container book-full-page">
     <div class="full-toolbar">
@@ -396,6 +463,7 @@ def build_full_page(items):
 
 def main():
     items = build_items()
+    copy_images()
     READ.mkdir(parents=True, exist_ok=True)
     for idx in range(len(items)):
         build_chapter_page(items, idx)

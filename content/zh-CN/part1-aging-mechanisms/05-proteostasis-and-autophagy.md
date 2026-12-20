@@ -41,6 +41,18 @@
 
 市面上打着「 autophagy 排毒」「激活细胞自噬」旗号的产品，大多没有人体试验证据。自噬是细胞的日常维护机制，不是一个需要专门用产品去「打开」的开关。
 
+## 常见误区
+
+- **误区：自噬是「排毒」，越多越好。** 事实：自噬是细胞的基础回收机制，过度激活可能有副作用，人体证据仍不足。
+- **误区：断食越久，自噬越强、越长寿。** 事实：长时间断食有低血糖、胆结石和肌肉流失等风险，且没有人体寿命证据。
+- **误区：吃某种「自噬启动」保健品就能抗衰。** 事实：没有可靠的人体结局证据。
+
+## 行动清单
+
+- [ ] 保持规律运动；若尝试限时进食，先确认没有禁忌（糖尿病用药、孕期哺乳期、进食障碍史、体重过低）。
+- [ ] 保证足够的蛋白质摄入，老年人尤其不要盲目减少。
+- [ ] 警惕「排毒」「自噬」类营销，优先查看人体随机对照试验。
+
 ## 本章要点
 
 - 蛋白质稳态包括合成、折叠、运输和降解，降解依靠泛素-蛋白酶体和自噬两条主要通路。
@@ -48,13 +60,12 @@
 - 衰老时分子伴侣、蛋白酶体和自噬功能下降，导致蛋白质聚集，这与神经退行性疾病、白内障等有关。
 - 增强自噬可以延长模式生物的寿命，但人体证据不足，「自噬越多越好」也是误解；目前不存在可靠的「排毒丸」。
 
-## 参考文献
-
-- de Cabo, R., & Mattson, M. P. (2019). Effects of intermittent fasting on health, aging, and disease. *New England Journal of Medicine*, 381(26), 2541–2551.
-- Hansen, M., Rubinsztein, D. C., & Walker, D. W. (2018). Autophagy as a promoter of longevity: Insights from model organisms. *Nature Reviews Molecular Cell Biology*, 19(9), 579–593.
-- Hartl, F. U., Bracher, A., & Hayer-Hartl, M. (2011). Molecular chaperones in protein folding and proteostasis. *Nature*, 475(7356), 324–332.
-- Hipp, M. S., Kasturi, P., & Hartl, F. U. (2019). The proteostasis network and its decline in ageing. *Nature Reviews Molecular Cell Biology*, 20(7), 421–435.
-- Kaushik, S., & Cuervo, A. M. (2015). Proteostasis and aging. *Nature Medicine*, 21(12), 1406–1415.
-- Mizushima, N., & Komatsu, M. (2011). Autophagy: Renovation of cells and tissues. *Cell*, 147(4), 728–741.
-- Pyo, J.-O., Yoo, S.-M., Ahn, H.-H., et al. (2013). Overexpression of Atg5 in mice activates autophagy and extends lifespan. *Nature Communications*, 4, 2300.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
+## 参考文献与延伸阅读
+- de Cabo, R., & Mattson, M. P. (2019). Effects of intermittent fasting on health, aging, and disease. *New England Journal of Medicine*, 381(26), 2541–2551. https://doi.org/10.1056/nejmra1905136
+- Hansen, M., Rubinsztein, D. C., & Walker, D. W. (2018). Autophagy as a promoter of longevity: Insights from model organisms. *Nature Reviews Molecular Cell Biology*, 19(9), 579–593. https://doi.org/10.1038/s41580-018-0033-y
+- Hartl, F. U., Bracher, A., & Hayer-Hartl, M. (2011). Molecular chaperones in protein folding and proteostasis. *Nature*, 475(7356), 324–332. https://doi.org/10.1038/nature10317
+- Hipp, M. S., Kasturi, P., & Hartl, F. U. (2019). The proteostasis network and its decline in ageing. *Nature Reviews Molecular Cell Biology*, 20(7), 421–435. https://doi.org/10.1038/s41580-019-0101-y
+- Kaushik, S., & Cuervo, A. M. (2015). Proteostasis and aging. *Nature Medicine*, 21(12), 1406–1415. https://doi.org/10.1038/nm.4001
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Mizushima, N., & Komatsu, M. (2011). Autophagy: Renovation of cells and tissues. *Cell*, 147(4), 728–741. https://doi.org/10.1016/j.cell.2011.10.026
+- Pyo, J.-O., Yoo, S.-M., Ahn, H.-H., et al. (2013). Overexpression of Atg5 in mice activates autophagy and extends lifespan. *Nature Communications*, 4, 2300. https://doi.org/10.1038/ncomms3300

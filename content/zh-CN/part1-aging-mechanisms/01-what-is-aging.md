@@ -26,6 +26,7 @@
 
 这个转向对个人也很有用。如果一个抗衰方法宣称能让人多活五年，却让人在这五年里病痛缠身，它未必值得；反过来，一个方法让人七十岁时还能自己旅行、八十岁时还能照顾自己的起居，它的价值就不仅仅是寿命数字能衡量的。本书在评价各种抗衰方法时，会反复回到这个问题：它改善的是寿命，还是健康寿命，还是两者都有？
 
+![图 1-1 出生时预期寿命与健康预期寿命的差距（2019 年全球估计）](assets/images/fig-1-1-healthspan-gap.png)
 ## 1.4 衰老不是一种病，却与大多数慢性病有关
 
 现代医学对疾病的分类里没有「衰老」这一项，但衰老几乎是所有主要慢性病最强的风险因素。心脏病的发生率随年龄陡升，癌症的发病率在多数国家随年龄增长，阿尔茨海默病在 65 岁以后明显增加，2 型糖尿病的患病率在中老年人群中更高。美国学者 Kennedy 等人提出「老年科学」（geroscience）的框架，主张把衰老本身当作这些慢性病的共同上游因素来研究：与其逐个治疗每种病，不如研究如何延缓衰老过程，从而同时降低多种疾病的风险（Kennedy et al., 2014）。
@@ -40,6 +41,18 @@
 
 理解机制的价值在于「鉴别」。当有人告诉你某种产品能「延长端粒」「激活长寿基因」「清除衰老细胞」时，你可以问：端粒是什么？延长它会不会增加癌症风险？「清除衰老细胞」在人体上做了什么试验？有没有对照组？这类问题会贯穿全书。到最后你会发现，真正有坚实证据的抗衰手段，其实并不神秘，而且很多是免费的。
 
+## 常见误区
+
+- **误区：衰老就是生病，年纪大了身体差是必然。** 事实：衰老不是单一的疾病，健康老人可以保持良好功能，但衰老会增加多种慢病风险，并可通过生活方式部分影响。
+- **误区：日历年龄决定一切。** 事实：同岁不同老，生物学年龄和功能状态的个体差异很大。
+- **误区：存在可以逆转衰老的「抗衰神药」。** 事实：目前证据最充分的是基础生活方式和慢病管理，没有任何药物被批准用于抗衰老。
+
+## 行动清单
+
+- [ ] 写下自己的日历年龄和三个功能指标（步速、握力、体能）作为基线。
+- [ ] 把「健康寿命」作为目标，记录并管理一项慢病风险（如血压或腰围）。
+- [ ] 遇到抗衰产品，先问：它对应哪个衰老机制？有没有人体结局证据？证据等级是什么？
+
 ## 本章要点
 
 - 衰老是渐进的、多系统的功能储备下降，不是单一的疾病，而是多种慢性病的共同背景。
@@ -47,12 +60,11 @@
 - 健康寿命（healthspan）比单纯的寿命更值得追求，「压缩发病率」是老年医学的重要目标。
 - 预防慢病与延缓衰老高度重叠；后文所有干预措施都会用「证据等级」来评估。
 
-## 参考文献
-
-- Belsky, D. W., Caspi, A., Houts, R., et al. (2015). Quantification of biological aging in young adults. *Proceedings of the National Academy of Sciences*, 112(30), E4104–E4110.
-- Ferrucci, L., Gonzalez-Freire, M., Fabbri, E., et al. (2020). Measuring biological aging in humans: A quest. *Aging Cell*, 19(2), e13080.
-- Fries, J. F. (1980). Aging, natural death, and the compression of morbidity. *New England Journal of Medicine*, 303(3), 130–135.
-- Kennedy, B. K., Berger, S. L., Brunet, A., et al. (2014). Geroscience: Linking aging to chronic disease. *Cell*, 159(4), 709–713.
-- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278.
-- Olshansky, S. J. (2018). From lifespan to healthspan. *JAMA*, 320(13), 1323–1324.
+## 参考文献与延伸阅读
+- Belsky, D. W., Caspi, A., Houts, R., et al. (2015). Quantification of biological aging in young adults. *Proceedings of the National Academy of Sciences*, 112(30), E4104–E4110. https://doi.org/10.1073/pnas.1506264112
+- Ferrucci, L., Gonzalez-Freire, M., Fabbri, E., et al. (2020). Measuring biological aging in humans: A quest. *Aging Cell*, 19(2), e13080. https://doi.org/10.1111/acel.13080
+- Fries, J. F. (1980). Aging, natural death, and the compression of morbidity. *New England Journal of Medicine*, 303(3), 130–135. https://doi.org/10.1056/nejm198007173030304
+- Kennedy, B. K., Berger, S. L., Brunet, A., et al. (2014). Geroscience: Linking aging to chronic disease. *Cell*, 159(4), 709–713. https://doi.org/10.1016/j.cell.2014.10.039
+- López-Otín, C., Blasco, M. A., Partridge, L., Serrano, M., & Kroemer, G. (2023). Hallmarks of aging: An expanding universe. *Cell*, 186(2), 243–278. https://doi.org/10.1016/j.cell.2022.11.001
+- Olshansky, S. J. (2018). From lifespan to healthspan. *JAMA*, 320(13), 1323–1324. https://doi.org/10.1001/jama.2018.12621
 - World Health Organization. (2015). *World report on ageing and health*. Geneva: World Health Organization.

@@ -111,7 +111,7 @@
       + '<div class="related-wrap"><div class="concept-meta-label">值得借鉴</div><ul>' + learn + "</ul></div>"
       + '<div class="region-note"><strong>不要误读：</strong>' + z.caveat + "</div>"
       + '<div class="concept-meta"><span class="concept-meta-label">相关章节：</span>' + chapters + "</div>"
-      + '<a class="region-link" href="read/appendices/E-a-week-of-self-discipline.html">把长寿村经验变成你的一周安排 → 附录 E</a>';
+      + '<a class="region-link" href="read/appendices/D-a-week-of-self-discipline.html">把长寿村经验变成你的一周安排 → 附录 D</a>';
   }
 
   function showTooltip(event, d) {

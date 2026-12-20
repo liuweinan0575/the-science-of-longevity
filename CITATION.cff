@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite or reference this book, please use the metadata below and include the version number."
+type: book
+title: "The Science of Longevity: From Aging Mechanisms to Anti-Aging Practice"
+version: "0.2.0"
+date-released: "2026-12-20"
+authors:
+  - name: "The Science of Longevity Project"
+url: "https://liuweinan0575.github.io/the-science-of-longevity/"
+repository-code: "https://github.com/liuweinan0575/the-science-of-longevity"
+abstract: >-
+  An evidence-based popular-science handbook on the biology of aging,
+  anti-aging interventions, healthy longevity, age-specific strategies,
+  wealth and longevity, and longevity villages (Blue Zones).
+keywords:
+  - aging
+  - longevity
+  - healthspan
+  - anti-aging
+  - Blue Zones
+  - public health

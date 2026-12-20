@@ -32,6 +32,18 @@
 
 对普通人来说，最理性的态度是：关注进展，但不为「前沿科技」概念买单；不参加未经监管的干细胞、血浆置换、重编程注射；如果符合条件，可以参加正规的临床试验。在未来相当长的时间里，运动、饮食、睡眠、戒烟、控制血压和血糖，仍然是证据最可靠的抗衰老手段。
 
+## 常见误区
+
+- **误区：表观遗传重编程已经能让人返老还童。** 事实：目前主要是动物和细胞研究，存在致癌风险，尚未用于人类抗衰老。
+- **误区：输入年轻血浆可以抗衰。** 事实：人类疗效未证实，还有感染、过敏等风险。
+- **误区：「干细胞抗衰」「基因编辑长寿基因」是成熟技术。** 事实：多数处于研究阶段或缺乏证据，不应在正规临床试验之外尝试。
+
+## 行动清单
+
+- [ ] 不参加未经监管批准的干细胞、血浆置换或基因治疗「抗衰」项目。
+- [ ] 关注正规注册临床试验的进展，而不是商业宣传。
+- [ ] 用基础生活方式保护健康，等待科学证据成熟。
+
 ## 本章要点
 
 - 表观遗传重编程（山中因子、部分重编程）在动物中显示出逆转部分衰老表型的潜力，但存在致癌风险，尚未用于人类抗衰老。
@@ -39,13 +51,12 @@
 - 干细胞和基因治疗在特定疾病中有应用，但「干细胞抗衰」「长寿基因编辑」缺乏证据。
 - AI 可能加速药物发现，但尚未产出获批的抗衰药物；正规临床试验之外的前沿疗法不应轻易尝试。
 
-## 参考文献
-
-- Conboy, I. M., Conboy, M. J., Wagers, A. J., et al. (2005). Rejuvenation of aged progenitor cells by exposure to a young systemic environment. *Nature*, 433(7027), 760–764.
-- de Jesus, B. B., Vera, E., Schneeberger, K., et al. (2012). Telomerase gene therapy in adult and old mice delays aging and increases longevity without increased cancer risk. *EMBO Molecular Medicine*, 4(8), 691–704.
-- Lu, Y., Brommer, B., Tian, X., et al. (2020). Reprogramming to recover youthful epigenetic information and restore vision. *Nature*, 588(7836), 124–129.
-- Mehdipour, M., Skinner, C., Wong, N., et al. (2020). Rejuvenation of three germ layers tissues by exchanging old blood plasma with saline-albumin. *Aging*, 12(10), 8790–8819.
-- Ocampo, A., Reddy, P., Martinez-Redondo, P., et al. (2016). In vivo amelioration of age-associated hallmarks by partial reprogramming. *Cell*, 167(7), 1719–1733.e12.
-- Takahashi, K., & Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126(4), 663–676.
-- Villeda, S. A., Luo, J., Mosher, K. I., et al. (2011). The ageing systemic milieu negatively regulates neurogenesis and cognitive function. *Nature*, 477(7362), 90–94.
-- Yang, J.-H., Hayano, M., Griffin, P. T., et al. (2023). Loss of epigenetic information as a cause of mammalian aging. *Cell*, 186(2), 305–326.e27.
+## 参考文献与延伸阅读
+- Conboy, I. M., Conboy, M. J., Wagers, A. J., et al. (2005). Rejuvenation of aged progenitor cells by exposure to a young systemic environment. *Nature*, 433(7027), 760–764. https://doi.org/10.1038/nature03260
+- de Jesus, B. B., Vera, E., Schneeberger, K., et al. (2012). Telomerase gene therapy in adult and old mice delays aging and increases longevity without increased cancer risk. *EMBO Molecular Medicine*, 4(8), 691–704. https://doi.org/10.1002/emmm.201200245
+- Lu, Y., Brommer, B., Tian, X., et al. (2020). Reprogramming to recover youthful epigenetic information and restore vision. *Nature*, 588(7836), 124–129. https://doi.org/10.1038/s41586-020-2975-4
+- Mehdipour, M., Skinner, C., Wong, N., et al. (2020). Rejuvenation of three germ layers tissues by exchanging old blood plasma with saline-albumin. *Aging*, 12(10), 8790–8819. https://doi.org/10.18632/aging.103418
+- Ocampo, A., Reddy, P., Martinez-Redondo, P., et al. (2016). In vivo amelioration of age-associated hallmarks by partial reprogramming. *Cell*, 167(7), 1719–1733.e12. https://doi.org/10.1016/j.cell.2016.11.052
+- Takahashi, K., & Yamanaka, S. (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. *Cell*, 126(4), 663–676. https://doi.org/10.1016/j.cell.2006.07.024
+- Villeda, S. A., Luo, J., Mosher, K. I., et al. (2011). The ageing systemic milieu negatively regulates neurogenesis and cognitive function. *Nature*, 477(7362), 90–94. https://doi.org/10.1038/nature10357
+- Yang, J.-H., Hayano, M., Griffin, P. T., et al. (2023). Loss of epigenetic information as a cause of mammalian aging. *Cell*, 186(2), 305–326.e27. https://doi.org/10.1016/j.cell.2022.12.027

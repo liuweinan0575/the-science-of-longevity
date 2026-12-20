@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Build website/data/knowledge.json and Appendix F/G from knowledge_data.py.
+"""Build website/data/knowledge.json and Appendix E/G from knowledge_data.py.
 
 Usage:
     python scripts/build_knowledge.py
@@ -114,15 +114,15 @@ def build_appendix_f():
     for p in kd.PAPERS:
         by_topic[p["topic"]].append(p)
     lines = [
-        "# 附录 F 研究论文专题：各主题的关键论文与最新进展",
+        "# 附录 E 研究论文专题：各主题的关键论文与最新进展",
         "",
         "本附录按主题汇总本书各章涉及的代表性研究论文。选取标准以高水平期刊（如 Nature、Science、Cell、Cell Metabolism、Nature Aging、Nature Medicine、NEJM、The Lancet、JAMA 等）的里程碑论文、随机对照试验、系统综述和重要新近研究为主，并尽量覆盖 2023–2025 年的最新进展。",
         "",
-        "论文按主题分组，组内按年份从新到旧排列。这不是穷尽的文献目录；更完整的引用见各章末尾的参考文献。配套网站的「知识图谱」页（`website/knowledge.html`）可以把概念连起来点击，按年份展开相关论文；每一章的网页也会自动列出本章难点概念并链接到附录 G 的词条。",
+        "论文按主题分组，组内按年份从新到旧排列。这不是穷尽的文献目录；更完整的引用见各章末尾的参考文献。配套网站的「知识图谱」页（`website/knowledge.html`）可以把概念连起来点击，按年份展开相关论文；每一章的网页也会自动列出本章难点概念并链接到附录 F 的词条。",
         "",
     ]
     for n, t in enumerate(kd.TOPICS, 1):
-        lines.append(f"## F.{n} {t['title']}")
+        lines.append(f"## E.{n} {t['title']}")
         lines.append("")
         lines.append(t["desc"])
         lines.append("")
@@ -136,7 +136,7 @@ def build_appendix_f():
                 f"- **{p['year']}** — {p['authors']} ({p['year']}). {title} *{p['journal']}*{details}."
             )
         lines.append("")
-    path = APPENDICES / "F-research-papers-by-topic.md"
+    path = APPENDICES / "E-research-papers-by-topic.md"
     path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
     return path
 
@@ -147,7 +147,7 @@ def build_appendix_g():
         by_cat[c["category"]].append(c)
     name_by_id = {c["id"]: c["name"] for c in kd.CONCEPTS}
     lines = [
-        "# 附录 G 难懂概念与术语解释",
+        "# 附录 F 难懂概念与术语解释",
         "",
         "本附录把全书各章出现的、日常不太常听说的术语和概念按主题汇总解释。每条给出英文名称、简明定义、相关章节与相关概念。正文中第一次遇到这些术语时，章节内容已经结合上下文做了说明；本附录提供一个可以集中查阅、快速回顾的「概念词典」。",
         "",
@@ -155,7 +155,7 @@ def build_appendix_g():
         "",
     ]
     for n, cat in enumerate(kd.CATEGORIES, 1):
-        lines.append(f"## G.{n} {cat['label']}")
+        lines.append(f"## F.{n} {cat['label']}")
         lines.append("")
         for c in by_cat[cat["id"]]:
             lines.append(f"### {c['name']}（{c['en']}）")
@@ -167,7 +167,7 @@ def build_appendix_g():
             if rels:
                 lines.append("- **相关概念**：" + "、".join(rels))
             lines.append("")
-    path = APPENDICES / "G-glossary.md"
+    path = APPENDICES / "F-glossary.md"
     path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
     return path
 

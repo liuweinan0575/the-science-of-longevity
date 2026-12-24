@@ -1,6 +1,6 @@
 # 长寿的科学 · Masterpiece
 
-> 状态：规划 + 第一卷十章初稿（2026-12-20）  
+> 状态：规划 + 第一卷、第二卷各十章初稿（2026-12-24）  
 > 与 Handbook 的关系：**Handbook 是总纲、索引与公众版；Masterpiece 是独立的多卷本深描版。** 两者分目录存放、分别构建，不混编。
 
 ## 1. 两个版本的区分
@@ -23,7 +23,7 @@ Handbook 的构建脚本（`scripts/build_book.py`、`build_pdf.py`、`build_sit
 | 卷 | 卷名 | 核心问题 | 状态 |
 |---|---|---|---|
 | 卷一 | 细胞与分子：衰老如何发生 | 一个细胞怎样变老？哪些机制有因果证据？ | **试点卷**：十章初稿已完成（第一章为完整样章），可在线或 PDF 阅读 |
-| 卷二 | 吃与不吃：饮食、代谢与长寿 | 热量限制、禁食、生酮、蛋白质和整体饮食模式各自证明了什么？ | 规划 |
+| 卷二 | 吃与不吃：饮食、代谢与长寿 | 热量限制、禁食、生酮、蛋白质和整体饮食模式各自证明了什么？ | **十章初稿已完成**，可在线阅读 |
 | 卷三 | 药片、分子与前沿疗法 | 从雷帕霉素到重编程：哪些进入了人体试验，哪些还停在动物？ | 规划 |
 | 卷四 | 身体的使用方式：运动、睡眠、心理与环境 | 证据最强的日常干预，如何从「知道」走到「做到」？ | 规划 |
 | 卷五 | 一生的健康管理 | 如何按年龄、风险和功能状态设计筛查、慢病管理与照护？ | 规划 |
@@ -37,12 +37,14 @@ Handbook 的构建脚本（`scripts/build_book.py`、`build_pdf.py`、`build_sit
 ```text
 masterpiece/
 ├── README.md                              # 本文件：总览与版本区分
-└── vol1-cell-senescence/                  # 第一卷：细胞与分子：衰老如何发生
-    ├── README.md                          # 卷一目录、定位与写作状态
-    ├── TOC.md                             # （可选）单独的十章目录，便于复制到写作计划
-    ├── ch01-a-cell-retires.md             # 第一章样章正文（约 6,000 汉字）
-    └── assets/
-        └── fig-1-1-senescence-entry.png   # 样章示意图（由脚本生成）
+├── vol1-cell-senescence/                  # 第一卷：细胞与分子：衰老如何发生（10 章）
+│   ├── README.md / TOC.md
+│   ├── ch01-a-cell-retires.md … ch10-*.md
+│   └── assets/fig-1-1-senescence-entry.png
+└── vol2-diet-metabolism/                  # 第二卷：吃与不吃：饮食、代谢与长寿（10 章）
+    ├── README.md / TOC.md
+    ├── ch01-evidence-map-of-diet.md … ch10-making-it-work.md
+    └── assets/fig-2-1-diet-evidence-map.png
 ```
 
 ## 4. 样章 PDF

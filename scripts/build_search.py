@@ -19,6 +19,7 @@ SITE = ROOT / "website"
 MP_PART = {
     "vol1-cell-senescence": "Masterpiece · 第一卷 细胞衰老",
     "vol2-diet-metabolism": "Masterpiece · 第二卷 饮食与代谢",
+    "vol3-drugs-and-frontiers": "Masterpiece · 第三卷 药物与前沿",
 }
 
 PART_TITLES = {

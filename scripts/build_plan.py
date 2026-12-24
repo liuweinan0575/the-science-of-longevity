@@ -252,7 +252,7 @@ def build_plan_html(parts, appendices, ch_ov, ap_ov):
         </div>
         <ul class="roadmap-list">
           <li>✅ 已完成 Handbook v0.2：统一章末体例、扩充 19 个短章、新增 12 幅图、253 条文献补 DOI、全文搜索与版本标识。</li>
-          <li>✅ 已建立 Masterpiece 知识单元表与 7 卷结构；第一卷《细胞衰老》与第二卷《饮食、代谢与长寿》各完成十章初稿，网站 <a href="masterpiece/index.html">Masterpiece 专区</a> 已由 Python 自动生成。</li>
+          <li>✅ 已建立 Masterpiece 知识单元表与 7 卷结构；第一至第三卷（《细胞衰老》《饮食、代谢与长寿》《药片、分子与前沿疗法》）各完成十章初稿，网站 <a href="masterpiece/index.html">Masterpiece 专区</a> 已由 Python 自动生成。</li>
           <li>确定 Masterpiece 的定位、读者、卷册结构与发布形式（建议 6–8 卷：衰老机制、抗衰干预、长寿实践、全生命周期、社会与长寿村、论文与概念、平台与可视化）。</li>
           <li>制定 Handbook 与 Masterpiece 的差异规范（深度、叙事、证据、图表、审校、版式）。</li>
           <li>选择 1 个试点卷（如「细胞衰老」或「热量限制与轻断食」）先做样章。</li>

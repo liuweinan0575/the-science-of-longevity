@@ -25,6 +25,7 @@
 - [x] 确定 Masterpiece 的定位、读者、卷册结构与发布形式（建议 7 卷，见 `docs/masterpiece-plan.md`）。
 - [x] 试点卷《细胞衰老：从「僵尸细胞」到 Senolytics》完成 10 章初稿（约 3 万汉字；第一章为 6,000 字样章，PDF 样张 13 页），目录与正文在 `masterpiece/vol1-cell-senescence/`。
 - [x] 第二卷《吃与不吃：饮食、代谢与长寿》完成 10 章初稿（约 2.2 万汉字，含图 1-1 饮食证据地图），正文在 `masterpiece/vol2-diet-metabolism/`，网站已自动生成。
+- [x] 第三卷《药片、分子与前沿疗法》完成 10 章初稿（约 1.6 万汉字），正文在 `masterpiece/vol3-drugs-and-frontiers/`，网站已自动生成。
 - [x] 制定 Handbook 与 Masterpiece 的差异规范（深度、叙事、证据、图表、审校、版式；见 `docs/masterpiece-plan.md` 第 1 节）。
 - [ ] 建立共享资料库、引用库与知识图谱，实现 Handbook ↔ Masterpiece 双向关联。
 

@@ -71,6 +71,27 @@ VOLUMES = [
             10: "把证据变成日常：盘子模型、餐序、体重管理与 30 天实验",
         },
     },
+    {
+        "slug": "vol3-drugs-and-frontiers",
+        "num": "卷三",
+        "title": "第三卷 药片、分子与前沿疗法",
+        "short": "第三卷 · 药物与前沿",
+        "footer": "Masterpiece · 第三卷（初稿）",
+        "intro": "雷帕霉素、二甲双胍、NMN、白藜芦醇、生长激素、干细胞、年轻血浆、表观遗传重编程——这些「抗衰药」和前沿疗法分别处在什么证据阶段？这一卷把药物、补充剂、激素与前沿生物技术放回监管和临床试验的框架中，逐项核对证据与风险。",
+        "sample_pdf": None,
+        "summaries": {
+            1: "衰老不是适应证；老药新用；替代终点与临床终点；TAME 的困境",
+            2: "Harrison 2009 小鼠延寿；Mannick 人体免疫试验；免疫抑制与代谢风险",
+            3: "DPP 与 UKPDS；小鼠寿命实验；观察性研究混杂；TAME 试验与风险",
+            4: "阿卡波糖小鼠延寿；EMPA-REG、SELECT 等心肾结局试验；不是「长寿药」",
+            5: "NAD+ 生物学；小鼠延寿；Martens 2018、Yoshino 2021 人体试验；监管乱象",
+            6: "白藜芦醇、亚精胺、AKG、姜黄素、胶原蛋白、维生素 D、Omega-3；缺才补",
+            7: "生长激素 Rudman/Liu；睾酮、雌激素、DHEA；胸腺肽、胎盘素与灰色市场",
+            8: "Takahashi 2006；Ocampo 2016；Lu 2020；Yang 2023；致癌风险与递送难题",
+            9: "Conboy 2005、Villeda 2011 异时共生；年轻血浆输注；干细胞抗衰的风险",
+            10: "端粒酶基因治疗小鼠实验；基因治疗适应证；AI 制药与证据标准",
+        },
+    },
 ]
 
 NAV_ITEMS = [
@@ -324,7 +345,6 @@ def build_volume_index(vol, infos):
 def build_masterpiece_home(infos_by_vol):
     page = OUT / "index.html"
     planned = [
-        ("卷三", "药片、分子与前沿疗法", "从雷帕霉素到重编程：哪些进入了人体试验，哪些还停在动物？"),
         ("卷四", "身体的使用方式：运动、睡眠、心理与环境", "证据最强的日常干预，如何从「知道」走到「做到」？"),
         ("卷五", "一生的健康管理", "如何按年龄、风险和功能状态设计筛查、慢病管理与照护？"),
         ("卷六", "长寿的社会：财富、不平等与长寿村", "钱、社会结构与地理环境怎样塑造寿命？"),
@@ -351,11 +371,11 @@ def build_masterpiece_home(infos_by_vol):
     <section class="mp-hero">
       <p class="eyebrow">The Science of Longevity · Masterpiece</p>
       <h1>Masterpiece：<br>把长寿科学写深</h1>
-      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前第一卷《细胞衰老》与第二卷《饮食、代谢与长寿》初稿已开放阅读。</p>
+      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前第一至第三卷（细胞衰老、饮食与长寿、药物与前沿）初稿已开放阅读。</p>
       <div class="hero-actions">
         <a class="btn primary" href="vol1-cell-senescence/index.html">第一卷《细胞衰老》</a>
         <a class="btn primary amber" href="vol2-diet-metabolism/index.html">第二卷《饮食与长寿》</a>
-        <a class="btn ghost" href="vol1-cell-senescence/{vol1_first}">阅读第一章样章</a>
+        <a class="btn primary amber" href="vol3-drugs-and-frontiers/index.html">第三卷《药物与前沿》</a>
         <a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a>
       </div>
     </section>
@@ -375,11 +395,11 @@ def build_masterpiece_home(infos_by_vol):
           <div class="version-actions"><a class="btn primary" href="{rel_link(page, SITE / "read" / "index.html")}">阅读 Handbook</a><a class="btn ghost" href="{rel_link(page, SITE / "index.html")}">返回首页</a></div>
         </article>
         <article class="version-card masterpiece">
-          <span class="version-tag amber">Masterpiece · 卷一/卷二初稿</span>
+          <span class="version-tag amber">Masterpiece · 卷一至卷三初稿</span>
           <h3>Masterpiece：把每个问题写深</h3>
-          <p>多卷本深描版，每卷围绕一个核心问题；第一卷《细胞衰老》与第二卷《饮食、代谢与长寿》各 10 章初稿已上线。</p>
-          <ul><li>两卷 20 章初稿；章节由 Markdown + Python 自动生成</li><li>证据边界框 · 核心文献附 DOI · 第一卷样章 PDF</li></ul>
-          <div class="version-actions"><a class="btn primary amber" href="vol2-diet-metabolism/index.html">进入第二卷</a><a class="btn ghost" href="vol1-cell-senescence/index.html">进入第一卷</a><a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a></div>
+          <p>多卷本深描版，每卷围绕一个核心问题；第一至第三卷共 30 章初稿已上线，均由 Markdown + Python 自动生成。</p>
+          <ul><li>三卷 30 章初稿；章节由 Markdown + Python 自动生成</li><li>证据边界框 · 核心文献附 DOI · 第一卷样章 PDF</li></ul>
+          <div class="version-actions"><a class="btn primary amber" href="vol3-drugs-and-frontiers/index.html">进入第三卷</a><a class="btn ghost" href="vol2-diet-metabolism/index.html">第二卷</a><a class="btn ghost" href="vol1-cell-senescence/index.html">第一卷</a><a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a></div>
         </article>
       </div>
     </section>
@@ -388,7 +408,7 @@ def build_masterpiece_home(infos_by_vol):
       <div class="section-head">
         <p class="eyebrow">Seven volumes</p>
         <h2>七卷结构</h2>
-        <p>卷一卷二已成初稿，其余五卷按同一体例规划中。</p>
+        <p>第一至第三卷已成初稿，其余四卷按同一体例规划中。</p>
       </div>
       <div class="mp-volume-grid">
 {chr(10).join(vcards)}

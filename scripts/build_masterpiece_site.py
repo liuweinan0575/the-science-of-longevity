@@ -92,6 +92,46 @@ VOLUMES = [
             10: "端粒酶基因治疗小鼠实验；基因治疗适应证；AI 制药与证据标准",
         },
     },
+    {
+        "slug": "vol4-body-in-use",
+        "num": "卷四",
+        "title": "第四卷 身体的使用方式：运动、睡眠、心理与环境",
+        "short": "第四卷 · 身体的使用",
+        "footer": "Masterpiece · 第四卷（初稿）",
+        "intro": "运动、睡眠、心理社交、环境暴露和肠道菌群——这些看似日常的因素，是证据最强的长寿干预。这一卷把它们从机制到处方讲清楚：证据来自哪里、剂量如何、如何从知道走到做到。",
+        "sample_pdf": None,
+        "summaries": {},
+    },
+    {
+        "slug": "vol5-lifecourse-health",
+        "num": "卷五",
+        "title": "第五卷 一生的健康管理",
+        "short": "第五卷 · 一生的健康",
+        "footer": "Masterpiece · 第五卷（初稿）",
+        "intro": "从 20 岁到 80 岁以上，不同年龄的健康目标、筛查重点和风险完全不同。这一卷把健康寿命优先、可改变风险因素、筛查疫苗、慢病管理和各年龄段行动清单串成一份贯穿一生的健康地图。",
+        "sample_pdf": None,
+        "summaries": {},
+    },
+    {
+        "slug": "vol6-society-longevity",
+        "num": "卷六",
+        "title": "第六卷 长寿的社会：财富、不平等与长寿村",
+        "short": "第六卷 · 长寿的社会",
+        "footer": "Masterpiece · 第六卷（初稿）",
+        "intro": "富人与普通人的抗衰资源差异、健康不平等、五大蓝区与中国长寿之乡——长寿不只是个人选择，也是社会、经济和地理的结果。这一卷讨论钱能买到什么、买不到什么，以及长寿村哪些可以复制、哪些不能。",
+        "sample_pdf": None,
+        "summaries": {},
+    },
+    {
+        "slug": "vol7-tools-data",
+        "num": "卷七",
+        "title": "第七卷 研究工具、概念与数据",
+        "short": "第七卷 · 工具与数据",
+        "footer": "Masterpiece · 第七卷（初稿）",
+        "intro": "如何查论文、查概念、理解「从细胞到人」的层级模型、核对证据等级与引用、跟踪版本更新？这一卷是全书的研究工具卷，把网络资源、数据方法和下一步研究空白整理成可查阅的指南。",
+        "sample_pdf": None,
+        "summaries": {},
+    },
 ]
 
 NAV_ITEMS = [
@@ -290,15 +330,22 @@ def build_chapters(vol):
     return infos
 
 
+def auto_summary(text: str) -> str:
+    secs = [l[3:].strip() for l in text.splitlines() if l.startswith("## ")]
+    secs = [s for s in secs if not s.startswith(("本章结论", "本章参考文献", "延伸阅读", "常见误区"))]
+    return "；".join(secs[:3])
+
+
 def build_volume_index(vol, infos):
     page = vol_out(vol) / "index.html"
     total_cjk = sum(i["cjk"] for i in infos)
     cards = []
     for info in infos:
+        summary = vol["summaries"].get(info["num"], "") or auto_summary(info["text"])
         cards.append(f"""        <article class="mp-chapter-card">
           <span class="mp-chapter-no">第 {info['num']} 章</span>
           <h3><a href="{info['stem']}.html">{html.escape(info['title'])}</a></h3>
-          <p>{html.escape(vol["summaries"].get(info["num"], ""))}</p>
+          <p>{html.escape(summary)}</p>
           <div class="mp-chapter-meta">{info['cjk']:,} 汉字 · 初稿</div>
         </article>""")
     actions = [f'<a class="btn primary" href="{infos[0]["stem"]}.html">从第一章开始阅读</a>']
@@ -344,12 +391,7 @@ def build_volume_index(vol, infos):
 
 def build_masterpiece_home(infos_by_vol):
     page = OUT / "index.html"
-    planned = [
-        ("卷四", "身体的使用方式：运动、睡眠、心理与环境", "证据最强的日常干预，如何从「知道」走到「做到」？"),
-        ("卷五", "一生的健康管理", "如何按年龄、风险和功能状态设计筛查、慢病管理与照护？"),
-        ("卷六", "长寿的社会：财富、不平等与长寿村", "钱、社会结构与地理环境怎样塑造寿命？"),
-        ("卷七", "研究工具、概念与数据", "怎样读懂抗衰研究、查概念、追溯论文与数据？"),
-    ]
+    planned = []
     vcards = []
     for vol in VOLUMES:
         infos = infos_by_vol[vol["slug"]]
@@ -371,7 +413,7 @@ def build_masterpiece_home(infos_by_vol):
     <section class="mp-hero">
       <p class="eyebrow">The Science of Longevity · Masterpiece</p>
       <h1>Masterpiece：<br>把长寿科学写深</h1>
-      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前第一至第三卷（细胞衰老、饮食与长寿、药物与前沿）初稿已开放阅读。</p>
+      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前七卷初稿均已开放阅读：从细胞衰老、饮食代谢、药物前沿，到运动睡眠、一生健康管理、长寿社会与工具数据。</p>
       <div class="hero-actions">
         <a class="btn primary" href="vol1-cell-senescence/index.html">第一卷《细胞衰老》</a>
         <a class="btn primary amber" href="vol2-diet-metabolism/index.html">第二卷《饮食与长寿》</a>
@@ -395,20 +437,20 @@ def build_masterpiece_home(infos_by_vol):
           <div class="version-actions"><a class="btn primary" href="{rel_link(page, SITE / "read" / "index.html")}">阅读 Handbook</a><a class="btn ghost" href="{rel_link(page, SITE / "index.html")}">返回首页</a></div>
         </article>
         <article class="version-card masterpiece">
-          <span class="version-tag amber">Masterpiece · 卷一至卷三初稿</span>
+          <span class="version-tag amber">Masterpiece · 七卷初稿</span>
           <h3>Masterpiece：把每个问题写深</h3>
-          <p>多卷本深描版，每卷围绕一个核心问题；第一至第三卷共 30 章初稿已上线，均由 Markdown + Python 自动生成。</p>
-          <ul><li>三卷 30 章初稿；章节由 Markdown + Python 自动生成</li><li>证据边界框 · 核心文献附 DOI · 第一卷样章 PDF</li></ul>
+          <p>多卷本深描版，每卷围绕一个核心问题；七卷共 66 章初稿已上线，均由 Markdown + Python 自动生成。</p>
+          <ul><li>七卷 66 章初稿；章节由 Markdown + Python 自动生成</li><li>证据边界框 · 核心文献附 DOI · 第一卷样章 PDF</li></ul>
           <div class="version-actions"><a class="btn primary amber" href="vol3-drugs-and-frontiers/index.html">进入第三卷</a><a class="btn ghost" href="vol2-diet-metabolism/index.html">第二卷</a><a class="btn ghost" href="vol1-cell-senescence/index.html">第一卷</a><a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a></div>
         </article>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section" id="volume-list">
       <div class="section-head">
         <p class="eyebrow">Seven volumes</p>
         <h2>七卷结构</h2>
-        <p>第一至第三卷已成初稿，其余四卷按同一体例规划中。</p>
+        <p>七卷均已完成初稿。<a href="#volume-list">查看全部卷册 ↓</a></p>
       </div>
       <div class="mp-volume-grid">
 {chr(10).join(vcards)}

@@ -16,7 +16,7 @@
 | 网站 | **已上线（Handbook v0.2）**：阅读全书 (`read/`)、全文搜索 (`search.html`)、长寿地图 (`bluezones.html`)、自律一周 (`map.html`)、知识图谱 (`knowledge.html`)、一生 (`life.html`)、写作计划 (`plan.html`)，并提供 PDF / EPUB 下载：https://liuweinan0575.github.io/the-science-of-longevity/ |
 | PDF 导出（`zh-CN`） | 已完成：266 页，`build/pdf/zh-CN/The-Science-of-Longevity-zh-CN.pdf`（若被阅读器占用，脚本输出 `...-new.pdf`） |
 | EPUB 导出（`zh-CN`） | 已完成：EPUB 3，`build/epub/The-Science-of-Longevity-zh-CN.epub`（63 个文档，约 1.5 MB） |
-| Masterpiece（`masterpiece/`） | **第一至第三卷各十章初稿**（细胞衰老、饮食与代谢、药物与前沿，约 6.9 万汉字；第一卷第一章 6,000 字样章，样章 PDF 13 页）；网站 `/masterpiece/` 由 `scripts/build_masterpiece_site.py` 自动生成 |
+| Masterpiece（`masterpiece/`） | **七卷 66 章初稿**（细胞衰老、饮食与代谢、药物与前沿、身体使用、一生管理、长寿社会、工具数据，约 10.5 万汉字；第一卷第一章 6,000 字样章，样章 PDF 13 页）；网站 `/masterpiece/` 由 `scripts/build_masterpiece_site.py` 自动生成 |
 
 ## 全书结构
 

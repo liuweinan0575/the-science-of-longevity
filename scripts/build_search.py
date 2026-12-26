@@ -20,6 +20,10 @@ MP_PART = {
     "vol1-cell-senescence": "Masterpiece · 第一卷 细胞衰老",
     "vol2-diet-metabolism": "Masterpiece · 第二卷 饮食与代谢",
     "vol3-drugs-and-frontiers": "Masterpiece · 第三卷 药物与前沿",
+    "vol4-body-in-use": "Masterpiece · 第四卷 身体的使用",
+    "vol5-lifecourse-health": "Masterpiece · 第五卷 一生的健康",
+    "vol6-society-longevity": "Masterpiece · 第六卷 长寿的社会",
+    "vol7-tools-data": "Masterpiece · 第七卷 工具与数据",
 }
 
 PART_TITLES = {

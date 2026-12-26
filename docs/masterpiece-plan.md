@@ -149,3 +149,10 @@
 - 第三卷《药片、分子与前沿疗法》十章初稿已完成，正文位于 `masterpiece/vol3-drugs-and-frontiers/`，约 1.6 万汉字。
 - 覆盖 Handbook 第 13、16–20、28 章：雷帕霉素与 mTOR、二甲双胍与 AMPK、阿卡波糖/SGLT2/GLP-1、NAD+/NMN/NR、补充剂、激素与抗衰针、表观遗传重编程、年轻血液与干细胞、基因治疗/AI 制药。
 - 网站新增 `website/masterpiece/vol3-drugs-and-frontiers/`，由 `scripts/build_masterpiece_site.py` 自动生成；Masterpiece 总览与首页同步突出三卷。
+
+
+## 9. 七卷初稿全部完成（2026-12-26）
+
+- 新增第四卷《身体的使用方式：运动、睡眠、心理与环境》（10 章）、第五卷《一生的健康管理》（10 章）、第六卷《长寿的社会：财富、不平等与长寿村》（10 章）、第七卷《研究工具、概念与数据》（6 章）。
+- 七卷共 66 章初稿，约 10.5 万汉字；所有章节由 Markdown 编写，网站页面与搜索索引由 `scripts/build_masterpiece_site.py`、`scripts/build_search.py` 自动生成。
+- 自动检查：七卷 66 章结构完整（本章结论、参考文献、证据边界框），193 个 DOI 链接经 Crossref 核对均可解析，全站 12464 个本地链接 0 缺失。

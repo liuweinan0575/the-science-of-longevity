@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>自律一周：地区建议地图 — 长寿的科学</title>
+  <meta name="description" content="点击世界地图上的地区，查看当地一年四季的运动、饮食与断食建议，并结合附录 D 的「一周模板」安排自律的一周。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="长寿的科学 首页">
+        <span class="brand-mark" aria-hidden="true">寿</span>
+        <span class="brand-text">
+          <strong>长寿的科学</strong>
+          <small>The Science of Longevity</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="read/index.html">Handbook</a>
+        <a href="masterpiece/index.html">Masterpiece</a>
+        <a href="bluezones.html">长寿地图</a>
+        <a href="life.html">一生</a>
+        <a href="map.html" class="active">自律一周</a>
+        <a href="knowledge.html">知识图谱</a>
+        <a href="search.html">搜索</a>
+        <a href="plan.html">写作计划</a>
+        <a href="index.html#support">支持</a>
+        <a href="https://github.com/liuweinan0575/the-science-of-longevity" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="map-page">
+    <div class="container">
+      <header class="map-header">
+        <p class="eyebrow">Regional Weekly Guide</p>
+        <h1>自律一周：点击地图查看地区建议</h1>
+        <p class="lead">拖动地球或切换平面地图，点击标记查看不同地区一年四季的运动、饮食、断食与补水建议；再套进附录 D 的「一周模板」，就可以安排属于你的自律一周。</p>
+      </header>
+
+      <div id="region-chips" class="region-chips" aria-label="地区列表"></div>
+
+      <div class="map-layout">
+        <section class="map-card" aria-label="互动地图">
+          <div class="map-toolbar">
+            <div class="view-toggle" role="tablist" aria-label="地图视图">
+              <button type="button" class="active" data-view="globe">🌍 地球</button>
+              <button type="button" data-view="map">🗺️ 平面地图</button>
+            </div>
+            <div class="map-hint" id="map-hint">拖动旋转地球 · 点击标记查看建议</div>
+          </div>
+          <div id="map" class="map-canvas">
+            <div id="map-tooltip" class="map-tooltip"></div>
+          </div>
+          <div id="legend" class="legend" aria-label="气候带图例"></div>
+        </section>
+
+        <aside id="region-panel" class="region-panel" aria-live="polite">
+          <div class="loading">正在加载地区建议…</div>
+        </aside>
+      </div>
+
+      <p class="muted" style="font-size:12px;margin-top:16px">地区建议基于《长寿的科学》附录 D 的方法框架，并结合各地气候带做了简化调整。数据已内嵌到页面脚本中，可直接双击本地打开，也可通过本地服务器预览。</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>长寿的科学：从衰老机制到抗衰实践 · Handbook v0.2</p>
+      <p class="muted">本书为科普读物，不构成医疗建议。 · <a href="index.html#support">支持这本书</a></p>
+    </div>
+  </footer>
+
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+  <script src="vendor/countries-110m.js"></script>
+  <script src="data/regions.js"></script>
+  <script src="assets/map.js"></script>
+</body>
+</html>

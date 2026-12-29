@@ -119,7 +119,7 @@
 
 已将试点卷从规划稿落为独立目录，与 Handbook 的 `content/zh-CN/` 分开存放、分别构建：
 
-- `masterpiece/README.md`：Masterpiece 总览、与 Handbook 的版本区分、七卷结构
+- `masterpiece/README.md`：Masterpiece 总览、与 Handbook 的版本区分、十卷结构
 - `masterpiece/vol1-cell-senescence/README.md`：卷一目录、定位、写作规范与状态
 - `masterpiece/vol1-cell-senescence/TOC.md`：卷一十章目录（第一章为样章，其余为规划提纲）
 - `masterpiece/vol1-cell-senescence/ch01-a-cell-retires.md`：第一章样章全文（约 6,000 汉字）
@@ -139,14 +139,14 @@
 
 ## 7. 第二卷初稿（2026-12-24）
 
-- 第二卷《吃与不吃：饮食、代谢与长寿》十章初稿已完成，正文位于 `masterpiece/vol2-diet-metabolism/`，约 2.2 万汉字，含图 1-1「饮食与长寿的证据地图」。
+- 第二卷《吃与不吃：饮食、代谢与长寿》十章初稿已完成，正文位于 `masterpiece/vol5-diet-metabolism/`，约 2.2 万汉字，含图 1-1「饮食与长寿的证据地图」。
 - 覆盖 Handbook 第 14–15、25、33 章，并延伸到食物环境、超加工食品与行为改变；每章含证据边界框、核心文献与 DOI。
 - 网站新增 `website/masterpiece/vol2-diet-metabolism/`（10 章 + 卷目录），由 `scripts/build_masterpiece_site.py` 自动生成；Masterpiece 总览与首页同步突出两卷。
 
 
 ## 8. 第三卷初稿（2026-12-24）
 
-- 第三卷《药片、分子与前沿疗法》十章初稿已完成，正文位于 `masterpiece/vol3-drugs-and-frontiers/`，约 1.6 万汉字。
+- 第三卷《药片、分子与前沿疗法》十章初稿已完成，正文位于 `masterpiece/vol6-drugs-and-frontiers/`，约 1.6 万汉字。
 - 覆盖 Handbook 第 13、16–20、28 章：雷帕霉素与 mTOR、二甲双胍与 AMPK、阿卡波糖/SGLT2/GLP-1、NAD+/NMN/NR、补充剂、激素与抗衰针、表观遗传重编程、年轻血液与干细胞、基因治疗/AI 制药。
 - 网站新增 `website/masterpiece/vol3-drugs-and-frontiers/`，由 `scripts/build_masterpiece_site.py` 自动生成；Masterpiece 总览与首页同步突出三卷。
 
@@ -167,3 +167,23 @@
 - **卷十《自然界的寿命实验：比较生物学与进化》**（8 章）：填补比较生物学与进化医学空白，覆盖寿命多样性、长寿/短命物种、生殖与寿命权衡、可忽略衰老、佩托悖论、环境代谢可塑性、进化医学启示。
 
 Masterpiece 现共十卷 92 章，约 11.8 万汉字；新增卷全部由 `scripts/build_masterpiece_site.py` 自动生成网站页面并纳入全文搜索。
+
+
+## 11. 十卷最终顺序（2026-12-29 调整）
+
+为形成「机制 → 测量 → 干预 → 一生 → 社会 → 工具」的阅读路径，对十卷顺序与目录名做了统一调整：
+
+| 新编号 | 卷名 | 原编号 |
+|---|---|---|
+| 卷一 | 细胞与分子：衰老如何发生 | 卷一 |
+| 卷二 | 器官的一生：从心到脑的衰老地图 | 卷八 |
+| 卷三 | 自然界的寿命实验：比较生物学与进化 | 卷十 |
+| 卷四 | 测量衰老：生物标志物、生物时钟与临床终点 | 卷九 |
+| 卷五 | 吃与不吃：饮食、代谢与长寿 | 卷二 |
+| 卷六 | 药片、分子与前沿疗法 | 卷三 |
+| 卷七 | 身体的使用方式：运动、睡眠、心理与环境 | 卷四 |
+| 卷八 | 一生的健康管理 | 卷五 |
+| 卷九 | 长寿的社会：财富、不平等与长寿村 | 卷六 |
+| 卷十 | 研究工具、概念与数据 | 卷七 |
+
+网站总览标题相应改为「十卷结构」；各卷目录、README、正文交叉引用、网站页面与搜索索引均已同步。

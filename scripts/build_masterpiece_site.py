@@ -28,141 +28,113 @@ OUT = SITE / "masterpiece"
 REPO_URL = "https://github.com/liuweinan0575/the-science-of-longevity"
 SAMPLE_PDF = "masterpiece-vol1-ch01-sample.pdf"
 
-VOLUMES = [
-    {
-        "slug": "vol1-cell-senescence",
-        "num": "卷一",
-        "title": "第一卷 细胞与分子：衰老如何发生",
-        "short": "第一卷 · 细胞衰老",
-        "footer": "Masterpiece · 第一卷（初稿）",
-        "intro": "Handbook 第 8 章用一章讲清了「细胞衰老是什么」；这一卷要把这件事写深：一个正常细胞怎样一步步走向衰老，证据来自哪种实验，科学家如何知道「清除衰老细胞」可能有用，又在哪里遇到例外和失败。",
-        "sample_pdf": SAMPLE_PDF,
-        "summaries": {
-            1: "Hayflick 极限；端粒；压力诱导衰老；p53–p21 与 p16–Rb；衰老 vs 凋亡/静息；SASP 引子",
-            2: "衰老细胞的形态、代谢与标志物谱系；为什么没有单一的「衰老细胞身份证」",
-            3: "Rb–E2F 开关；ATM–p53–p21 与 p16–CDK4/6–Rb 两条刹车的时间动力学",
-            4: "SASP 的组成与调控；旁分泌衰老；炎症性衰老；清除与调控两种思路",
-            5: "胚胎发育、伤口愈合与肿瘤抑制中的生理功能：为什么机体保留了衰老程序",
-            6: "INK-ATTAC 等小鼠模型；从相关走向因果，以及从老鼠外推到人的边界",
-            7: "SCAPs 假说；达沙替尼 + 槲皮素、navitoclax、fisetin；senolytics 的局限",
-            8: "特发性肺纤维化、糖尿病肾病、UBX0101 失败与早期人体试验的解读",
-            9: "组织活检、活体成像、液体活检、单细胞组学与商业「衰老检测」",
-            10: "异质性、长期清除风险、组织特异性递送、临床试验设计与未来路线图",
-        },
-    },
-    {
-        "slug": "vol2-diet-metabolism",
-        "num": "卷二",
-        "title": "第二卷 吃与不吃：饮食、代谢与长寿",
-        "short": "第二卷 · 饮食与代谢",
-        "footer": "Masterpiece · 第二卷（初稿）",
-        "intro": "热量限制、间歇性禁食、生酮、低碳、蛋白质限制、地中海饮食、超加工食品——饮食是普通人每天都在做的「干预实验」，也是争议最多的领域。这一卷把「吃多少、吃什么、什么时候吃」拆开，逐章核对证据与边界。",
-        "sample_pdf": None,
-        "summaries": {
-            1: "饮食证据的三个维度：吃多少、吃什么、什么时候吃；从单一营养素到整体模式",
-            2: "从 McCay 1935 到 CALERIE：热量限制的跨物种证据与人类可行性",
-            3: "限时进食、间歇性禁食：在总热量相同的情况下，时间本身有用吗？",
-            4: "禁食模拟饮食（FMD）的设计、早期人体证据与轻断食产业",
-            5: "生酮与低碳：从癫痫治疗到减重、糖尿病与长寿证据",
-            6: "蛋白质需求、蛋白质限制与老年肌少症：年龄决定答案",
-            7: "脂肪与碳水：「好食物 / 坏食物」之争与替代效应",
-            8: "地中海、DASH、MIND：整体饮食模式的证据与本地化",
-            9: "超加工食品、含糖饮料、盐与现代食物环境",
-            10: "把证据变成日常：盘子模型、餐序、体重管理与 30 天实验",
-        },
-    },
-    {
-        "slug": "vol3-drugs-and-frontiers",
-        "num": "卷三",
-        "title": "第三卷 药片、分子与前沿疗法",
-        "short": "第三卷 · 药物与前沿",
-        "footer": "Masterpiece · 第三卷（初稿）",
-        "intro": "雷帕霉素、二甲双胍、NMN、白藜芦醇、生长激素、干细胞、年轻血浆、表观遗传重编程——这些「抗衰药」和前沿疗法分别处在什么证据阶段？这一卷把药物、补充剂、激素与前沿生物技术放回监管和临床试验的框架中，逐项核对证据与风险。",
-        "sample_pdf": None,
-        "summaries": {
-            1: "衰老不是适应证；老药新用；替代终点与临床终点；TAME 的困境",
-            2: "Harrison 2009 小鼠延寿；Mannick 人体免疫试验；免疫抑制与代谢风险",
-            3: "DPP 与 UKPDS；小鼠寿命实验；观察性研究混杂；TAME 试验与风险",
-            4: "阿卡波糖小鼠延寿；EMPA-REG、SELECT 等心肾结局试验；不是「长寿药」",
-            5: "NAD+ 生物学；小鼠延寿；Martens 2018、Yoshino 2021 人体试验；监管乱象",
-            6: "白藜芦醇、亚精胺、AKG、姜黄素、胶原蛋白、维生素 D、Omega-3；缺才补",
-            7: "生长激素 Rudman/Liu；睾酮、雌激素、DHEA；胸腺肽、胎盘素与灰色市场",
-            8: "Takahashi 2006；Ocampo 2016；Lu 2020；Yang 2023；致癌风险与递送难题",
-            9: "Conboy 2005、Villeda 2011 异时共生；年轻血浆输注；干细胞抗衰的风险",
-            10: "端粒酶基因治疗小鼠实验；基因治疗适应证；AI 制药与证据标准",
-        },
-    },
-    {
-        "slug": "vol4-body-in-use",
-        "num": "卷四",
-        "title": "第四卷 身体的使用方式：运动、睡眠、心理与环境",
-        "short": "第四卷 · 身体的使用",
-        "footer": "Masterpiece · 第四卷（初稿）",
-        "intro": "运动、睡眠、心理社交、环境暴露和肠道菌群——这些看似日常的因素，是证据最强的长寿干预。这一卷把它们从机制到处方讲清楚：证据来自哪里、剂量如何、如何从知道走到做到。",
-        "sample_pdf": None,
-        "summaries": {},
-    },
-    {
-        "slug": "vol5-lifecourse-health",
-        "num": "卷五",
-        "title": "第五卷 一生的健康管理",
-        "short": "第五卷 · 一生的健康",
-        "footer": "Masterpiece · 第五卷（初稿）",
-        "intro": "从 20 岁到 80 岁以上，不同年龄的健康目标、筛查重点和风险完全不同。这一卷把健康寿命优先、可改变风险因素、筛查疫苗、慢病管理和各年龄段行动清单串成一份贯穿一生的健康地图。",
-        "sample_pdf": None,
-        "summaries": {},
-    },
-    {
-        "slug": "vol6-society-longevity",
-        "num": "卷六",
-        "title": "第六卷 长寿的社会：财富、不平等与长寿村",
-        "short": "第六卷 · 长寿的社会",
-        "footer": "Masterpiece · 第六卷（初稿）",
-        "intro": "富人与普通人的抗衰资源差异、健康不平等、五大蓝区与中国长寿之乡——长寿不只是个人选择，也是社会、经济和地理的结果。这一卷讨论钱能买到什么、买不到什么，以及长寿村哪些可以复制、哪些不能。",
-        "sample_pdf": None,
-        "summaries": {},
-    },
-    {
-        "slug": "vol7-tools-data",
-        "num": "卷七",
-        "title": "第七卷 研究工具、概念与数据",
-        "short": "第七卷 · 工具与数据",
-        "footer": "Masterpiece · 第七卷（初稿）",
-        "intro": "如何查论文、查概念、理解「从细胞到人」的层级模型、核对证据等级与引用、跟踪版本更新？这一卷是全书的研究工具卷，把网络资源、数据方法和下一步研究空白整理成可查阅的指南。",
-        "sample_pdf": None,
-        "summaries": {},
-    },
-    {
-        "slug": "vol8-organ-aging",
-        "num": "卷八",
-        "title": "第八卷 器官的一生：从心到脑的衰老地图",
-        "short": "第八卷 · 器官衰老",
-        "footer": "Masterpiece · 第八卷（初稿）",
-        "intro": "从细胞机制走向器官：心脏与大血管、大脑与认知、肺、肾、肝胰、肌肉骨骼、免疫炎症与肿瘤监视、皮肤感官、生殖激素，以及多器官衰老同步与器官年龄。",
-        "sample_pdf": None,
-        "summaries": {},
-    },
-    {
-        "slug": "vol9-measuring-aging",
-        "num": "卷九",
-        "title": "第九卷 测量衰老：生物标志物、生物时钟与临床终点",
-        "short": "第九卷 · 测量衰老",
-        "footer": "Masterpiece · 第九卷（初稿）",
-        "intro": "为什么要测量衰老、表观遗传时钟、器官年龄与影像/功能测试、蛋白组与单细胞、临床试验终点与监管、商业检测陷阱、AI 数字标志物，以及从测量到干预的闭环。",
-        "sample_pdf": None,
-        "summaries": {},
-    },
-    {
-        "slug": "vol10-comparative-biology",
-        "num": "卷十",
-        "title": "第十卷 自然界的寿命实验：比较生物学与进化",
-        "short": "第十卷 · 比较生物学",
-        "footer": "Masterpiece · 第十卷（初稿）",
-        "intro": "寿命的多样性、长寿与短命物种、生殖与寿命权衡、可忽略衰老、佩托悖论与抗癌机制、环境代谢可塑性，以及进化医学对人类的启示。",
-        "sample_pdf": None,
-        "summaries": {},
-    },
-]
+VOLUMES = [{'slug': 'vol1-cell-senescence',
+  'num': '卷一',
+  'title': '第一卷 细胞与分子：衰老如何发生',
+  'short': '第一卷 · 细胞衰老',
+  'footer': 'Masterpiece · 第一卷（初稿）',
+  'intro': 'Handbook 第 8 章用一章讲清了「细胞衰老是什么」；这一卷要把这件事写深：一个正常细胞怎样一步步走向衰老，证据来自哪种实验，科学家如何知道「清除衰老细胞」可能有用，又在哪里遇到例外和失败。',
+  'sample_pdf': 'masterpiece-vol1-ch01-sample.pdf',
+  'summaries': {1: 'Hayflick 极限；端粒；压力诱导衰老；p53–p21 与 p16–Rb；衰老 vs 凋亡/静息；SASP 引子',
+                2: '衰老细胞的形态、代谢与标志物谱系；为什么没有单一的「衰老细胞身份证」',
+                3: 'Rb–E2F 开关；ATM–p53–p21 与 p16–CDK4/6–Rb 两条刹车的时间动力学',
+                4: 'SASP 的组成与调控；旁分泌衰老；炎症性衰老；清除与调控两种思路',
+                5: '胚胎发育、伤口愈合与肿瘤抑制中的生理功能：为什么机体保留了衰老程序',
+                6: 'INK-ATTAC 等小鼠模型；从相关走向因果，以及从老鼠外推到人的边界',
+                7: 'SCAPs 假说；达沙替尼 + 槲皮素、navitoclax、fisetin；senolytics 的局限',
+                8: '特发性肺纤维化、糖尿病肾病、UBX0101 失败与早期人体试验的解读',
+                9: '组织活检、活体成像、液体活检、单细胞组学与商业「衰老检测」',
+                10: '异质性、长期清除风险、组织特异性递送、临床试验设计与未来路线图'}},
+ {'slug': 'vol2-organ-aging',
+  'num': '卷二',
+  'title': '第二卷 器官的一生：从心到脑的衰老地图',
+  'short': '第二卷 · 器官衰老',
+  'footer': 'Masterpiece · 第二卷（初稿）',
+  'intro': '从细胞机制走向器官：心脏与大血管、大脑与认知、肺、肾、肝胰、肌肉骨骼、免疫炎症与肿瘤监视、皮肤感官、生殖激素，以及多器官衰老同步与器官年龄。',
+  'sample_pdf': None,
+  'summaries': {}},
+ {'slug': 'vol3-comparative-biology',
+  'num': '卷三',
+  'title': '第三卷 自然界的寿命实验：比较生物学与进化',
+  'short': '第三卷 · 比较生物学',
+  'footer': 'Masterpiece · 第三卷（初稿）',
+  'intro': '寿命的多样性、长寿与短命物种、生殖与寿命权衡、可忽略衰老、佩托悖论与抗癌机制、环境代谢可塑性，以及进化医学对人类的启示。',
+  'sample_pdf': None,
+  'summaries': {}},
+ {'slug': 'vol4-measuring-aging',
+  'num': '卷四',
+  'title': '第四卷 测量衰老：生物标志物、生物时钟与临床终点',
+  'short': '第四卷 · 测量衰老',
+  'footer': 'Masterpiece · 第四卷（初稿）',
+  'intro': '为什么要测量衰老、表观遗传时钟、器官年龄与影像/功能测试、蛋白组与单细胞、临床试验终点与监管、商业检测陷阱、AI 数字标志物，以及从测量到干预的闭环。',
+  'sample_pdf': None,
+  'summaries': {}},
+ {'slug': 'vol5-diet-metabolism',
+  'num': '卷五',
+  'title': '第五卷 吃与不吃：饮食、代谢与长寿',
+  'short': '第五卷 · 饮食与代谢',
+  'footer': 'Masterpiece · 第五卷（初稿）',
+  'intro': '热量限制、间歇性禁食、生酮、低碳、蛋白质限制、地中海饮食、超加工食品——饮食是普通人每天都在做的「干预实验」，也是争议最多的领域。这一卷把「吃多少、吃什么、什么时候吃」拆开，逐章核对证据与边界。',
+  'sample_pdf': None,
+  'summaries': {1: '饮食证据的三个维度：吃多少、吃什么、什么时候吃；从单一营养素到整体模式',
+                2: '从 McCay 1935 到 CALERIE：热量限制的跨物种证据与人类可行性',
+                3: '限时进食、间歇性禁食：在总热量相同的情况下，时间本身有用吗？',
+                4: '禁食模拟饮食（FMD）的设计、早期人体证据与轻断食产业',
+                5: '生酮与低碳：从癫痫治疗到减重、糖尿病与长寿证据',
+                6: '蛋白质需求、蛋白质限制与老年肌少症：年龄决定答案',
+                7: '脂肪与碳水：「好食物 / 坏食物」之争与替代效应',
+                8: '地中海、DASH、MIND：整体饮食模式的证据与本地化',
+                9: '超加工食品、含糖饮料、盐与现代食物环境',
+                10: '把证据变成日常：盘子模型、餐序、体重管理与 30 天实验'}},
+ {'slug': 'vol6-drugs-and-frontiers',
+  'num': '卷六',
+  'title': '第六卷 药片、分子与前沿疗法',
+  'short': '第六卷 · 药物与前沿',
+  'footer': 'Masterpiece · 第六卷（初稿）',
+  'intro': '雷帕霉素、二甲双胍、NMN、白藜芦醇、生长激素、干细胞、年轻血浆、表观遗传重编程——这些「抗衰药」和前沿疗法分别处在什么证据阶段？这一卷把药物、补充剂、激素与前沿生物技术放回监管和临床试验的框架中，逐项核对证据与风险。',
+  'sample_pdf': None,
+  'summaries': {1: '衰老不是适应证；老药新用；替代终点与临床终点；TAME 的困境',
+                2: 'Harrison 2009 小鼠延寿；Mannick 人体免疫试验；免疫抑制与代谢风险',
+                3: 'DPP 与 UKPDS；小鼠寿命实验；观察性研究混杂；TAME 试验与风险',
+                4: '阿卡波糖小鼠延寿；EMPA-REG、SELECT 等心肾结局试验；不是「长寿药」',
+                5: 'NAD+ 生物学；小鼠延寿；Martens 2018、Yoshino 2021 人体试验；监管乱象',
+                6: '白藜芦醇、亚精胺、AKG、姜黄素、胶原蛋白、维生素 D、Omega-3；缺才补',
+                7: '生长激素 Rudman/Liu；睾酮、雌激素、DHEA；胸腺肽、胎盘素与灰色市场',
+                8: 'Takahashi 2006；Ocampo 2016；Lu 2020；Yang 2023；致癌风险与递送难题',
+                9: 'Conboy 2005、Villeda 2011 异时共生；年轻血浆输注；干细胞抗衰的风险',
+                10: '端粒酶基因治疗小鼠实验；基因治疗适应证；AI 制药与证据标准'}},
+ {'slug': 'vol7-body-in-use',
+  'num': '卷七',
+  'title': '第七卷 身体的使用方式：运动、睡眠、心理与环境',
+  'short': '第七卷 · 身体的使用',
+  'footer': 'Masterpiece · 第七卷（初稿）',
+  'intro': '运动、睡眠、心理社交、环境暴露和肠道菌群——这些看似日常的因素，是证据最强的长寿干预。这一卷把它们从机制到处方讲清楚：证据来自哪里、剂量如何、如何从知道走到做到。',
+  'sample_pdf': None,
+  'summaries': {}},
+ {'slug': 'vol8-lifecourse-health',
+  'num': '卷八',
+  'title': '第八卷 一生的健康管理',
+  'short': '第八卷 · 一生的健康',
+  'footer': 'Masterpiece · 第八卷（初稿）',
+  'intro': '从 20 岁到 80 岁以上，不同年龄的健康目标、筛查重点和风险完全不同。这一卷把健康寿命优先、可改变风险因素、筛查疫苗、慢病管理和各年龄段行动清单串成一份贯穿一生的健康地图。',
+  'sample_pdf': None,
+  'summaries': {}},
+ {'slug': 'vol9-society-longevity',
+  'num': '卷九',
+  'title': '第九卷 长寿的社会：财富、不平等与长寿村',
+  'short': '第九卷 · 长寿的社会',
+  'footer': 'Masterpiece · 第九卷（初稿）',
+  'intro': '富人与普通人的抗衰资源差异、健康不平等、五大蓝区与中国长寿之乡——长寿不只是个人选择，也是社会、经济和地理的结果。这一卷讨论钱能买到什么、买不到什么，以及长寿村哪些可以复制、哪些不能。',
+  'sample_pdf': None,
+  'summaries': {}},
+ {'slug': 'vol10-tools-data',
+  'num': '卷十',
+  'title': '第十卷 研究工具、概念与数据',
+  'short': '第十卷 · 工具与数据',
+  'footer': 'Masterpiece · 第十卷（初稿）',
+  'intro': '如何查论文、查概念、理解「从细胞到人」的层级模型、核对证据等级与引用、跟踪版本更新？这一卷是全书的研究工具卷，把网络资源、数据方法和下一步研究空白整理成可查阅的指南。',
+  'sample_pdf': None,
+  'summaries': {}}]
 
 NAV_ITEMS = [
     ("index.html", "首页", "home"),
@@ -438,16 +410,15 @@ def build_masterpiece_home(infos_by_vol):
           <p>{html.escape(vq)}</p>
         </article>""")
     vol1_first = infos_by_vol["vol1-cell-senescence"][0]["stem"] + ".html"
-    vol2_first = infos_by_vol["vol2-diet-metabolism"][0]["stem"] + ".html"
     body = f"""  <main class="container mp-page-main">
     <section class="mp-hero">
       <p class="eyebrow">The Science of Longevity · Masterpiece</p>
       <h1>Masterpiece：<br>把长寿科学写深</h1>
-      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前十卷初稿均已开放阅读：从细胞衰老、饮食代谢、药物前沿、身体使用、一生管理、长寿社会、工具数据，到器官衰老、测量衰老与比较生物学。</p>
+      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前十卷初稿均已开放阅读：从细胞与器官、比较生物学与测量衰老，到饮食、药物、身体使用、一生管理、长寿社会与工具数据。</p>
       <div class="hero-actions">
         <a class="btn primary" href="vol1-cell-senescence/index.html">第一卷《细胞衰老》</a>
-        <a class="btn primary amber" href="vol2-diet-metabolism/index.html">第二卷《饮食与长寿》</a>
-        <a class="btn primary amber" href="vol3-drugs-and-frontiers/index.html">第三卷《药物与前沿》</a>
+        <a class="btn primary amber" href="vol2-organ-aging/index.html">第二卷《器官与衰老》</a>
+        <a class="btn primary amber" href="vol3-comparative-biology/index.html">第三卷《比较生物学》</a>
         <a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a>
       </div>
     </section>
@@ -471,15 +442,15 @@ def build_masterpiece_home(infos_by_vol):
           <h3>Masterpiece：把每个问题写深</h3>
           <p>多卷本深描版，每卷围绕一个核心问题；十卷共 92 章初稿已上线，均由 Markdown + Python 自动生成。</p>
           <ul><li>十卷 92 章初稿；章节由 Markdown + Python 自动生成</li><li>证据边界框 · 核心文献附 DOI · 第一卷样章 PDF</li></ul>
-          <div class="version-actions"><a class="btn primary amber" href="vol3-drugs-and-frontiers/index.html">进入第三卷</a><a class="btn ghost" href="vol2-diet-metabolism/index.html">第二卷</a><a class="btn ghost" href="vol1-cell-senescence/index.html">第一卷</a><a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a></div>
+          <div class="version-actions"><a class="btn primary amber" href="vol3-comparative-biology/index.html">进入第三卷</a><a class="btn ghost" href="vol2-organ-aging/index.html">第二卷</a><a class="btn ghost" href="vol1-cell-senescence/index.html">第一卷</a><a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a></div>
         </article>
       </div>
     </section>
 
     <section class="section" id="volume-list">
       <div class="section-head">
-        <p class="eyebrow">Seven volumes</p>
-        <h2>七卷结构</h2>
+        <p class="eyebrow">Ten volumes</p>
+        <h2>十卷结构</h2>
         <p>十卷均已完成初稿。<a href="#volume-list">查看全部卷册 ↓</a></p>
       </div>
       <div class="mp-volume-grid">

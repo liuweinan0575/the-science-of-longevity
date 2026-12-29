@@ -18,15 +18,15 @@ SITE = ROOT / "website"
 
 MP_PART = {
     "vol1-cell-senescence": "Masterpiece · 第一卷 细胞衰老",
-    "vol2-diet-metabolism": "Masterpiece · 第二卷 饮食与代谢",
-    "vol3-drugs-and-frontiers": "Masterpiece · 第三卷 药物与前沿",
-    "vol4-body-in-use": "Masterpiece · 第四卷 身体的使用",
-    "vol5-lifecourse-health": "Masterpiece · 第五卷 一生的健康",
-    "vol6-society-longevity": "Masterpiece · 第六卷 长寿的社会",
-    "vol7-tools-data": "Masterpiece · 第七卷 工具与数据",
-    "vol8-organ-aging": "Masterpiece · 第八卷 器官衰老",
-    "vol9-measuring-aging": "Masterpiece · 第九卷 测量衰老",
-    "vol10-comparative-biology": "Masterpiece · 第十卷 比较生物学",
+    "vol2-organ-aging": "Masterpiece · 第二卷 器官衰老",
+    "vol3-comparative-biology": "Masterpiece · 第三卷 比较生物学",
+    "vol4-measuring-aging": "Masterpiece · 第四卷 测量衰老",
+    "vol5-diet-metabolism": "Masterpiece · 第五卷 饮食与代谢",
+    "vol6-drugs-and-frontiers": "Masterpiece · 第六卷 药物与前沿",
+    "vol7-body-in-use": "Masterpiece · 第七卷 身体的使用",
+    "vol8-lifecourse-health": "Masterpiece · 第八卷 一生的健康",
+    "vol9-society-longevity": "Masterpiece · 第九卷 长寿的社会",
+    "vol10-tools-data": "Masterpiece · 第十卷 工具与数据",
 }
 
 PART_TITLES = {

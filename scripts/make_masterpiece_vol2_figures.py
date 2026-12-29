@@ -8,7 +8,7 @@ from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 import matplotlib.font_manager as fm
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "masterpiece" / "vol2-diet-metabolism" / "assets"
+OUT = ROOT / "masterpiece" / "vol5-diet-metabolism" / "assets"
 OUT.mkdir(parents=True, exist_ok=True)
 FONT_PATH = r"C:\Windows\Fonts\msyh.ttc"
 fm.fontManager.addfont(FONT_PATH)

@@ -132,6 +132,36 @@ VOLUMES = [
         "sample_pdf": None,
         "summaries": {},
     },
+    {
+        "slug": "vol8-organ-aging",
+        "num": "卷八",
+        "title": "第八卷 器官的一生：从心到脑的衰老地图",
+        "short": "第八卷 · 器官衰老",
+        "footer": "Masterpiece · 第八卷（初稿）",
+        "intro": "从细胞机制走向器官：心脏与大血管、大脑与认知、肺、肾、肝胰、肌肉骨骼、免疫炎症与肿瘤监视、皮肤感官、生殖激素，以及多器官衰老同步与器官年龄。",
+        "sample_pdf": None,
+        "summaries": {},
+    },
+    {
+        "slug": "vol9-measuring-aging",
+        "num": "卷九",
+        "title": "第九卷 测量衰老：生物标志物、生物时钟与临床终点",
+        "short": "第九卷 · 测量衰老",
+        "footer": "Masterpiece · 第九卷（初稿）",
+        "intro": "为什么要测量衰老、表观遗传时钟、器官年龄与影像/功能测试、蛋白组与单细胞、临床试验终点与监管、商业检测陷阱、AI 数字标志物，以及从测量到干预的闭环。",
+        "sample_pdf": None,
+        "summaries": {},
+    },
+    {
+        "slug": "vol10-comparative-biology",
+        "num": "卷十",
+        "title": "第十卷 自然界的寿命实验：比较生物学与进化",
+        "short": "第十卷 · 比较生物学",
+        "footer": "Masterpiece · 第十卷（初稿）",
+        "intro": "寿命的多样性、长寿与短命物种、生殖与寿命权衡、可忽略衰老、佩托悖论与抗癌机制、环境代谢可塑性，以及进化医学对人类的启示。",
+        "sample_pdf": None,
+        "summaries": {},
+    },
 ]
 
 NAV_ITEMS = [
@@ -413,7 +443,7 @@ def build_masterpiece_home(infos_by_vol):
     <section class="mp-hero">
       <p class="eyebrow">The Science of Longevity · Masterpiece</p>
       <h1>Masterpiece：<br>把长寿科学写深</h1>
-      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前七卷初稿均已开放阅读：从细胞衰老、饮食代谢、药物前沿，到运动睡眠、一生健康管理、长寿社会与工具数据。</p>
+      <p class="lead">Handbook 是一本可以读完、也可以速查的总纲；Masterpiece 是独立的多卷本深描版。每一卷围绕一个核心问题，从实验现场、证据链写到争议与未解问题。目前十卷初稿均已开放阅读：从细胞衰老、饮食代谢、药物前沿、身体使用、一生管理、长寿社会、工具数据，到器官衰老、测量衰老与比较生物学。</p>
       <div class="hero-actions">
         <a class="btn primary" href="vol1-cell-senescence/index.html">第一卷《细胞衰老》</a>
         <a class="btn primary amber" href="vol2-diet-metabolism/index.html">第二卷《饮食与长寿》</a>
@@ -437,10 +467,10 @@ def build_masterpiece_home(infos_by_vol):
           <div class="version-actions"><a class="btn primary" href="{rel_link(page, SITE / "read" / "index.html")}">阅读 Handbook</a><a class="btn ghost" href="{rel_link(page, SITE / "index.html")}">返回首页</a></div>
         </article>
         <article class="version-card masterpiece">
-          <span class="version-tag amber">Masterpiece · 七卷初稿</span>
+          <span class="version-tag amber">Masterpiece · 十卷初稿</span>
           <h3>Masterpiece：把每个问题写深</h3>
-          <p>多卷本深描版，每卷围绕一个核心问题；七卷共 66 章初稿已上线，均由 Markdown + Python 自动生成。</p>
-          <ul><li>七卷 66 章初稿；章节由 Markdown + Python 自动生成</li><li>证据边界框 · 核心文献附 DOI · 第一卷样章 PDF</li></ul>
+          <p>多卷本深描版，每卷围绕一个核心问题；十卷共 92 章初稿已上线，均由 Markdown + Python 自动生成。</p>
+          <ul><li>十卷 92 章初稿；章节由 Markdown + Python 自动生成</li><li>证据边界框 · 核心文献附 DOI · 第一卷样章 PDF</li></ul>
           <div class="version-actions"><a class="btn primary amber" href="vol3-drugs-and-frontiers/index.html">进入第三卷</a><a class="btn ghost" href="vol2-diet-metabolism/index.html">第二卷</a><a class="btn ghost" href="vol1-cell-senescence/index.html">第一卷</a><a class="btn ghost" href="{rel_link(page, SITE / "download" / SAMPLE_PDF)}">样章 PDF</a></div>
         </article>
       </div>
@@ -450,7 +480,7 @@ def build_masterpiece_home(infos_by_vol):
       <div class="section-head">
         <p class="eyebrow">Seven volumes</p>
         <h2>七卷结构</h2>
-        <p>七卷均已完成初稿。<a href="#volume-list">查看全部卷册 ↓</a></p>
+        <p>十卷均已完成初稿。<a href="#volume-list">查看全部卷册 ↓</a></p>
       </div>
       <div class="mp-volume-grid">
 {chr(10).join(vcards)}

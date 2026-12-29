@@ -24,6 +24,9 @@ MP_PART = {
     "vol5-lifecourse-health": "Masterpiece · 第五卷 一生的健康",
     "vol6-society-longevity": "Masterpiece · 第六卷 长寿的社会",
     "vol7-tools-data": "Masterpiece · 第七卷 工具与数据",
+    "vol8-organ-aging": "Masterpiece · 第八卷 器官衰老",
+    "vol9-measuring-aging": "Masterpiece · 第九卷 测量衰老",
+    "vol10-comparative-biology": "Masterpiece · 第十卷 比较生物学",
 }
 
 PART_TITLES = {

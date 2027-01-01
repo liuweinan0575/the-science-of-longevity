@@ -17,6 +17,12 @@
 
 **小睡**：如果需要午睡，20–30 分钟为宜，最好在下午 3 点之前；过长的午睡可能影响夜间睡眠，也可能与某些健康问题相关。
 
+![图 34-2 老年人六个健康睡眠习惯（NIA 信息图，英文原图）](assets/images/external/nia-sleep-habits.jpg)
+
+*图片来源：美国国家老龄化研究所（NIA/NIH），*6 Healthy Sleep Habits for Older Adults* infographic（英文原图，未改动）；按 NIA 使用政策整图转载并注明来源，详见附录 H。*
+
+*原始页面：https://www.nia.nih.gov/health/sleep/6-healthy-sleep-habits-older-adults*
+
 ## 34.3 提高睡眠质量的具体做法
 
 - **固定睡前程序**：睡前 30–60 分钟做放松的事，如阅读、听轻音乐、温水浴、拉伸。

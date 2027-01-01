@@ -30,6 +30,12 @@
 
 **膳食纤维**：每天 25–30 克，来自蔬菜、水果、豆类、全谷物和坚果。增加纤维时要循序渐进，多喝水。
 
+![图 33-2 老年人选择健康食物的五个提示（NIA 信息图，英文原图）](assets/images/external/nia-healthy-foods.png)
+
+*图片来源：美国国家老龄化研究所（NIA/NIH），*5 Tips for Choosing Healthier Foods as You Age* infographic（英文原图，未改动）；按 NIA 使用政策整图转载并注明来源，详见附录 H。*
+
+*原始页面：https://www.nia.nih.gov/health/healthy-eating-nutrition-and-diet/5-tips-choosing-healthier-foods-you-age*
+
 ## 33.3 一个示例的一日食谱
 
 - 早餐：燕麦粥（加少量坚果和蓝莓）、一个水煮蛋、一杯牛奶或无糖豆浆。

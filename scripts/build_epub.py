@@ -8,6 +8,7 @@ Output:
 """
 from pathlib import Path
 import html
+import re
 import shutil
 import uuid
 import zipfile
@@ -103,9 +104,16 @@ def main():
 
     # copy images
     img_dir = ROOT / "assets" / "images"
-    for img in sorted(img_dir.glob("*.png")):
-        shutil.copy2(img, work / "OEBPS" / "images" / img.name)
-        manifest.append(f'    <item id="img-{img.stem}" href="images/{img.name}" media-type="image/png"/>')
+    for img in sorted(img_dir.rglob("*")):
+        if not img.is_file() or img.suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp"}:
+            continue
+        rel = img.relative_to(img_dir)
+        dst = work / "OEBPS" / "images" / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(img, dst)
+        media = "image/png" if img.suffix.lower() == ".png" else "image/jpeg"
+        item_id = "img-" + re.sub(r"[^A-Za-z0-9_-]", "-", str(rel.with_suffix("")))
+        manifest.append(f'    <item id="{item_id}" href="images/{rel.as_posix()}" media-type="{media}"/>')
 
     # title page
     title_body = (

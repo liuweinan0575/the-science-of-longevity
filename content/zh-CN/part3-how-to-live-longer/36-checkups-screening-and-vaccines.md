@@ -41,6 +41,12 @@
 - **HPV 疫苗**：适龄人群，最好在首次性行为前接种；未接种的成年人也可咨询医生。
 - **乙肝疫苗、破伤风疫苗**：按免疫史补充；成人破伤风类毒素通常每 10 年加强一次。
 
+![图 36-1 50 岁以上人群应接种带状疱疹疫苗（NIA 信息图，英文原图）](assets/images/external/nia-shingles-vaccine.png)
+
+*图片来源：美国国家老龄化研究所（NIA/NIH），*Age 50 and over? Get the shingles vaccine!* infographic（英文原图，未改动）；按 NIA 使用政策整图转载并注明来源，详见附录 H。*
+
+*原始页面：https://www.nia.nih.gov/health/shingles/age-50-and-over-get-shingles-vaccine*
+
 ## 36.5 如何看懂体检报告：先别被「箭头」吓到
 
 拿到体检报告，看到一堆向上或向下的箭头，很多人第一反应是上网搜索，结果越搜越焦虑。比较理性的做法是：

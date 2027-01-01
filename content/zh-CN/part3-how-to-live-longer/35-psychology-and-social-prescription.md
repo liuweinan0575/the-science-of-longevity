@@ -52,6 +52,12 @@
 
 一个需要警惕的情况是「老年抑郁被躯体症状掩盖」：老人可能反复诉说疼痛、乏力、胃口差、便秘或失眠，却不主动说「我心情不好」。如果这些症状查不出明确原因，或伴随兴趣减退、不愿出门、常说「没意思」「拖累家人」，应考虑到情绪问题的可能。询问老人「最近心情怎样」并不是软弱的表现，而是一种必要的关心。
 
+![图 35-1 关于老年抑郁的四件事（NIA 信息图，英文原图）](assets/images/external/nia-depression.png)
+
+*图片来源：美国国家老龄化研究所（NIA/NIH），*4 Things To Know About Depression and Older Adults* infographic（英文原图，未改动）；按 NIA 使用政策整图转载并注明来源，详见附录 H。*
+
+*原始页面：https://www.nia.nih.gov/health/mental-and-emotional-health/4-things-know-about-depression-and-older-adults*
+
 ## 35.6 社会层面
 
 孤独不仅是个人问题，也与社区环境、交通、住房、工作安排和退休制度有关。个人可以做的，是主动维持连接和参与；社会层面，则需要建设更适合老年人和所有年龄人群交往、活动的社区环境，例如步行可达的公园、社区活动中心、老年人友好交通和志愿服务机会。

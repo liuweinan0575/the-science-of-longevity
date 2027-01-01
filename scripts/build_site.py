@@ -121,9 +121,9 @@ def render_markdown(text: str, page: Path = None) -> str:
 
     def figure_repl(m):
         src, alt = m.group(1), m.group(2)
-        name = src.split("/")[-1]
+        rel = src.split("assets/images/", 1)[-1]
         if page is not None:
-            img_path = rel_link(page, SITE / "assets" / "images" / name)
+            img_path = rel_link(page, SITE / "assets" / "images" / rel)
         else:
             img_path = src
         return (f'<figure class="book-figure"><img src="{img_path}" alt="{alt}" loading="lazy">'
@@ -140,8 +140,12 @@ def copy_images():
     if not src_dir.exists():
         return
     dst_dir.mkdir(parents=True, exist_ok=True)
-    for f in src_dir.glob("*.png"):
-        shutil.copy2(f, dst_dir / f.name)
+    for f in src_dir.rglob("*"):
+        if f.is_file() and f.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}:
+            rel = f.relative_to(src_dir)
+            out = dst_dir / rel
+            out.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(f, out)
 
 
 def copy_downloads():

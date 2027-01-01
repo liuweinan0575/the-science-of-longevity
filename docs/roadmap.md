@@ -15,7 +15,7 @@
 - [x] 构建脚本：`build_book.py`、`check_content.py`、`build_pdf.py`、`build_site.py`、`build_search.py`、`build_epub.py`、`build_plan.py`、`audit_handbook.py`。
 - [x] 静态网站：双版本入口（Handbook / Masterpiece）、`read/` 全书阅读、`masterpiece/` 第一卷在线阅读（10 章，Python 自动生成）、全文搜索、长寿地图、自律一周、知识图谱、一生、写作计划；GitHub Pages 已上线：https://liuweinan0575.github.io/the-science-of-longevity/
 - [x] 网站支持 PDF / EPUB 下载与「Handbook v0.2」版本标识；移动端导航优化。
-- [x] PDF：266 页（XeLaTeX + ctexbook），含版权与版本页、小节级目录、插图；0 错误、0 overfull、0 缺字。
+- [x] PDF：272 页（XeLaTeX + ctexbook），含版权与版本页、小节级目录、插图；0 错误、0 overfull、0 缺字。
 - [x] EPUB 3：`build/epub/The-Science-of-Longevity-zh-CN.epub`（63 个文档）。
 - [x] 网站知识库：附录 E（12 主题、81 篇论文）、附录 F（71 个概念）、附录 G（一生），章节页自动链接难点概念。
 

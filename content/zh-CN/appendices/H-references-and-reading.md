@@ -30,3 +30,19 @@
 
 - 本书为科普读物，不构成医疗建议。涉及药物、激素、补充剂和疗法，请咨询医生或药师。
 - 书中的证据分级和结论基于写作时可获得的公开发表研究；科学在不断发展，新的研究会更新或修正已有认识。
+
+## 图片与许可说明
+
+本书中的概念图（如健康寿命差距、十二个衰老标志、发病率压缩、营养感应、间歇性禁食、证据等级、运动周计划、饮食盘子、睡眠 U 形曲线、人生五阶段、社会决定因素与证据—风险矩阵）由作者使用 Python/matplotlib 绘制，不涉及第三方版权。
+
+以下 7 幅外部信息图来自美国国家老龄化研究所（National Institute on Aging, National Institutes of Health, NIA），均为整图转载、未做裁剪或修改；按 NIA 使用政策，可整图复制、分享或打印并注明来源（政策页面：https://www.nia.nih.gov/about/policies）：
+
+- 图 11-1：*What Is Brain Health?*（https://www.nia.nih.gov/health/brain-health/what-brain-health）
+- 图 32-2：*Three Types of Exercise and Physical Activity*（https://www.nia.nih.gov/health/exercise-and-physical-activity/three-types-exercise-and-physical-activity）
+- 图 33-2：*5 Tips for Choosing Healthier Foods as You Age*（https://www.nia.nih.gov/health/healthy-eating-nutrition-and-diet/5-tips-choosing-healthier-foods-you-age）
+- 图 34-2：*6 Healthy Sleep Habits for Older Adults*（https://www.nia.nih.gov/health/sleep/6-healthy-sleep-habits-older-adults）
+- 图 35-1：*4 Things To Know About Depression and Older Adults*（https://www.nia.nih.gov/health/mental-and-emotional-health/4-things-know-about-depression-and-older-adults）
+- 图 36-1：*Age 50 and over? Get the shingles vaccine!*（https://www.nia.nih.gov/health/shingles/age-50-and-over-get-shingles-vaccine）
+- 图 42-1：*Six Tips To Help Prevent Falls*（https://www.nia.nih.gov/health/falls-and-falls-prevention/six-tips-help-prevent-falls）
+
+完整的文件清单、原始链接与许可说明见仓库 `docs/image-credits.md`。

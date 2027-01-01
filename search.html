@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>搜索全书 — 长寿的科学</title>
+  <meta name="description" content="搜索《长寿的科学》全书 52 章与 8 个附录。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="长寿的科学 首页">
+        <span class="brand-mark" aria-hidden="true">寿</span>
+        <span class="brand-text">
+          <strong>长寿的科学</strong>
+          <small>The Science of Longevity</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="read/index.html">Handbook</a>
+        <a href="masterpiece/index.html">Masterpiece</a>
+        <a href="bluezones.html">长寿地图</a>
+        <a href="life.html">一生</a>
+        <a href="map.html">自律一周</a>
+        <a href="knowledge.html">知识图谱</a>
+        <a href="search.html" class="active">搜索</a>
+        <a href="plan.html">写作计划</a>
+        <a href="index.html#support">支持</a>
+        <a href="https://github.com/liuweinan0575/the-science-of-longevity" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container search-page">
+    <section class="search-hero">
+      <p class="eyebrow">Search the handbook</p>
+      <h1>搜索全书</h1>
+      <p class="lead">在序言、导论、52 章正文和 8 个附录中查找概念、研究或行动建议。</p>
+      <form class="search-form" id="search-form" role="search" autocomplete="off">
+        <label class="sr-only" for="search-input">搜索关键词</label>
+        <input id="search-input" name="q" type="search" placeholder="输入关键词，例如：NMN、热量限制、睡眠、蓝区" spellcheck="false" autofocus>
+        <button class="btn primary" type="submit">搜索</button>
+      </form>
+      <div class="search-chips" id="search-chips" aria-label="推荐搜索">
+        <button type="button" data-q="NMN">NMN</button>
+        <button type="button" data-q="热量限制">热量限制</button>
+        <button type="button" data-q="睡眠">睡眠</button>
+        <button type="button" data-q="肌少症">肌少症</button>
+        <button type="button" data-q="蓝区">蓝区</button>
+        <button type="button" data-q="健康寿命">健康寿命</button>
+        <button type="button" data-q="蛋白质">蛋白质</button>
+        <button type="button" data-q="二甲双胍">二甲双胍</button>
+      </div>
+    </section>
+
+    <section class="search-results" id="search-results" aria-live="polite">
+      <p class="search-hint">输入关键词开始搜索。多个关键词用空格分隔，会同时匹配。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>长寿的科学：从衰老机制到抗衰实践 · Handbook v0.2</p>
+      <p class="muted">本书为科普读物，不构成医疗建议。 · <a href="index.html#support">支持这本书</a></p>
+    </div>
+  </footer>
+
+  <script src="data/search.js"></script>
+  <script src="assets/search.js"></script>
+</body>
+</html>

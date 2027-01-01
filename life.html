@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一生：从细胞到人 — 长寿的科学</title>
+  <meta name="description" content="从普通体细胞、组织、器官、循环系统到整个人体的生命阶段；点击阶段与组成部件查看不同阶段的特征。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="life-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="长寿的科学 首页">
+        <span class="brand-mark" aria-hidden="true">寿</span>
+        <span class="brand-text">
+          <strong>长寿的科学</strong>
+          <small>The Science of Longevity</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="read/index.html">Handbook</a>
+        <a href="masterpiece/index.html">Masterpiece</a>
+        <a href="bluezones.html">长寿地图</a>
+        <a href="life.html" class="active">一生</a>
+        <a href="map.html">自律一周</a>
+        <a href="knowledge.html">知识图谱</a>
+        <a href="search.html">搜索</a>
+        <a href="plan.html">写作计划</a>
+        <a href="index.html#support">支持</a>
+        <a href="https://github.com/liuweinan0575/the-science-of-longevity" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="life-main">
+    <div class="container">
+      <header class="map-header">
+        <p class="eyebrow">A Life, From Cell to Person</p>
+        <h1>一生：从细胞到人</h1>
+        <p class="lead">从普通体细胞、真皮结缔组织、心脏、循环系统，到整个人体。选择一个层级，播放它的一生；点击下面的阶段截图与组成部件，查看不同阶段的变化。</p>
+      </header>
+
+      <div id="level-tabs" class="level-tabs" role="tablist" aria-label="生命层级"></div>
+      <p id="level-intro" class="life-intro"></p>
+
+      <div class="life-layout">
+        <section class="life-stage-card" aria-label="生命阶段动画">
+          <div class="life-stage-head">
+            <div>
+              <span class="life-stage-level" id="life-level-label"></span>
+              <h2 id="life-stage-title"></h2>
+            </div>
+            <div class="life-controls">
+              <button type="button" class="btn ghost small" id="life-play">▶ 播放一生</button>
+              <button type="button" class="btn ghost small" id="life-restart">↺ 重播</button>
+            </div>
+          </div>
+          <div class="life-canvas" id="life-visual" aria-live="polite"></div>
+          <div class="life-progress"><div class="life-progress-bar" id="life-progress-bar"></div></div>
+          <div class="life-stage-caption">
+            <span class="life-stage-label" id="life-stage-label"></span>
+            <p id="life-stage-summary"></p>
+          </div>
+        </section>
+
+        <aside class="life-info-panel" aria-live="polite">
+          <div id="life-stage-detail"></div>
+          <div class="life-comp-list-wrap">
+            <div class="concept-meta-label">这一阶段的组成状态</div>
+            <div id="life-stage-components" class="life-stage-components"></div>
+          </div>
+        </aside>
+      </div>
+
+      <section class="life-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Stage snapshots</p>
+            <h2>阶段截图（点击查看）</h2>
+          </div>
+        </div>
+        <div id="life-stage-thumbs" class="life-stage-thumbs"></div>
+      </section>
+
+      <section class="life-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Components</p>
+            <h2>组成部件：点击查看不同阶段的特征</h2>
+          </div>
+        </div>
+        <div id="life-components" class="life-components"></div>
+        <div id="life-component-detail" class="life-comp-detail"></div>
+      </section>
+
+      <p class="muted" style="font-size:12px;margin-top:16px">
+        本页是示意性科普，阶段划分为帮助理解的简化概括，不构成医疗建议。对应书中 <a href="read/appendices/G-a-life-from-cell-to-person.html">附录 G：一生：从细胞到人</a>。
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>长寿的科学：从衰老机制到抗衰实践 · Handbook v0.2</p>
+      <p class="muted">本书为科普读物，不构成医疗建议。 · <a href="index.html#support">支持这本书</a></p>
+    </div>
+  </footer>
+
+  <script src="data/life.js"></script>
+  <script src="assets/life.js"></script>
+</body>
+</html>

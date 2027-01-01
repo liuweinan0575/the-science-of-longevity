@@ -1,0 +1,3575 @@
+{
+  "meta": {
+    "title": "The Science of Longevity — Knowledge Graph",
+    "version": "0.1.0",
+    "updated": "2026-12-17",
+    "disclaimer": "本页为科普信息，不构成医疗建议。论文信息请以出版方页面为准。",
+    "default_concept": "hallmarks"
+  },
+  "categories": [
+    {
+      "id": "method",
+      "label": "理论与方法",
+      "color": "#7a6aa2"
+    },
+    {
+      "id": "mechanism",
+      "label": "衰老机制",
+      "color": "#2f7d5b"
+    },
+    {
+      "id": "lifestyle",
+      "label": "生活方式与环境",
+      "color": "#2a8b98"
+    },
+    {
+      "id": "intervention",
+      "label": "药物与前沿干预",
+      "color": "#c0843c"
+    },
+    {
+      "id": "population",
+      "label": "人群与社会",
+      "color": "#b65f2e"
+    }
+  ],
+  "topics": [
+    {
+      "id": "hallmarks",
+      "title": "衰老生物学总论与衰老标志",
+      "desc": "衰老研究的总体框架、衰老标志与健康寿命概念。"
+    },
+    {
+      "id": "genome-epigenetics",
+      "title": "基因组、端粒与表观遗传",
+      "desc": "DNA 损伤、端粒缩短、DNA 甲基化与表观遗传时钟。"
+    },
+    {
+      "id": "proteostasis-mitochondria",
+      "title": "蛋白质稳态、自噬与线粒体",
+      "desc": "蛋白质质量管控、自噬、线粒体功能与氧化应激。"
+    },
+    {
+      "id": "nutrient-sensing",
+      "title": "营养感应与长寿通路",
+      "desc": "mTOR、AMPK、sirtuins、胰岛素/IGF-1 等营养感应通路。"
+    },
+    {
+      "id": "senescence-inflammation-stem",
+      "title": "细胞衰老、慢性炎症与干细胞",
+      "desc": "衰老细胞、SASP、炎症性衰老、免疫衰老与干细胞耗竭。"
+    },
+    {
+      "id": "microbiome-brain",
+      "title": "肠道菌群、免疫与大脑衰老",
+      "desc": "肠道微生物、免疫系统与大脑的衰老。"
+    },
+    {
+      "id": "diet-fasting",
+      "title": "饮食、热量限制与轻断食",
+      "desc": "热量限制、间歇性禁食、生酮、蛋白质限制与饮食模式。"
+    },
+    {
+      "id": "lifestyle",
+      "title": "运动、睡眠、心理与生活方式",
+      "desc": "运动、睡眠、压力、社交、目的感与皮肤/环境暴露。"
+    },
+    {
+      "id": "drugs-supplements",
+      "title": "抗衰药物与补充剂",
+      "desc": "雷帕霉素、二甲双胍、NAD+ 前体、senolytics 与常见补充剂。"
+    },
+    {
+      "id": "frontier",
+      "title": "前沿技术：重编程、年轻血液与干细胞",
+      "desc": "山中因子、部分重编程、年轻血浆、干细胞与高压氧。"
+    },
+    {
+      "id": "biomarkers-evidence",
+      "title": "生物标志物、健康寿命与证据方法",
+      "desc": "生物学年龄、生物标志物与循证研究方法。"
+    },
+    {
+      "id": "population",
+      "title": "人群、蓝区与社会因素",
+      "desc": "长寿地区、健康不平等、社会决定因素与健康生活方式。"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "lifespan",
+      "name": "寿命",
+      "en": "Lifespan",
+      "category": "method",
+      "chapters": [
+        1
+      ],
+      "related": [
+        "healthspan",
+        "biological-age"
+      ],
+      "definition": "一个人从出生到死亡的总年数；与「健康寿命」相对，单纯延长寿命不等于延长健康生活的时间。",
+      "graph": true,
+      "papers": [],
+      "chapter_links": [
+        {
+          "label": "第 1 章",
+          "path": "read/part1-aging-mechanisms/01-what-is-aging.html"
+        }
+      ]
+    },
+    {
+      "id": "healthspan",
+      "name": "健康寿命",
+      "en": "Healthspan",
+      "category": "method",
+      "chapters": [
+        1,
+        30
+      ],
+      "related": [
+        "biological-age",
+        "compression-of-morbidity",
+        "frailty",
+        "lifespan"
+      ],
+      "definition": "一个人没有严重疾病或失能、能够保持良好生活质量的年数；与「寿命（lifespan）」相对，是本书衡量抗衰效果的核心指标。",
+      "graph": true,
+      "papers": [
+        "kennedy-2014",
+        "partridge-2018",
+        "blackburn-2015",
+        "levine-2018",
+        "aman-2021",
+        "baker-2016",
+        "xu-2018",
+        "goodell-rando-2015",
+        "buettner-2016",
+        "li-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 1 章",
+          "path": "read/part1-aging-mechanisms/01-what-is-aging.html"
+        },
+        {
+          "label": "第 30 章",
+          "path": "read/part3-how-to-live-longer/30-healthspan-first.html"
+        }
+      ]
+    },
+    {
+      "id": "biological-age",
+      "name": "生物学年龄",
+      "en": "Biological Age",
+      "category": "method",
+      "chapters": [
+        1,
+        4
+      ],
+      "related": [
+        "epigenetic-clock",
+        "surrogate-endpoint",
+        "healthspan",
+        "chronological-age"
+      ],
+      "definition": "用 DNA 甲基化、生理功能或综合指标估计的「身体实际老化程度」，可与日历年龄（chronological age）不同；个体衰老速度存在差异。",
+      "graph": true,
+      "papers": [
+        "moqri-2023",
+        "horvath-2013",
+        "levine-2018",
+        "lu-2019",
+        "belsky-2022",
+        "wilmanski-2021",
+        "bischoff-2025",
+        "belsky-2015"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 1 章",
+          "path": "read/part1-aging-mechanisms/01-what-is-aging.html"
+        },
+        {
+          "label": "第 4 章",
+          "path": "read/part1-aging-mechanisms/04-epigenetics-and-biological-clocks.html"
+        }
+      ]
+    },
+    {
+      "id": "chronological-age",
+      "name": "日历年龄",
+      "en": "Chronological Age",
+      "category": "method",
+      "chapters": [
+        1,
+        4
+      ],
+      "related": [
+        "biological-age",
+        "healthspan"
+      ],
+      "definition": "一个人出生后经过的年数，最容易计算，但不能准确反映身体状况和衰老速度。",
+      "graph": true,
+      "papers": [],
+      "chapter_links": [
+        {
+          "label": "第 1 章",
+          "path": "read/part1-aging-mechanisms/01-what-is-aging.html"
+        },
+        {
+          "label": "第 4 章",
+          "path": "read/part1-aging-mechanisms/04-epigenetics-and-biological-clocks.html"
+        }
+      ]
+    },
+    {
+      "id": "hallmarks",
+      "name": "衰老的十二个标志",
+      "en": "Hallmarks of Aging",
+      "category": "method",
+      "chapters": [
+        2
+      ],
+      "related": [
+        "genomic-instability",
+        "telomere",
+        "epigenetic-clock",
+        "proteostasis",
+        "autophagy",
+        "mitochondria",
+        "cellular-senescence",
+        "inflammaging",
+        "stem-cell-exhaustion",
+        "gut-microbiome"
+      ],
+      "definition": "López-Otín 等归纳的 12 个衰老生物学特征：基因组不稳定、端粒磨损、表观遗传改变、蛋白质稳态丧失、巨自噬障碍、营养感应失调、线粒体功能障碍、细胞衰老、干细胞耗竭、细胞间通讯改变、慢性炎症、菌群失调。",
+      "graph": true,
+      "papers": [
+        "lopez-2013",
+        "lopez-2023",
+        "kirkwood-2000"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 2 章",
+          "path": "read/part1-aging-mechanisms/02-hallmarks-of-aging.html"
+        }
+      ]
+    },
+    {
+      "id": "geroscience",
+      "name": "老年科学",
+      "en": "Geroscience",
+      "category": "method",
+      "chapters": [
+        1,
+        2
+      ],
+      "related": [
+        "hallmarks",
+        "healthspan",
+        "compression-of-morbidity"
+      ],
+      "definition": "把衰老本身视为多种慢性病共同上游因素的研究框架，主张通过干预衰老过程来同时降低多种年龄相关疾病的风险。",
+      "graph": true,
+      "papers": [
+        "kennedy-2014",
+        "partridge-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 1 章",
+          "path": "read/part1-aging-mechanisms/01-what-is-aging.html"
+        },
+        {
+          "label": "第 2 章",
+          "path": "read/part1-aging-mechanisms/02-hallmarks-of-aging.html"
+        }
+      ]
+    },
+    {
+      "id": "evidence-levels",
+      "name": "证据分级",
+      "en": "Evidence Levels",
+      "category": "method",
+      "chapters": [
+        29
+      ],
+      "related": [
+        "rct",
+        "observational-study",
+        "surrogate-endpoint",
+        "confounding"
+      ],
+      "definition": "本书采用的 A–E 证据等级约定，从人体随机对照试验（A）到个案或传统说法（E）；级别高不等于绝对有效，还要看样本、设计、结局和风险。",
+      "graph": true,
+      "papers": [
+        "moqri-2023",
+        "suez-2019",
+        "rudman-1990",
+        "liu-2007",
+        "ioannidis-2005",
+        "sumner-2014",
+        "newman-2024"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 29 章",
+          "path": "read/part2-anti-aging-approaches/29-reading-research-and-spotting-scams.html"
+        }
+      ]
+    },
+    {
+      "id": "rct",
+      "name": "随机对照试验",
+      "en": "Randomized Controlled Trial (RCT)",
+      "category": "method",
+      "chapters": [
+        29
+      ],
+      "related": [
+        "evidence-levels",
+        "confounding",
+        "surrogate-endpoint",
+        "observational-study"
+      ],
+      "definition": "把参与者随机分入干预组和对照组以控制混杂因素的研究设计，是判断「有没有因果效果」的金标准；设计质量决定结论可信度。",
+      "graph": true,
+      "papers": [
+        "denk-2025",
+        "kraus-2019",
+        "liu-2022",
+        "estruch-2018",
+        "hall-2019",
+        "bischoff-2025",
+        "pahor-2014",
+        "yoshino-2021",
+        "martens-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 29 章",
+          "path": "read/part2-anti-aging-approaches/29-reading-research-and-spotting-scams.html"
+        }
+      ]
+    },
+    {
+      "id": "observational-study",
+      "name": "观察性研究",
+      "en": "Observational Study",
+      "category": "method",
+      "chapters": [
+        29
+      ],
+      "related": [
+        "confounding",
+        "evidence-levels",
+        "rct"
+      ],
+      "definition": "不施加干预、观察人群暴露与结局关联的研究（如队列研究、病例对照研究）；能提出假设，但容易受混杂因素影响。",
+      "graph": true,
+      "papers": [
+        "levine-2014",
+        "mandsager-2018",
+        "arem-2015",
+        "cappuccio-2010",
+        "holt-lunstad-2010",
+        "steptoe-2013",
+        "hill-2014",
+        "belsky-2015",
+        "sumner-2014",
+        "chetty-2016",
+        "stringhini-2017",
+        "li-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 29 章",
+          "path": "read/part2-anti-aging-approaches/29-reading-research-and-spotting-scams.html"
+        }
+      ]
+    },
+    {
+      "id": "confounding",
+      "name": "混杂与相关不等于因果",
+      "en": "Confounding",
+      "category": "method",
+      "chapters": [
+        29,
+        31
+      ],
+      "related": [
+        "observational-study",
+        "evidence-levels",
+        "surrogate-endpoint"
+      ],
+      "definition": "第三因素同时影响暴露与结局造成的虚假关联；健康用户偏倚、反向因果和发表偏倚都是常见来源。",
+      "graph": true,
+      "papers": [
+        "ioannidis-2005",
+        "newman-2024"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 29 章",
+          "path": "read/part2-anti-aging-approaches/29-reading-research-and-spotting-scams.html"
+        },
+        {
+          "label": "第 31 章",
+          "path": "read/part3-how-to-live-longer/31-modifiable-factors.html"
+        }
+      ]
+    },
+    {
+      "id": "surrogate-endpoint",
+      "name": "替代终点",
+      "en": "Surrogate Endpoint",
+      "category": "method",
+      "chapters": [
+        29,
+        4
+      ],
+      "related": [
+        "evidence-levels",
+        "biological-age",
+        "epigenetic-clock"
+      ],
+      "definition": "用较易测量的生物标志物（如某项血液指标、表观遗传年龄）代替硬终点（死亡、疾病发生）；指标改善不必然等于寿命延长。",
+      "graph": true,
+      "papers": [
+        "moqri-2023"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 29 章",
+          "path": "read/part2-anti-aging-approaches/29-reading-research-and-spotting-scams.html"
+        },
+        {
+          "label": "第 4 章",
+          "path": "read/part1-aging-mechanisms/04-epigenetics-and-biological-clocks.html"
+        }
+      ]
+    },
+    {
+      "id": "compression-of-morbidity",
+      "name": "发病率压缩",
+      "en": "Compression of Morbidity",
+      "category": "method",
+      "chapters": [
+        1,
+        30
+      ],
+      "related": [
+        "healthspan",
+        "frailty",
+        "geroscience"
+      ],
+      "definition": "把疾病和失能的发生时间推迟、并把病痛期压缩到生命末尾较短时段的目标（Fries, 1980）。",
+      "graph": true,
+      "papers": [
+        "partridge-2018",
+        "li-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 1 章",
+          "path": "read/part1-aging-mechanisms/01-what-is-aging.html"
+        },
+        {
+          "label": "第 30 章",
+          "path": "read/part3-how-to-live-longer/30-healthspan-first.html"
+        }
+      ]
+    },
+    {
+      "id": "frailty",
+      "name": "衰弱",
+      "en": "Frailty",
+      "category": "method",
+      "chapters": [
+        1,
+        42,
+        43
+      ],
+      "related": [
+        "healthspan",
+        "compression-of-morbidity",
+        "inflammaging",
+        "exercise"
+      ],
+      "definition": "多系统储备下降、对压力脆弱的状态，常表现为体重下降、疲惫、握力低、走路慢和活动少；与跌倒、失能和死亡风险相关。",
+      "graph": true,
+      "papers": [
+        "pahor-2014"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 1 章",
+          "path": "read/part1-aging-mechanisms/01-what-is-aging.html"
+        },
+        {
+          "label": "第 42 章",
+          "path": "read/part4-age-specific-strategies/42-ages-65-80.html"
+        },
+        {
+          "label": "第 43 章",
+          "path": "read/part4-age-specific-strategies/43-ages-80-plus.html"
+        }
+      ]
+    },
+    {
+      "id": "evolution-theories",
+      "name": "衰老的进化理论",
+      "en": "Evolutionary Theories of Aging",
+      "category": "method",
+      "chapters": [
+        12
+      ],
+      "related": [
+        "hallmarks",
+        "healthspan",
+        "geroscience"
+      ],
+      "definition": "突变积累、拮抗多效性和可抛弃体细胞等理论，从自然选择的角度解释衰老为何普遍存在。",
+      "graph": true,
+      "papers": [
+        "kirkwood-2000"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 12 章",
+          "path": "read/part1-aging-mechanisms/12-why-we-age.html"
+        }
+      ]
+    },
+    {
+      "id": "health-inequality",
+      "name": "健康不平等",
+      "en": "Health Inequality",
+      "category": "population",
+      "chapters": [
+        38,
+        48
+      ],
+      "related": [
+        "social-determinants",
+        "healthspan",
+        "blue-zones"
+      ],
+      "definition": "不同社会经济地位人群在预期寿命和疾病风险上的系统性差异，且往往呈梯度式分布。",
+      "graph": true,
+      "papers": [
+        "chetty-2016",
+        "stringhini-2017"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 38 章",
+          "path": "read/part3-how-to-live-longer/38-social-conditions-for-longevity.html"
+        },
+        {
+          "label": "第 48 章",
+          "path": "read/part5-wealth-and-longevity/48-health-inequality.html"
+        }
+      ]
+    },
+    {
+      "id": "social-determinants",
+      "name": "健康的社会决定因素",
+      "en": "Social Determinants of Health",
+      "category": "population",
+      "chapters": [
+        38,
+        48
+      ],
+      "related": [
+        "health-inequality",
+        "chronic-stress",
+        "social-connection"
+      ],
+      "definition": "教育、收入、就业、住房、医疗可及性和社会环境等影响健康的上游因素。",
+      "graph": true,
+      "papers": [
+        "livingston-2020",
+        "livingston-2024",
+        "chetty-2016",
+        "stringhini-2017",
+        "li-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 38 章",
+          "path": "read/part3-how-to-live-longer/38-social-conditions-for-longevity.html"
+        },
+        {
+          "label": "第 48 章",
+          "path": "read/part5-wealth-and-longevity/48-health-inequality.html"
+        }
+      ]
+    },
+    {
+      "id": "blue-zones",
+      "name": "蓝区",
+      "en": "Blue Zones",
+      "category": "population",
+      "chapters": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "related": [
+        "mediterranean-diet",
+        "social-connection",
+        "purpose-in-life",
+        "caloric-restriction",
+        "observational-study"
+      ],
+      "definition": "冲绳、撒丁岛、伊卡里亚、尼科亚和洛马林达等以长寿老人比例高著称的地区；其生活方式被总结为若干共同特征，但数据质量近年受到质疑。",
+      "graph": true,
+      "papers": [
+        "biagi-2016",
+        "buettner-2016",
+        "newman-2024"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 49 章",
+          "path": "read/part6-blue-zones/49-map-of-longevity-villages.html"
+        },
+        {
+          "label": "第 50 章",
+          "path": "read/part6-blue-zones/50-common-traits-of-longevity-villages.html"
+        },
+        {
+          "label": "第 51 章",
+          "path": "read/part6-blue-zones/51-why-they-live-longer-debates.html"
+        },
+        {
+          "label": "第 52 章",
+          "path": "read/part6-blue-zones/52-can-we-replicate-blue-zones.html"
+        }
+      ]
+    },
+    {
+      "id": "brain-aging",
+      "name": "大脑衰老与认知储备",
+      "en": "Brain Aging & Cognitive Reserve",
+      "category": "mechanism",
+      "chapters": [
+        11
+      ],
+      "related": [
+        "glymphatic-system",
+        "sleep",
+        "inflammaging",
+        "social-connection"
+      ],
+      "definition": "处理速度和工作记忆等随年龄下降，而词汇与积累知识可保持稳定；教育、社交和认知活动有助于建立认知储备。",
+      "graph": true,
+      "papers": [
+        "xie-2013",
+        "livingston-2020",
+        "livingston-2024",
+        "lu-2020",
+        "villeda-2011"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 11 章",
+          "path": "read/part1-aging-mechanisms/11-how-the-brain-ages.html"
+        }
+      ]
+    },
+    {
+      "id": "genomic-instability",
+      "name": "基因组不稳定",
+      "en": "Genomic Instability",
+      "category": "mechanism",
+      "chapters": [
+        2,
+        3
+      ],
+      "related": [
+        "telomere",
+        "epigenetic-clock",
+        "hallmarks"
+      ],
+      "definition": "DNA 损伤持续累积、修复效率下降，导致基因突变和染色体异常增多。",
+      "graph": true,
+      "papers": [
+        "lopez-2013"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 2 章",
+          "path": "read/part1-aging-mechanisms/02-hallmarks-of-aging.html"
+        },
+        {
+          "label": "第 3 章",
+          "path": "read/part1-aging-mechanisms/03-genomic-instability-and-telomeres.html"
+        }
+      ]
+    },
+    {
+      "id": "telomere",
+      "name": "端粒",
+      "en": "Telomere",
+      "category": "mechanism",
+      "chapters": [
+        3
+      ],
+      "related": [
+        "telomerase",
+        "genomic-instability",
+        "cellular-senescence",
+        "chronic-stress"
+      ],
+      "definition": "染色体末端的重复序列「保护帽」，随细胞分裂缩短；短到一定程度触发细胞衰老，但端粒长度并非可靠的寿命计时器。",
+      "graph": true,
+      "papers": [
+        "lopez-2013",
+        "hayflick-1961",
+        "bodnar-1998",
+        "blackburn-2015",
+        "epel-2004",
+        "hachmo-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 3 章",
+          "path": "read/part1-aging-mechanisms/03-genomic-instability-and-telomeres.html"
+        }
+      ]
+    },
+    {
+      "id": "telomerase",
+      "name": "端粒酶",
+      "en": "Telomerase",
+      "category": "mechanism",
+      "chapters": [
+        3
+      ],
+      "related": [
+        "telomere",
+        "cellular-senescence",
+        "stem-cell-exhaustion"
+      ],
+      "definition": "能延长端粒的酶，在生殖细胞、部分干细胞和多数癌细胞中活跃；盲目激活端粒酶有潜在的促癌风险。",
+      "graph": true,
+      "papers": [
+        "bodnar-1998"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 3 章",
+          "path": "read/part1-aging-mechanisms/03-genomic-instability-and-telomeres.html"
+        }
+      ]
+    },
+    {
+      "id": "epigenetic-clock",
+      "name": "表观遗传时钟",
+      "en": "Epigenetic Clock",
+      "category": "mechanism",
+      "chapters": [
+        4
+      ],
+      "related": [
+        "dna-methylation",
+        "biological-age",
+        "surrogate-endpoint",
+        "partial-reprogramming"
+      ],
+      "definition": "用 DNA 甲基化位点预测年龄或健康结局的统计模型，如 Horvath、PhenoAge、GrimAge、DunedinPACE；它是群体层面的研究工具，不是个体精确的「真实年龄」。",
+      "graph": true,
+      "papers": [
+        "lopez-2013",
+        "moqri-2023",
+        "horvath-2013",
+        "levine-2018",
+        "lu-2019",
+        "belsky-2022",
+        "bischoff-2025",
+        "ocampo-2016",
+        "lu-2020",
+        "yang-2023",
+        "belsky-2015"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 4 章",
+          "path": "read/part1-aging-mechanisms/04-epigenetics-and-biological-clocks.html"
+        }
+      ]
+    },
+    {
+      "id": "dna-methylation",
+      "name": "DNA 甲基化",
+      "en": "DNA Methylation",
+      "category": "mechanism",
+      "chapters": [
+        4
+      ],
+      "related": [
+        "epigenetic-clock",
+        "genomic-instability"
+      ],
+      "definition": "在 DNA 胞嘧啶上添加甲基基团、通常抑制基因表达的化学修饰；其模式随年龄发生规律性漂移。",
+      "graph": true,
+      "papers": [
+        "horvath-2013"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 4 章",
+          "path": "read/part1-aging-mechanisms/04-epigenetics-and-biological-clocks.html"
+        }
+      ]
+    },
+    {
+      "id": "proteostasis",
+      "name": "蛋白质稳态",
+      "en": "Proteostasis",
+      "category": "mechanism",
+      "chapters": [
+        5
+      ],
+      "related": [
+        "autophagy",
+        "mitophagy",
+        "hallmarks",
+        "spermidine"
+      ],
+      "definition": "细胞维持蛋白质正确折叠、运输和清除的完整网络；衰老时分子伴侣、蛋白酶体和自噬功能下降。",
+      "graph": true,
+      "papers": [
+        "lopez-2013",
+        "hartl-2011",
+        "mizushima-2011"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 5 章",
+          "path": "read/part1-aging-mechanisms/05-proteostasis-and-autophagy.html"
+        }
+      ]
+    },
+    {
+      "id": "autophagy",
+      "name": "自噬",
+      "en": "Autophagy",
+      "category": "mechanism",
+      "chapters": [
+        5,
+        14
+      ],
+      "related": [
+        "proteostasis",
+        "mitophagy",
+        "caloric-restriction",
+        "mtor",
+        "spermidine"
+      ],
+      "definition": "细胞在营养短缺时回收受损细胞器和蛋白质的溶酶体降解机制；饥饿和运动可诱导，过度或不足均有害。",
+      "graph": true,
+      "papers": [
+        "lopez-2023",
+        "mizushima-2011",
+        "aman-2021",
+        "kennedy-lamming-2016",
+        "decabo-2019",
+        "brandhorst-2015",
+        "madeo-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 5 章",
+          "path": "read/part1-aging-mechanisms/05-proteostasis-and-autophagy.html"
+        },
+        {
+          "label": "第 14 章",
+          "path": "read/part2-anti-aging-approaches/14-caloric-restriction-and-intermittent-fasting.html"
+        }
+      ]
+    },
+    {
+      "id": "mitophagy",
+      "name": "线粒体自噬",
+      "en": "Mitophagy",
+      "category": "mechanism",
+      "chapters": [
+        6
+      ],
+      "related": [
+        "autophagy",
+        "mitochondria",
+        "exercise"
+      ],
+      "definition": "选择性清除受损线粒体的自噬过程，随年龄下降；运动可改善线粒体更新。",
+      "graph": true,
+      "papers": [
+        "aman-2021",
+        "denk-2025"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 6 章",
+          "path": "read/part1-aging-mechanisms/06-mitochondrial-dysfunction.html"
+        }
+      ]
+    },
+    {
+      "id": "mitochondria",
+      "name": "线粒体",
+      "en": "Mitochondria",
+      "category": "mechanism",
+      "chapters": [
+        6
+      ],
+      "related": [
+        "oxidative-stress",
+        "mitophagy",
+        "genomic-instability",
+        "nad-plus"
+      ],
+      "definition": "细胞的能量工厂，通过氧化磷酸化产生 ATP，同时是活性氧的主要来源；拥有自己的线粒体 DNA。",
+      "graph": true,
+      "papers": [
+        "lopez-2013",
+        "harman-1956",
+        "trifunovic-2004",
+        "denk-2025",
+        "zhang-2016"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 6 章",
+          "path": "read/part1-aging-mechanisms/06-mitochondrial-dysfunction.html"
+        }
+      ]
+    },
+    {
+      "id": "oxidative-stress",
+      "name": "氧化应激与自由基理论",
+      "en": "Oxidative Stress",
+      "category": "mechanism",
+      "chapters": [
+        6
+      ],
+      "related": [
+        "mitochondria",
+        "genomic-instability",
+        "autophagy"
+      ],
+      "definition": "Harman 提出的理论认为自由基损伤导致衰老；后来研究修正为 ROS 也是信号分子，「彻底清除自由基」并非抗衰正道。",
+      "graph": true,
+      "papers": [
+        "harman-1956",
+        "trifunovic-2004"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 6 章",
+          "path": "read/part1-aging-mechanisms/06-mitochondrial-dysfunction.html"
+        }
+      ]
+    },
+    {
+      "id": "mtor",
+      "name": "mTOR",
+      "en": "Mechanistic Target of Rapamycin",
+      "category": "mechanism",
+      "chapters": [
+        7,
+        14,
+        16
+      ],
+      "related": [
+        "rapamycin",
+        "ampk",
+        "autophagy",
+        "insulin-igf1"
+      ],
+      "definition": "感知氨基酸和生长因子的激酶，促进生长与蛋白质合成、抑制自噬；雷帕霉素抑制 mTOR 可延长小鼠寿命。",
+      "graph": true,
+      "papers": [
+        "kennedy-lamming-2016",
+        "harrison-2009",
+        "mannick-2014",
+        "mannick-2018",
+        "barzilai-2016"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 7 章",
+          "path": "read/part1-aging-mechanisms/07-nutrient-sensing.html"
+        },
+        {
+          "label": "第 14 章",
+          "path": "read/part2-anti-aging-approaches/14-caloric-restriction-and-intermittent-fasting.html"
+        },
+        {
+          "label": "第 16 章",
+          "path": "read/part2-anti-aging-approaches/16-drug-interventions.html"
+        }
+      ]
+    },
+    {
+      "id": "ampk",
+      "name": "AMPK",
+      "en": "AMP-Activated Protein Kinase",
+      "category": "mechanism",
+      "chapters": [
+        7,
+        16
+      ],
+      "related": [
+        "mtor",
+        "metformin",
+        "exercise"
+      ],
+      "definition": "细胞的能量传感器，能量不足、运动和二甲双胍可激活它，促进分解代谢并抑制 mTOR。",
+      "graph": true,
+      "papers": [
+        "barzilai-2016"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 7 章",
+          "path": "read/part1-aging-mechanisms/07-nutrient-sensing.html"
+        },
+        {
+          "label": "第 16 章",
+          "path": "read/part2-anti-aging-approaches/16-drug-interventions.html"
+        }
+      ]
+    },
+    {
+      "id": "sirtuins",
+      "name": "Sirtuins",
+      "en": "Sirtuins",
+      "category": "mechanism",
+      "chapters": [
+        7,
+        17
+      ],
+      "related": [
+        "nad-plus",
+        "mitochondria",
+        "resveratrol"
+      ],
+      "definition": "依赖 NAD+ 的脱乙酰酶家族，参与代谢、DNA 修复和线粒体功能；SIRT6 过表达可延长雄性小鼠寿命。",
+      "graph": true,
+      "papers": [
+        "kanfi-2012",
+        "baur-2006"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 7 章",
+          "path": "read/part1-aging-mechanisms/07-nutrient-sensing.html"
+        },
+        {
+          "label": "第 17 章",
+          "path": "read/part2-anti-aging-approaches/17-nad-nmn-nr.html"
+        }
+      ]
+    },
+    {
+      "id": "insulin-igf1",
+      "name": "胰岛素 / IGF-1 信号",
+      "en": "Insulin/IGF-1 Signaling",
+      "category": "mechanism",
+      "chapters": [
+        7,
+        15
+      ],
+      "related": [
+        "mtor",
+        "protein-restriction",
+        "sirtuins"
+      ],
+      "definition": "从线虫到小鼠都影响寿命的营养感应通路；在人类中作用更复杂，不能简单认为「越低越好」。",
+      "graph": true,
+      "papers": [
+        "willcox-2008",
+        "levine-2014"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 7 章",
+          "path": "read/part1-aging-mechanisms/07-nutrient-sensing.html"
+        },
+        {
+          "label": "第 15 章",
+          "path": "read/part2-anti-aging-approaches/15-keto-low-carb-and-protein-restriction.html"
+        }
+      ]
+    },
+    {
+      "id": "cellular-senescence",
+      "name": "细胞衰老",
+      "en": "Cellular Senescence",
+      "category": "mechanism",
+      "chapters": [
+        8,
+        18
+      ],
+      "related": [
+        "sasp",
+        "inflammaging",
+        "senolytics",
+        "telomere"
+      ],
+      "definition": "细胞停止分裂但保持代谢活跃、对凋亡抵抗的状态；随年龄积累并分泌炎症因子，是拮抗性衰老标志。",
+      "graph": true,
+      "papers": [
+        "lopez-2013",
+        "hayflick-1961",
+        "bodnar-1998",
+        "baker-2011",
+        "baker-2016",
+        "zhu-2015",
+        "xu-2018",
+        "hickson-2019"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 8 章",
+          "path": "read/part1-aging-mechanisms/08-cellular-senescence-and-inflammation.html"
+        },
+        {
+          "label": "第 18 章",
+          "path": "read/part2-anti-aging-approaches/18-senolytics.html"
+        }
+      ]
+    },
+    {
+      "id": "sasp",
+      "name": "衰老相关分泌表型",
+      "en": "Senescence-Associated Secretory Phenotype (SASP)",
+      "category": "mechanism",
+      "chapters": [
+        8
+      ],
+      "related": [
+        "cellular-senescence",
+        "inflammaging",
+        "senolytics"
+      ],
+      "definition": "衰老细胞分泌的 IL-6、IL-8、MMP 等因子，造成局部和全身炎症、破坏组织微环境。",
+      "graph": true,
+      "papers": [
+        "franceschi-2000",
+        "zhu-2015"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 8 章",
+          "path": "read/part1-aging-mechanisms/08-cellular-senescence-and-inflammation.html"
+        }
+      ]
+    },
+    {
+      "id": "inflammaging",
+      "name": "炎症性衰老",
+      "en": "Inflammaging",
+      "category": "mechanism",
+      "chapters": [
+        8
+      ],
+      "related": [
+        "sasp",
+        "immunosenescence",
+        "cellular-senescence",
+        "chronic-stress"
+      ],
+      "definition": "老年人持续存在的低强度系统性炎症状态，与心血管病、糖尿病、衰弱和认知下降相关。",
+      "graph": true,
+      "papers": [
+        "lopez-2023",
+        "kennedy-2014",
+        "franceschi-2000",
+        "wastyk-2021"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 8 章",
+          "path": "read/part1-aging-mechanisms/08-cellular-senescence-and-inflammation.html"
+        }
+      ]
+    },
+    {
+      "id": "immunosenescence",
+      "name": "免疫衰老",
+      "en": "Immunosenescence",
+      "category": "mechanism",
+      "chapters": [
+        8
+      ],
+      "related": [
+        "inflammaging",
+        "chronic-stress",
+        "stem-cell-exhaustion"
+      ],
+      "definition": "胸腺萎缩、T 细胞多样性下降、对疫苗和感染应答变弱等免疫功能衰退现象。",
+      "graph": true,
+      "papers": [
+        "denk-2025",
+        "mannick-2014",
+        "mannick-2018",
+        "franceschi-2000",
+        "wastyk-2021",
+        "hachmo-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 8 章",
+          "path": "read/part1-aging-mechanisms/08-cellular-senescence-and-inflammation.html"
+        }
+      ]
+    },
+    {
+      "id": "stem-cell-exhaustion",
+      "name": "干细胞耗竭",
+      "en": "Stem Cell Exhaustion",
+      "category": "mechanism",
+      "chapters": [
+        9
+      ],
+      "related": [
+        "immunosenescence",
+        "inflammaging",
+        "stem-cell-therapy",
+        "partial-reprogramming"
+      ],
+      "definition": "成体干细胞数量或功能随年龄下降，导致组织修复和再生能力减弱。",
+      "graph": true,
+      "papers": [
+        "lopez-2013",
+        "goodell-rando-2015",
+        "brandhorst-2015",
+        "zhang-2016",
+        "conboy-2005"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 9 章",
+          "path": "read/part1-aging-mechanisms/09-stem-cell-exhaustion.html"
+        }
+      ]
+    },
+    {
+      "id": "gut-microbiome",
+      "name": "肠道菌群",
+      "en": "Gut Microbiome",
+      "category": "mechanism",
+      "chapters": [
+        10,
+        27
+      ],
+      "related": [
+        "dysbiosis",
+        "immunosenescence",
+        "inflammaging"
+      ],
+      "definition": "肠道内数量庞大的微生物群落，参与消化、维生素合成、免疫调节和屏障功能。",
+      "graph": true,
+      "papers": [
+        "lopez-2023",
+        "biagi-2016",
+        "wilmanski-2021",
+        "wastyk-2021",
+        "suez-2019"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 10 章",
+          "path": "read/part1-aging-mechanisms/10-gut-microbiome.html"
+        },
+        {
+          "label": "第 27 章",
+          "path": "read/part2-anti-aging-approaches/27-microbiome-interventions.html"
+        }
+      ]
+    },
+    {
+      "id": "dysbiosis",
+      "name": "菌群失调",
+      "en": "Dysbiosis",
+      "category": "mechanism",
+      "chapters": [
+        10
+      ],
+      "related": [
+        "gut-microbiome",
+        "inflammaging",
+        "immunosenescence"
+      ],
+      "definition": "肠道菌群多样性下降、有益菌减少、促炎菌增多；2023 年被列为新的衰老标志。",
+      "graph": true,
+      "papers": [
+        "lopez-2023",
+        "biagi-2016",
+        "wilmanski-2021",
+        "suez-2019"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 10 章",
+          "path": "read/part1-aging-mechanisms/10-gut-microbiome.html"
+        }
+      ]
+    },
+    {
+      "id": "glymphatic-system",
+      "name": "类淋巴系统",
+      "en": "Glymphatic System",
+      "category": "mechanism",
+      "chapters": [
+        11,
+        23
+      ],
+      "related": [
+        "sleep",
+        "brain-aging",
+        "circadian-rhythm"
+      ],
+      "definition": "大脑在睡眠期间通过脑脊液交换清除代谢废物（包括淀粉样蛋白）的系统；小鼠研究提示睡眠时清除效率更高。",
+      "graph": true,
+      "papers": [
+        "xie-2013"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 11 章",
+          "path": "read/part1-aging-mechanisms/11-how-the-brain-ages.html"
+        },
+        {
+          "label": "第 23 章",
+          "path": "read/part2-anti-aging-approaches/23-sleep-and-circadian-rhythm.html"
+        }
+      ]
+    },
+    {
+      "id": "caloric-restriction",
+      "name": "热量限制",
+      "en": "Caloric Restriction (CR)",
+      "category": "lifestyle",
+      "chapters": [
+        14
+      ],
+      "related": [
+        "intermittent-fasting",
+        "mtor",
+        "autophagy",
+        "sirtuins",
+        "blue-zones"
+      ],
+      "definition": "在无营养不良前提下长期减少总热量摄入 20%–40%；多种动物延寿，人类 CALERIE 试验改善代谢指标但缺寿命数据。",
+      "graph": true,
+      "papers": [
+        "colman-2009",
+        "kraus-2019",
+        "decabo-2019",
+        "liu-2022"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 14 章",
+          "path": "read/part2-anti-aging-approaches/14-caloric-restriction-and-intermittent-fasting.html"
+        }
+      ]
+    },
+    {
+      "id": "intermittent-fasting",
+      "name": "间歇性禁食",
+      "en": "Intermittent Fasting (IF)",
+      "category": "lifestyle",
+      "chapters": [
+        14
+      ],
+      "related": [
+        "caloric-restriction",
+        "autophagy",
+        "circadian-rhythm",
+        "ketogenic-diet"
+      ],
+      "definition": "在禁食与进食之间交替的进食时间安排，包括 16:8、5:2、隔日禁食和禁食模拟饮食；人体证据主要支持代谢改善。",
+      "graph": true,
+      "papers": [
+        "decabo-2019",
+        "liu-2022",
+        "brandhorst-2015"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 14 章",
+          "path": "read/part2-anti-aging-approaches/14-caloric-restriction-and-intermittent-fasting.html"
+        }
+      ]
+    },
+    {
+      "id": "ketogenic-diet",
+      "name": "生酮饮食",
+      "en": "Ketogenic Diet",
+      "category": "lifestyle",
+      "chapters": [
+        15
+      ],
+      "related": [
+        "intermittent-fasting",
+        "insulin-igf1",
+        "protein-restriction"
+      ],
+      "definition": "极低碳水、高脂肪、适量蛋白的饮食，使身体以酮体供能；小鼠延寿但人类长期证据不足且有血脂等风险。",
+      "graph": true,
+      "papers": [
+        "roberts-2017"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 15 章",
+          "path": "read/part2-anti-aging-approaches/15-keto-low-carb-and-protein-restriction.html"
+        }
+      ]
+    },
+    {
+      "id": "protein-restriction",
+      "name": "蛋白质限制",
+      "en": "Protein Restriction",
+      "category": "lifestyle",
+      "chapters": [
+        15
+      ],
+      "related": [
+        "insulin-igf1",
+        "mtor",
+        "ketogenic-diet"
+      ],
+      "definition": "减少蛋白质（尤其某些氨基酸）比例的饮食；动物延寿，人类观察性研究结论不一致，老年人不可盲目限制。",
+      "graph": true,
+      "papers": [
+        "levine-2014"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 15 章",
+          "path": "read/part2-anti-aging-approaches/15-keto-low-carb-and-protein-restriction.html"
+        }
+      ]
+    },
+    {
+      "id": "mediterranean-diet",
+      "name": "地中海饮食",
+      "en": "Mediterranean Diet",
+      "category": "lifestyle",
+      "chapters": [
+        25,
+        33
+      ],
+      "related": [
+        "caloric-restriction",
+        "ultra-processed-food",
+        "blue-zones"
+      ],
+      "definition": "以蔬菜、水果、豆类、全谷物、坚果、橄榄油、鱼为主的饮食模式；PREDIMED 试验显示可降低心血管事件。",
+      "graph": true,
+      "papers": [
+        "estruch-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 25 章",
+          "path": "read/part2-anti-aging-approaches/25-dietary-patterns.html"
+        },
+        {
+          "label": "第 33 章",
+          "path": "read/part3-how-to-live-longer/33-diet-prescription.html"
+        }
+      ]
+    },
+    {
+      "id": "ultra-processed-food",
+      "name": "超加工食品",
+      "en": "Ultra-processed Food",
+      "category": "lifestyle",
+      "chapters": [
+        25
+      ],
+      "related": [
+        "mediterranean-diet",
+        "protein-restriction"
+      ],
+      "definition": "经过复杂工业加工、含多种添加剂的食品；随机试验显示会让人吃得更多、体重增加。",
+      "graph": true,
+      "papers": [
+        "hall-2019"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 25 章",
+          "path": "read/part2-anti-aging-approaches/25-dietary-patterns.html"
+        }
+      ]
+    },
+    {
+      "id": "exercise",
+      "name": "运动",
+      "en": "Exercise",
+      "category": "lifestyle",
+      "chapters": [
+        21,
+        32
+      ],
+      "related": [
+        "resistance-training",
+        "mitophagy",
+        "ampk",
+        "sleep",
+        "social-connection"
+      ],
+      "definition": "对心血管、代谢、骨骼、肌肉、大脑和免疫都有益的干预；是证据最强、最便宜的「长寿药」。",
+      "graph": true,
+      "papers": [
+        "bischoff-2025",
+        "mandsager-2018",
+        "arem-2015",
+        "pahor-2014"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 21 章",
+          "path": "read/part2-anti-aging-approaches/21-exercise.html"
+        },
+        {
+          "label": "第 32 章",
+          "path": "read/part3-how-to-live-longer/32-exercise-prescription.html"
+        }
+      ]
+    },
+    {
+      "id": "resistance-training",
+      "name": "抗阻训练",
+      "en": "Resistance Training",
+      "category": "lifestyle",
+      "chapters": [
+        21,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "related": [
+        "exercise",
+        "frailty",
+        "protein-restriction"
+      ],
+      "definition": "对抗肌肉流失和骨密度下降的力量训练，每周至少 2 次；老年人应重点练下肢。",
+      "graph": true,
+      "papers": [
+        "pahor-2014"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 21 章",
+          "path": "read/part2-anti-aging-approaches/21-exercise.html"
+        },
+        {
+          "label": "第 39 章",
+          "path": "read/part4-age-specific-strategies/39-ages-20-35.html"
+        },
+        {
+          "label": "第 40 章",
+          "path": "read/part4-age-specific-strategies/40-ages-35-50.html"
+        },
+        {
+          "label": "第 41 章",
+          "path": "read/part4-age-specific-strategies/41-ages-50-65.html"
+        },
+        {
+          "label": "第 42 章",
+          "path": "read/part4-age-specific-strategies/42-ages-65-80.html"
+        },
+        {
+          "label": "第 43 章",
+          "path": "read/part4-age-specific-strategies/43-ages-80-plus.html"
+        },
+        {
+          "label": "第 44 章",
+          "path": "read/part4-age-specific-strategies/44-action-checklist-by-age.html"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "睡眠",
+      "en": "Sleep",
+      "category": "lifestyle",
+      "chapters": [
+        23,
+        34
+      ],
+      "related": [
+        "glymphatic-system",
+        "circadian-rhythm",
+        "chronic-stress",
+        "inflammaging"
+      ],
+      "definition": "每晚 7–9 小时的生理修复过程，影响代谢、免疫、认知和大脑废物清除；睡眠不足与多种疾病风险相关。",
+      "graph": true,
+      "papers": [
+        "xie-2013",
+        "cappuccio-2010",
+        "scheer-2009"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 23 章",
+          "path": "read/part2-anti-aging-approaches/23-sleep-and-circadian-rhythm.html"
+        },
+        {
+          "label": "第 34 章",
+          "path": "read/part3-how-to-live-longer/34-sleep-prescription.html"
+        }
+      ]
+    },
+    {
+      "id": "circadian-rhythm",
+      "name": "昼夜节律",
+      "en": "Circadian Rhythm",
+      "category": "lifestyle",
+      "chapters": [
+        23
+      ],
+      "related": [
+        "sleep",
+        "glymphatic-system",
+        "intermittent-fasting"
+      ],
+      "definition": "由光照等信号同步的身体内部约 24 小时节律，影响睡眠、激素、代谢和血压；轮班和夜间强光会扰乱它。",
+      "graph": true,
+      "papers": [
+        "scheer-2009"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 23 章",
+          "path": "read/part2-anti-aging-approaches/23-sleep-and-circadian-rhythm.html"
+        }
+      ]
+    },
+    {
+      "id": "chronic-stress",
+      "name": "慢性压力",
+      "en": "Chronic Stress",
+      "category": "lifestyle",
+      "chapters": [
+        24,
+        35
+      ],
+      "related": [
+        "inflammaging",
+        "telomere",
+        "sleep",
+        "social-connection"
+      ],
+      "definition": "长期、不可控的压力使皮质醇和交感神经持续活跃，促进高血压、胰岛素抵抗、炎症和细胞老化。",
+      "graph": true,
+      "papers": [
+        "blackburn-2015",
+        "epel-2004"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 24 章",
+          "path": "read/part2-anti-aging-approaches/24-psychology-social-connection-and-purpose.html"
+        },
+        {
+          "label": "第 35 章",
+          "path": "read/part3-how-to-live-longer/35-psychology-and-social-prescription.html"
+        }
+      ]
+    },
+    {
+      "id": "social-connection",
+      "name": "社会连接与孤独",
+      "en": "Social Connection & Loneliness",
+      "category": "lifestyle",
+      "chapters": [
+        24,
+        35
+      ],
+      "related": [
+        "chronic-stress",
+        "purpose-in-life",
+        "blue-zones",
+        "healthspan"
+      ],
+      "definition": "良好的社会关系与更高生存率相关；孤独和社会隔离与死亡风险升高相关。",
+      "graph": true,
+      "papers": [
+        "holt-lunstad-2010",
+        "steptoe-2013"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 24 章",
+          "path": "read/part2-anti-aging-approaches/24-psychology-social-connection-and-purpose.html"
+        },
+        {
+          "label": "第 35 章",
+          "path": "read/part3-how-to-live-longer/35-psychology-and-social-prescription.html"
+        }
+      ]
+    },
+    {
+      "id": "purpose-in-life",
+      "name": "目的感",
+      "en": "Purpose in Life / Ikigai",
+      "category": "lifestyle",
+      "chapters": [
+        24,
+        35
+      ],
+      "related": [
+        "social-connection",
+        "blue-zones",
+        "healthspan"
+      ],
+      "definition": "感到生活有意义、每天有值得起床的事情；观察性研究显示与较低死亡风险相关。",
+      "graph": true,
+      "papers": [
+        "hill-2014"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 24 章",
+          "path": "read/part2-anti-aging-approaches/24-psychology-social-connection-and-purpose.html"
+        },
+        {
+          "label": "第 35 章",
+          "path": "read/part3-how-to-live-longer/35-psychology-and-social-prescription.html"
+        }
+      ]
+    },
+    {
+      "id": "photoaging",
+      "name": "皮肤光老化",
+      "en": "Photoaging",
+      "category": "lifestyle",
+      "chapters": [
+        26
+      ],
+      "related": [
+        "oxidative-stress",
+        "healthspan"
+      ],
+      "definition": "长期紫外线照射导致的皮肤皱纹、色素斑和弹性纤维变性；防晒是证据最充分的皮肤抗衰措施。",
+      "graph": false,
+      "papers": [],
+      "chapter_links": [
+        {
+          "label": "第 26 章",
+          "path": "read/part2-anti-aging-approaches/26-environmental-exposures-and-skin-aging.html"
+        }
+      ]
+    },
+    {
+      "id": "air-pollution",
+      "name": "空气污染",
+      "en": "Air Pollution",
+      "category": "lifestyle",
+      "chapters": [
+        26,
+        38
+      ],
+      "related": [
+        "health-inequality",
+        "oxidative-stress"
+      ],
+      "definition": "PM2.5、臭氧等污染物与心血管病、肺癌和痴呆风险相关；属于可改变的环境风险因素。",
+      "graph": false,
+      "papers": [
+        "livingston-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 26 章",
+          "path": "read/part2-anti-aging-approaches/26-environmental-exposures-and-skin-aging.html"
+        },
+        {
+          "label": "第 38 章",
+          "path": "read/part3-how-to-live-longer/38-social-conditions-for-longevity.html"
+        }
+      ]
+    },
+    {
+      "id": "cold-exposure",
+      "name": "冷暴露",
+      "en": "Cold Exposure",
+      "category": "lifestyle",
+      "chapters": [
+        22
+      ],
+      "related": [
+        "mitochondria",
+        "exercise"
+      ],
+      "definition": "冷水浴、冷水游泳等短暂寒冷刺激可激活棕色脂肪和应激反应，但缺乏长期健康效果证据且有心血管风险。",
+      "graph": false,
+      "papers": [],
+      "chapter_links": [
+        {
+          "label": "第 22 章",
+          "path": "read/part2-anti-aging-approaches/22-cold-heat-light-oxygen.html"
+        }
+      ]
+    },
+    {
+      "id": "sauna",
+      "name": "桑拿",
+      "en": "Sauna",
+      "category": "lifestyle",
+      "chapters": [
+        22
+      ],
+      "related": [
+        "exercise",
+        "healthspan"
+      ],
+      "definition": "芬兰观察性研究显示频繁桑拿与较低心血管死亡相关；机制可能类似热应激，但为观察性证据。",
+      "graph": false,
+      "papers": [],
+      "chapter_links": [
+        {
+          "label": "第 22 章",
+          "path": "read/part2-anti-aging-approaches/22-cold-heat-light-oxygen.html"
+        }
+      ]
+    },
+    {
+      "id": "red-light",
+      "name": "红光 / 近红外光",
+      "en": "Red Light / Near-Infrared Therapy",
+      "category": "lifestyle",
+      "chapters": [
+        22
+      ],
+      "related": [
+        "photoaging",
+        "mitochondria"
+      ],
+      "definition": "局部光生物调节疗法，对皮肤等局部有一定证据，全身抗衰证据不足。",
+      "graph": false,
+      "papers": [],
+      "chapter_links": [
+        {
+          "label": "第 22 章",
+          "path": "read/part2-anti-aging-approaches/22-cold-heat-light-oxygen.html"
+        }
+      ]
+    },
+    {
+      "id": "hyperbaric-oxygen",
+      "name": "高压氧",
+      "en": "Hyperbaric Oxygen Therapy (HBOT)",
+      "category": "lifestyle",
+      "chapters": [
+        22
+      ],
+      "related": [
+        "telomere",
+        "rct"
+      ],
+      "definition": "用于减压病、一氧化碳中毒等的医疗手段；小样本研究提示端粒等指标变化，但不足以证明抗衰。",
+      "graph": false,
+      "papers": [
+        "hachmo-2020"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 22 章",
+          "path": "read/part2-anti-aging-approaches/22-cold-heat-light-oxygen.html"
+        }
+      ]
+    },
+    {
+      "id": "rapamycin",
+      "name": "雷帕霉素",
+      "en": "Rapamycin",
+      "category": "intervention",
+      "chapters": [
+        16
+      ],
+      "related": [
+        "mtor",
+        "autophagy",
+        "immunosenescence"
+      ],
+      "definition": "抑制 mTOR 的药物，在多种小鼠中延长寿命并改善免疫，但有免疫抑制、血糖升高等副作用，未获批用于抗衰。",
+      "graph": true,
+      "papers": [
+        "kennedy-lamming-2016",
+        "harrison-2009",
+        "mannick-2014",
+        "mannick-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 16 章",
+          "path": "read/part2-anti-aging-approaches/16-drug-interventions.html"
+        }
+      ]
+    },
+    {
+      "id": "metformin",
+      "name": "二甲双胍",
+      "en": "Metformin",
+      "category": "intervention",
+      "chapters": [
+        16
+      ],
+      "related": [
+        "ampk",
+        "mtor",
+        "insulin-igf1"
+      ],
+      "definition": "2 型糖尿病一线用药，通过激活 AMPK 等改善代谢；用于非糖尿病人群抗衰的证据仍不足，TAME 试验尚无结论。",
+      "graph": true,
+      "papers": [
+        "barzilai-2016"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 16 章",
+          "path": "read/part2-anti-aging-approaches/16-drug-interventions.html"
+        }
+      ]
+    },
+    {
+      "id": "nad-plus",
+      "name": "NAD+",
+      "en": "Nicotinamide Adenine Dinucleotide",
+      "category": "intervention",
+      "chapters": [
+        17
+      ],
+      "related": [
+        "nmn-nr",
+        "sirtuins",
+        "mitochondria"
+      ],
+      "definition": "能量代谢和 DNA 修复的必需辅酶，也是 sirtuins 的底物，随年龄下降；补充前体可升高 NAD+ 但临床获益未定。",
+      "graph": true,
+      "papers": [
+        "zhang-2016",
+        "yoshino-2021",
+        "martens-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 17 章",
+          "path": "read/part2-anti-aging-approaches/17-nad-nmn-nr.html"
+        }
+      ]
+    },
+    {
+      "id": "nmn-nr",
+      "name": "NMN / NR",
+      "en": "Nicotinamide Mononucleotide / Nicotinamide Riboside",
+      "category": "intervention",
+      "chapters": [
+        17
+      ],
+      "related": [
+        "nad-plus",
+        "sirtuins",
+        "rct"
+      ],
+      "definition": "NAD+ 的前体补充剂；人体试验显示可升高 NAD+、短期耐受性良好，但对代谢指标影响不一致且无寿命证据。",
+      "graph": true,
+      "papers": [
+        "zhang-2016",
+        "yoshino-2021",
+        "martens-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 17 章",
+          "path": "read/part2-anti-aging-approaches/17-nad-nmn-nr.html"
+        }
+      ]
+    },
+    {
+      "id": "senolytics",
+      "name": "衰老细胞清除剂",
+      "en": "Senolytics",
+      "category": "intervention",
+      "chapters": [
+        18
+      ],
+      "related": [
+        "cellular-senescence",
+        "sasp",
+        "autophagy"
+      ],
+      "definition": "通过抑制衰老细胞抗凋亡通路选择性清除衰老细胞的药物，如达沙替尼 + 槲皮素、fisetin、navitoclax；人体证据仍处早期。",
+      "graph": true,
+      "papers": [
+        "baker-2011",
+        "baker-2016",
+        "zhu-2015",
+        "xu-2018",
+        "hickson-2019"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 18 章",
+          "path": "read/part2-anti-aging-approaches/18-senolytics.html"
+        }
+      ]
+    },
+    {
+      "id": "resveratrol",
+      "name": "白藜芦醇",
+      "en": "Resveratrol",
+      "category": "intervention",
+      "chapters": [
+        20
+      ],
+      "related": [
+        "sirtuins",
+        "nad-plus",
+        "rct"
+      ],
+      "definition": "红酒和葡萄中的多酚，动物研究显示代谢益处，但人体试验结果不一致、无可靠抗衰证据。",
+      "graph": true,
+      "papers": [
+        "baur-2006"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 20 章",
+          "path": "read/part2-anti-aging-approaches/20-supplements-reviewed.html"
+        }
+      ]
+    },
+    {
+      "id": "spermidine",
+      "name": "亚精胺",
+      "en": "Spermidine",
+      "category": "intervention",
+      "chapters": [
+        20
+      ],
+      "related": [
+        "autophagy",
+        "proteostasis"
+      ],
+      "definition": "天然多胺，可诱导自噬；观察性研究显示膳食摄入较高者死亡率较低，但补充剂人体证据薄弱。",
+      "graph": true,
+      "papers": [
+        "madeo-2018"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 20 章",
+          "path": "read/part2-anti-aging-approaches/20-supplements-reviewed.html"
+        }
+      ]
+    },
+    {
+      "id": "stem-cell-therapy",
+      "name": "干细胞疗法",
+      "en": "Stem Cell Therapy",
+      "category": "intervention",
+      "chapters": [
+        9,
+        28
+      ],
+      "related": [
+        "stem-cell-exhaustion",
+        "partial-reprogramming",
+        "young-plasma"
+      ],
+      "definition": "造血干细胞移植等有明确适应证；健康人输注干细胞抗衰老缺乏随机对照证据且有风险。",
+      "graph": true,
+      "papers": [
+        "goodell-rando-2015",
+        "takahashi-2006"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 9 章",
+          "path": "read/part1-aging-mechanisms/09-stem-cell-exhaustion.html"
+        },
+        {
+          "label": "第 28 章",
+          "path": "read/part2-anti-aging-approaches/28-frontier-technologies.html"
+        }
+      ]
+    },
+    {
+      "id": "partial-reprogramming",
+      "name": "表观遗传重编程",
+      "en": "Partial Reprogramming",
+      "category": "intervention",
+      "chapters": [
+        28
+      ],
+      "related": [
+        "yamanaka-factors",
+        "epigenetic-clock",
+        "stem-cell-therapy"
+      ],
+      "definition": "用山中因子等短暂「部分重编程」衰老细胞、改善衰老表型的策略，动物实验显示潜力，但存在致癌等风险，未用于人类抗衰。",
+      "graph": true,
+      "papers": [
+        "takahashi-2006",
+        "ocampo-2016",
+        "lu-2020",
+        "yang-2023"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 28 章",
+          "path": "read/part2-anti-aging-approaches/28-frontier-technologies.html"
+        }
+      ]
+    },
+    {
+      "id": "yamanaka-factors",
+      "name": "山中因子",
+      "en": "Yamanaka Factors",
+      "category": "intervention",
+      "chapters": [
+        28
+      ],
+      "related": [
+        "partial-reprogramming",
+        "stem-cell-therapy"
+      ],
+      "definition": "Oct4、Sox2、Klf4、c-Myc 四个转录因子，可把成体细胞重编程为多能干细胞；也用于部分重编程研究。",
+      "graph": true,
+      "papers": [
+        "takahashi-2006",
+        "ocampo-2016"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 28 章",
+          "path": "read/part2-anti-aging-approaches/28-frontier-technologies.html"
+        }
+      ]
+    },
+    {
+      "id": "young-plasma",
+      "name": "年轻血浆",
+      "en": "Young Plasma",
+      "category": "intervention",
+      "chapters": [
+        28,
+        45
+      ],
+      "related": [
+        "partial-reprogramming",
+        "stem-cell-therapy"
+      ],
+      "definition": "输注年轻供体血浆或血浆置换的「抗衰」做法；动物研究结果复杂，人类无证据且有风险。",
+      "graph": true,
+      "papers": [
+        "conboy-2005",
+        "villeda-2011"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 28 章",
+          "path": "read/part2-anti-aging-approaches/28-frontier-technologies.html"
+        },
+        {
+          "label": "第 45 章",
+          "path": "read/part5-wealth-and-longevity/45-how-the-rich-anti-age.html"
+        }
+      ]
+    },
+    {
+      "id": "hormone-therapy",
+      "name": "激素替代与「抗衰针」",
+      "en": "Hormone Therapy & Anti-aging Injections",
+      "category": "intervention",
+      "chapters": [
+        19
+      ],
+      "related": [
+        "evidence-levels",
+        "rct"
+      ],
+      "definition": "包括生长激素、睾酮、雌激素、DHEA、胸腺肽及各种「抗衰针」；有明确适应证时是药物，健康人用于抗衰缺乏证据且有风险。",
+      "graph": true,
+      "papers": [
+        "rudman-1990",
+        "liu-2007"
+      ],
+      "chapter_links": [
+        {
+          "label": "第 19 章",
+          "path": "read/part2-anti-aging-approaches/19-hormones-peptides-and-anti-aging-shots.html"
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "id": "lopez-2013",
+      "year": 2013,
+      "title": "The hallmarks of aging",
+      "authors": "López-Otín C, Blasco MA, Partridge L, Serrano M, Kroemer G",
+      "journal": "Cell",
+      "details": "153(6), 1194–1217",
+      "doi": "10.1016/j.cell.2013.05.039",
+      "topic": "hallmarks",
+      "concepts": [
+        "hallmarks",
+        "genomic-instability",
+        "telomere",
+        "epigenetic-clock",
+        "proteostasis",
+        "mitochondria",
+        "cellular-senescence",
+        "stem-cell-exhaustion"
+      ],
+      "note": "提出 9 个衰老标志，成为衰老生物学最常被引用的框架之一。",
+      "url": "https://doi.org/10.1016/j.cell.2013.05.039"
+    },
+    {
+      "id": "lopez-2023",
+      "year": 2023,
+      "title": "Hallmarks of aging: An expanding universe",
+      "authors": "López-Otín C, Blasco MA, Partridge L, Serrano M, Kroemer G",
+      "journal": "Cell",
+      "details": "186(2), 243–278",
+      "doi": "10.1016/j.cell.2022.11.001",
+      "topic": "hallmarks",
+      "concepts": [
+        "hallmarks",
+        "inflammaging",
+        "dysbiosis",
+        "autophagy",
+        "gut-microbiome"
+      ],
+      "note": "把标志扩展为 12 个，新增慢性炎症、菌群失调和巨自噬障碍。",
+      "url": "https://doi.org/10.1016/j.cell.2022.11.001"
+    },
+    {
+      "id": "kennedy-2014",
+      "year": 2014,
+      "title": "Geroscience: Linking aging to chronic disease",
+      "authors": "Kennedy BK, Berger SL, Brunet A, et al.",
+      "journal": "Cell",
+      "details": "159(4), 709–713",
+      "doi": "10.1016/j.cell.2014.10.039",
+      "topic": "hallmarks",
+      "concepts": [
+        "geroscience",
+        "healthspan",
+        "inflammaging"
+      ],
+      "note": "提出「老年科学」框架：把衰老视为多种慢性病的共同上游。",
+      "url": "https://doi.org/10.1016/j.cell.2014.10.039"
+    },
+    {
+      "id": "partridge-2018",
+      "year": 2018,
+      "title": "Facing up to the global challenges of ageing",
+      "authors": "Partridge L, Deelen J, Slagboom PE",
+      "journal": "Nature",
+      "details": "561(7721), 45–56",
+      "doi": "10.1038/s41586-018-0457-8",
+      "topic": "hallmarks",
+      "concepts": [
+        "healthspan",
+        "geroscience",
+        "compression-of-morbidity"
+      ],
+      "note": "综述人口老龄化带来的健康挑战与延缓衰老的研究方向。",
+      "url": "https://doi.org/10.1038/s41586-018-0457-8"
+    },
+    {
+      "id": "moqri-2023",
+      "year": 2023,
+      "title": "Biomarkers of aging for the identification and evaluation of longevity interventions",
+      "authors": "Moqri M, Herzog C, Poganik JR, et al.",
+      "journal": "Cell",
+      "details": "186(18), 3758–3775",
+      "doi": "10.1016/j.cell.2023.08.003",
+      "topic": "hallmarks",
+      "concepts": [
+        "biological-age",
+        "surrogate-endpoint",
+        "evidence-levels",
+        "epigenetic-clock"
+      ],
+      "note": "提出衰老生物标志物的分类、验证标准与临床应用框架。",
+      "url": "https://doi.org/10.1016/j.cell.2023.08.003"
+    },
+    {
+      "id": "kirkwood-2000",
+      "year": 2000,
+      "title": "Why do we age?",
+      "authors": "Kirkwood TBL, Austad SN",
+      "journal": "Nature",
+      "details": "408(6809), 233–238",
+      "doi": "10.1038/35041682",
+      "topic": "hallmarks",
+      "concepts": [
+        "evolution-theories",
+        "hallmarks"
+      ],
+      "note": "从进化角度解释衰老为什么普遍存在。",
+      "url": "https://doi.org/10.1038/35041682"
+    },
+    {
+      "id": "hayflick-1961",
+      "year": 1961,
+      "title": "The serial cultivation of human diploid cell strains",
+      "authors": "Hayflick L, Moorhead PS",
+      "journal": "Experimental Cell Research",
+      "details": "25, 585–621",
+      "doi": "10.1016/0014-4827(61)90192-6",
+      "topic": "genome-epigenetics",
+      "concepts": [
+        "telomere",
+        "cellular-senescence"
+      ],
+      "note": "发现正常人体细胞分裂次数存在极限（海弗利克极限）。",
+      "url": "https://doi.org/10.1016/0014-4827(61)90192-6"
+    },
+    {
+      "id": "bodnar-1998",
+      "year": 1998,
+      "title": "Extension of life-span by introduction of telomerase into normal human cells",
+      "authors": "Bodnar AG, Ouellette M, Frolkis M, et al.",
+      "journal": "Science",
+      "details": "279(5349), 349–352",
+      "doi": "10.1126/science.279.5349.349",
+      "topic": "genome-epigenetics",
+      "concepts": [
+        "telomerase",
+        "telomere",
+        "cellular-senescence"
+      ],
+      "note": "把端粒酶导入正常人体细胞可延长其体外寿命。",
+      "url": "https://doi.org/10.1126/science.279.5349.349"
+    },
+    {
+      "id": "blackburn-2015",
+      "year": 2015,
+      "title": "Human telomere biology: A contributory and interactive factor in aging, disease risks, and protection",
+      "authors": "Blackburn EH, Epel ES, Lin J",
+      "journal": "Science",
+      "details": "350(6265), 1193–1198",
+      "doi": "10.1126/science.aab3389",
+      "topic": "genome-epigenetics",
+      "concepts": [
+        "telomere",
+        "chronic-stress",
+        "healthspan"
+      ],
+      "note": "综述人类端粒生物学及其与疾病、压力和保护因素的关系。",
+      "url": "https://doi.org/10.1126/science.aab3389"
+    },
+    {
+      "id": "horvath-2013",
+      "year": 2013,
+      "title": "DNA methylation age of human tissues and cell types",
+      "authors": "Horvath S",
+      "journal": "Genome Biology",
+      "details": "14(10), R115",
+      "doi": "10.1186/gb-2013-14-10-r115",
+      "topic": "genome-epigenetics",
+      "concepts": [
+        "epigenetic-clock",
+        "dna-methylation",
+        "biological-age"
+      ],
+      "note": "提出多组织的 Horvath 表观遗传时钟。",
+      "url": "https://doi.org/10.1186/gb-2013-14-10-r115"
+    },
+    {
+      "id": "levine-2018",
+      "year": 2018,
+      "title": "An epigenetic biomarker of aging for lifespan and healthspan",
+      "authors": "Levine ME, Lu AT, Quach A, et al.",
+      "journal": "Aging",
+      "details": "10(4), 573–591",
+      "doi": "10.18632/aging.101414",
+      "topic": "genome-epigenetics",
+      "concepts": [
+        "epigenetic-clock",
+        "biological-age",
+        "healthspan"
+      ],
+      "note": "提出 PhenoAge 时钟，与死亡率和疾病风险关联更强。",
+      "url": "https://doi.org/10.18632/aging.101414"
+    },
+    {
+      "id": "lu-2019",
+      "year": 2019,
+      "title": "DNA methylation GrimAge strongly predicts lifespan and healthspan",
+      "authors": "Lu AT, Quach A, Wilson JG, et al.",
+      "journal": "Aging",
+      "details": "11(2), 303–327",
+      "doi": "10.18632/aging.101684",
+      "topic": "genome-epigenetics",
+      "concepts": [
+        "epigenetic-clock",
+        "biological-age"
+      ],
+      "note": "提出 GrimAge 时钟，纳入血浆蛋白替代指标与吸烟量。",
+      "url": "https://doi.org/10.18632/aging.101684"
+    },
+    {
+      "id": "belsky-2022",
+      "year": 2022,
+      "title": "DunedinPACE, a DNA methylation algorithm to quantify the pace of aging",
+      "authors": "Belsky DW, Caspi A, Corcoran DL, et al.",
+      "journal": "eLife",
+      "details": "11, e73420",
+      "doi": "10.7554/eLife.73420",
+      "topic": "genome-epigenetics",
+      "concepts": [
+        "epigenetic-clock",
+        "biological-age"
+      ],
+      "note": "估计「老得有多快」而非「老了多少岁」的甲基化指标。",
+      "url": "https://doi.org/10.7554/eLife.73420"
+    },
+    {
+      "id": "hartl-2011",
+      "year": 2011,
+      "title": "Molecular chaperones in protein folding and proteostasis",
+      "authors": "Hartl FU, Bracher A, Hayer-Hartl M",
+      "journal": "Nature",
+      "details": "475(7356), 324–332",
+      "doi": "10.1038/nature10317",
+      "topic": "proteostasis-mitochondria",
+      "concepts": [
+        "proteostasis"
+      ],
+      "note": "综述分子伴侣如何帮助蛋白质折叠并维持蛋白质稳态。",
+      "url": "https://doi.org/10.1038/nature10317"
+    },
+    {
+      "id": "mizushima-2011",
+      "year": 2011,
+      "title": "Autophagy: Renovation of cells and tissues",
+      "authors": "Mizushima N, Komatsu M",
+      "journal": "Cell",
+      "details": "147(4), 728–741",
+      "doi": "10.1016/j.cell.2011.10.026",
+      "topic": "proteostasis-mitochondria",
+      "concepts": [
+        "autophagy",
+        "proteostasis"
+      ],
+      "note": "综述自噬的分子机制及其在细胞、组织更新中的作用。",
+      "url": "https://doi.org/10.1016/j.cell.2011.10.026"
+    },
+    {
+      "id": "aman-2021",
+      "year": 2021,
+      "title": "Autophagy in healthy aging and disease",
+      "authors": "Aman Y, Schmauck-Medina T, Hansen M, et al.",
+      "journal": "Nature Aging",
+      "details": "1(8), 634–650",
+      "topic": "proteostasis-mitochondria",
+      "concepts": [
+        "autophagy",
+        "mitophagy",
+        "healthspan"
+      ],
+      "note": "综述自噬在健康衰老和疾病中的作用及干预前景。",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Autophagy%20in%20healthy%20aging%20and%20disease"
+    },
+    {
+      "id": "harman-1956",
+      "year": 1956,
+      "title": "Aging: A theory based on free radical and radiation chemistry",
+      "authors": "Harman D",
+      "journal": "Journal of Gerontology",
+      "details": "11(3), 298–300",
+      "doi": "10.1093/geronj/11.3.298",
+      "topic": "proteostasis-mitochondria",
+      "concepts": [
+        "oxidative-stress",
+        "mitochondria"
+      ],
+      "note": "提出衰老的自由基理论。",
+      "url": "https://doi.org/10.1093/geronj/11.3.298"
+    },
+    {
+      "id": "trifunovic-2004",
+      "year": 2004,
+      "title": "Premature ageing in mice expressing defective mitochondrial DNA polymerase",
+      "authors": "Trifunovic A, Wredenberg A, Falkenberg M, et al.",
+      "journal": "Nature",
+      "details": "429(6990), 417–423",
+      "doi": "10.1038/nature02517",
+      "topic": "proteostasis-mitochondria",
+      "concepts": [
+        "mitochondria",
+        "oxidative-stress"
+      ],
+      "note": "线粒体 DNA 突变累积会加速小鼠衰老表型。",
+      "url": "https://doi.org/10.1038/nature02517"
+    },
+    {
+      "id": "denk-2025",
+      "year": 2025,
+      "title": "Effect of the mitophagy inducer urolithin A on age-related immune decline: a randomized, placebo-controlled trial",
+      "authors": "Denk D, et al.",
+      "journal": "Nature Aging",
+      "details": "5, 2309–2322",
+      "doi": "10.1038/s43587-025-00996-x",
+      "topic": "proteostasis-mitochondria",
+      "concepts": [
+        "mitophagy",
+        "immunosenescence",
+        "mitochondria",
+        "rct"
+      ],
+      "note": "2025 年随机对照试验：尿石素 A 改善中年人的免疫细胞线粒体与衰老指标。",
+      "url": "https://doi.org/10.1038/s43587-025-00996-x"
+    },
+    {
+      "id": "kennedy-lamming-2016",
+      "year": 2016,
+      "title": "The mechanistic target of rapamycin: The grand conductor of metabolism and aging",
+      "authors": "Kennedy BK, Lamming DW",
+      "journal": "Cell Metabolism",
+      "details": "23(6), 990–1003",
+      "doi": "10.1016/j.cmet.2016.05.009",
+      "topic": "nutrient-sensing",
+      "concepts": [
+        "mtor",
+        "rapamycin",
+        "autophagy"
+      ],
+      "note": "综述 mTOR 在代谢与衰老中的核心作用。",
+      "url": "https://doi.org/10.1016/j.cmet.2016.05.009"
+    },
+    {
+      "id": "harrison-2009",
+      "year": 2009,
+      "title": "Rapamycin fed late in life extends lifespan in genetically heterogeneous mice",
+      "authors": "Harrison DE, Strong R, Sharp ZD, et al.",
+      "journal": "Nature",
+      "details": "460(7253), 392–395",
+      "doi": "10.1038/nature08221",
+      "topic": "nutrient-sensing",
+      "concepts": [
+        "rapamycin",
+        "mtor"
+      ],
+      "note": "在小鼠老年期开始喂食雷帕霉素仍可延长寿命。",
+      "url": "https://doi.org/10.1038/nature08221"
+    },
+    {
+      "id": "mannick-2014",
+      "year": 2014,
+      "title": "mTOR inhibition improves immune function in the elderly",
+      "authors": "Mannick JB, Del Giudice G, Lattanzi M, et al.",
+      "journal": "Science Translational Medicine",
+      "details": "6(268), 268ra179",
+      "doi": "10.1126/scitranslmed.3009892",
+      "topic": "nutrient-sensing",
+      "concepts": [
+        "mtor",
+        "rapamycin",
+        "immunosenescence"
+      ],
+      "note": "短期依维莫司改善老年人疫苗应答。",
+      "url": "https://doi.org/10.1126/scitranslmed.3009892"
+    },
+    {
+      "id": "mannick-2018",
+      "year": 2018,
+      "title": "TORC1 inhibition enhances immune function and reduces infections in the elderly",
+      "authors": "Mannick JB, Morris M, Hockey H-P, et al.",
+      "journal": "Science Translational Medicine",
+      "details": "10(449), eaaq1564",
+      "doi": "10.1126/scitranslmed.aaq1564",
+      "topic": "nutrient-sensing",
+      "concepts": [
+        "mtor",
+        "rapamycin",
+        "immunosenescence"
+      ],
+      "note": "TORC1 抑制剂降低老年人呼吸道感染发生率。",
+      "url": "https://doi.org/10.1126/scitranslmed.aaq1564"
+    },
+    {
+      "id": "kanfi-2012",
+      "year": 2012,
+      "title": "The sirtuin SIRT6 regulates lifespan in male mice",
+      "authors": "Kanfi Y, Naiman S, Amir G, et al.",
+      "journal": "Nature",
+      "details": "483(7388), 218–221",
+      "doi": "10.1038/nature10815",
+      "topic": "nutrient-sensing",
+      "concepts": [
+        "sirtuins"
+      ],
+      "note": "SIRT6 过表达可延长雄性小鼠寿命。",
+      "url": "https://doi.org/10.1038/nature10815"
+    },
+    {
+      "id": "willcox-2008",
+      "year": 2008,
+      "title": "FOXO3A genotype is strongly associated with human longevity",
+      "authors": "Willcox BJ, Donlon TA, He Q, et al.",
+      "journal": "PNAS",
+      "details": "105(37), 13987–13992",
+      "doi": "10.1073/pnas.0801030105",
+      "topic": "nutrient-sensing",
+      "concepts": [
+        "insulin-igf1"
+      ],
+      "note": "FOXO3 基因变异与人类长寿相关。",
+      "url": "https://doi.org/10.1073/pnas.0801030105"
+    },
+    {
+      "id": "baker-2011",
+      "year": 2011,
+      "title": "Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders",
+      "authors": "Baker DJ, Wijshake T, Tchkonia T, et al.",
+      "journal": "Nature",
+      "details": "479(7372), 232–236",
+      "doi": "10.1038/nature10600",
+      "topic": "senescence-inflammation-stem",
+      "concepts": [
+        "cellular-senescence",
+        "senolytics"
+      ],
+      "note": "在转基因小鼠中清除衰老细胞可延缓多种衰老表型。",
+      "url": "https://doi.org/10.1038/nature10600"
+    },
+    {
+      "id": "baker-2016",
+      "year": 2016,
+      "title": "Naturally occurring p16Ink4a-positive cells shorten healthy lifespan",
+      "authors": "Baker DJ, Childs BG, Durik M, et al.",
+      "journal": "Nature",
+      "details": "530(7589), 184–189",
+      "doi": "10.1038/nature16932",
+      "topic": "senescence-inflammation-stem",
+      "concepts": [
+        "cellular-senescence",
+        "senolytics",
+        "healthspan"
+      ],
+      "note": "自然积累的衰老细胞会缩短健康寿命。",
+      "url": "https://doi.org/10.1038/nature16932"
+    },
+    {
+      "id": "franceschi-2000",
+      "year": 2000,
+      "title": "Inflamm-aging: An evolutionary perspective on immunosenescence",
+      "authors": "Franceschi C, Bonafè M, Valensin S, et al.",
+      "journal": "Annals of the New York Academy of Sciences",
+      "details": "908, 244–254",
+      "doi": "10.1111/j.1749-6632.2000.tb06651.x",
+      "topic": "senescence-inflammation-stem",
+      "concepts": [
+        "inflammaging",
+        "immunosenescence",
+        "sasp"
+      ],
+      "note": "提出「炎症性衰老」概念及其与免疫衰老的关系。",
+      "url": "https://doi.org/10.1111/j.1749-6632.2000.tb06651.x"
+    },
+    {
+      "id": "zhu-2015",
+      "year": 2015,
+      "title": "The Achilles' heel of senescent cells: From transcriptome to senolytic drugs",
+      "authors": "Zhu Y, Tchkonia T, Fuhrmann-Stroissnigg H, et al.",
+      "journal": "Aging Cell",
+      "details": "14(4), 644–658",
+      "doi": "10.1111/acel.12344",
+      "topic": "senescence-inflammation-stem",
+      "concepts": [
+        "senolytics",
+        "cellular-senescence",
+        "sasp"
+      ],
+      "note": "从转录组发现衰老细胞的抗凋亡弱点，并筛选出 senolytics。",
+      "url": "https://doi.org/10.1111/acel.12344"
+    },
+    {
+      "id": "xu-2018",
+      "year": 2018,
+      "title": "Senolytics improve physical function and increase lifespan in old age",
+      "authors": "Xu M, Pirtskhalava T, Farr JN, et al.",
+      "journal": "Nature Medicine",
+      "details": "24(8), 1246–1256",
+      "doi": "10.1038/s41591-018-0092-9",
+      "topic": "senescence-inflammation-stem",
+      "concepts": [
+        "senolytics",
+        "cellular-senescence",
+        "healthspan"
+      ],
+      "note": "间歇使用 senolytics 改善老年小鼠运动功能并延长寿命。",
+      "url": "https://doi.org/10.1038/s41591-018-0092-9"
+    },
+    {
+      "id": "hickson-2019",
+      "year": 2019,
+      "title": "Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease",
+      "authors": "Hickson LTJ, Langhi Prata LGP, Bobart SA, et al.",
+      "journal": "EBioMedicine",
+      "details": "47, 446–456",
+      "doi": "10.1016/j.ebiom.2019.08.069",
+      "topic": "senescence-inflammation-stem",
+      "concepts": [
+        "senolytics",
+        "cellular-senescence"
+      ],
+      "note": "首个报告 senolytics 在人体中降低衰老标志物的小型试验。",
+      "url": "https://doi.org/10.1016/j.ebiom.2019.08.069"
+    },
+    {
+      "id": "goodell-rando-2015",
+      "year": 2015,
+      "title": "Stem cells and healthy aging",
+      "authors": "Goodell MA, Rando TA",
+      "journal": "Science",
+      "details": "350(6265), 1199–1204",
+      "doi": "10.1126/science.aab3388",
+      "topic": "senescence-inflammation-stem",
+      "concepts": [
+        "stem-cell-exhaustion",
+        "stem-cell-therapy",
+        "healthspan"
+      ],
+      "note": "综述干细胞在健康老龄化中的作用与耗竭机制。",
+      "url": "https://doi.org/10.1126/science.aab3388"
+    },
+    {
+      "id": "biagi-2016",
+      "year": 2016,
+      "title": "Gut microbiota and extreme longevity",
+      "authors": "Biagi E, Franceschi C, Rampelli S, et al.",
+      "journal": "Current Biology",
+      "details": "26(11), 1480–1485",
+      "doi": "10.1016/j.cub.2016.04.074",
+      "topic": "microbiome-brain",
+      "concepts": [
+        "gut-microbiome",
+        "dysbiosis",
+        "blue-zones"
+      ],
+      "note": "百岁老人肠道菌群组成与年轻人明显不同。",
+      "url": "https://doi.org/10.1016/j.cub.2016.04.074"
+    },
+    {
+      "id": "wilmanski-2021",
+      "year": 2021,
+      "title": "Gut microbiome pattern reflects healthy ageing and predicts survival in humans",
+      "authors": "Wilmanski T, Diener C, Rappaport N, et al.",
+      "journal": "Nature Metabolism",
+      "details": "3(2), 274–286",
+      "doi": "10.1038/s42255-021-00348-0",
+      "topic": "microbiome-brain",
+      "concepts": [
+        "gut-microbiome",
+        "biological-age",
+        "dysbiosis"
+      ],
+      "note": "菌群特征与健康老龄化模式和生存率相关。",
+      "url": "https://doi.org/10.1038/s42255-021-00348-0"
+    },
+    {
+      "id": "wastyk-2021",
+      "year": 2021,
+      "title": "Gut-microbiota-targeted diets modulate human immune status",
+      "authors": "Wastyk HC, Fragiadakis GK, Perelman D, et al.",
+      "journal": "Cell",
+      "details": "184(16), 4137–4153.e14",
+      "doi": "10.1016/j.cell.2021.06.019",
+      "topic": "microbiome-brain",
+      "concepts": [
+        "gut-microbiome",
+        "immunosenescence",
+        "inflammaging"
+      ],
+      "note": "高发酵食品饮食增加菌群多样性并降低炎症指标。",
+      "url": "https://doi.org/10.1016/j.cell.2021.06.019"
+    },
+    {
+      "id": "suez-2019",
+      "year": 2019,
+      "title": "The pros, cons, and many unknowns of probiotics",
+      "authors": "Suez J, Zmora N, Segal E, Elinav E",
+      "journal": "Nature Medicine",
+      "details": "25(5), 716–729",
+      "doi": "10.1038/s41591-019-0439-x",
+      "topic": "microbiome-brain",
+      "concepts": [
+        "gut-microbiome",
+        "dysbiosis",
+        "evidence-levels"
+      ],
+      "note": "系统评估益生菌的收益、风险与未知数。",
+      "url": "https://doi.org/10.1038/s41591-019-0439-x"
+    },
+    {
+      "id": "xie-2013",
+      "year": 2013,
+      "title": "Sleep drives metabolite clearance from the adult brain",
+      "authors": "Xie L, Kang H, Xu Q, et al.",
+      "journal": "Science",
+      "details": "342(6156), 373–377",
+      "doi": "10.1126/science.1241224",
+      "topic": "microbiome-brain",
+      "concepts": [
+        "glymphatic-system",
+        "sleep",
+        "brain-aging"
+      ],
+      "note": "发现小鼠睡眠期间大脑类淋巴系统清除代谢废物增强。",
+      "url": "https://doi.org/10.1126/science.1241224"
+    },
+    {
+      "id": "livingston-2020",
+      "year": 2020,
+      "title": "Dementia prevention, intervention, and care: 2020 report of the Lancet Commission",
+      "authors": "Livingston G, Huntley J, Sommerlad A, et al.",
+      "journal": "The Lancet",
+      "details": "396(10248), 413–446",
+      "doi": "10.1016/S0140-6736(20)30367-6",
+      "topic": "microbiome-brain",
+      "concepts": [
+        "brain-aging",
+        "social-determinants",
+        "air-pollution"
+      ],
+      "note": "估计约 40% 的痴呆与 12 个可改变风险因素有关。",
+      "url": "https://doi.org/10.1016/S0140-6736(20)30367-6"
+    },
+    {
+      "id": "livingston-2024",
+      "year": 2024,
+      "title": "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission",
+      "authors": "Livingston G, Huntley J, Liu KY, et al.",
+      "journal": "The Lancet",
+      "details": "404(10452), 572–628",
+      "doi": "10.1016/S0140-6736(24)01296-0",
+      "topic": "microbiome-brain",
+      "concepts": [
+        "brain-aging",
+        "social-determinants"
+      ],
+      "note": "2024 年更新，增加视力下降与高 LDL 胆固醇两个风险因素。",
+      "url": "https://doi.org/10.1016/S0140-6736(24)01296-0"
+    },
+    {
+      "id": "colman-2009",
+      "year": 2009,
+      "title": "Caloric restriction delays disease onset and mortality in rhesus monkeys",
+      "authors": "Colman RJ, Anderson RM, Johnson SC, et al.",
+      "journal": "Science",
+      "details": "325(5937), 201–204",
+      "doi": "10.1126/science.1173635",
+      "topic": "diet-fasting",
+      "concepts": [
+        "caloric-restriction"
+      ],
+      "note": "恒河猴长期热量限制降低年龄相关疾病发病率和死亡率。",
+      "url": "https://doi.org/10.1126/science.1173635"
+    },
+    {
+      "id": "kraus-2019",
+      "year": 2019,
+      "title": "2 years of calorie restriction and cardiometabolic risk (CALERIE): Exploratory outcomes of a multicentre, phase 2, randomised controlled trial",
+      "authors": "Kraus WE, Bhapkar M, Huffman KM, et al.",
+      "journal": "The Lancet Diabetes & Endocrinology",
+      "details": "7(9), 673–683",
+      "doi": "10.1016/S2213-8587(19)30151-2",
+      "topic": "diet-fasting",
+      "concepts": [
+        "caloric-restriction",
+        "rct"
+      ],
+      "note": "CALERIE 2 年随机试验：热量限制改善多项心血管代谢风险指标。",
+      "url": "https://doi.org/10.1016/S2213-8587(19)30151-2"
+    },
+    {
+      "id": "decabo-2019",
+      "year": 2019,
+      "title": "Effects of intermittent fasting on health, aging, and disease",
+      "authors": "de Cabo R, Mattson MP",
+      "journal": "New England Journal of Medicine",
+      "details": "381(26), 2541–2551",
+      "doi": "10.1056/NEJMra1905136",
+      "topic": "diet-fasting",
+      "concepts": [
+        "intermittent-fasting",
+        "caloric-restriction",
+        "autophagy"
+      ],
+      "note": "综述间歇性禁食对健康、衰老和疾病的影响。",
+      "url": "https://doi.org/10.1056/NEJMra1905136"
+    },
+    {
+      "id": "liu-2022",
+      "year": 2022,
+      "title": "Calorie restriction with or without time-restricted eating in weight loss",
+      "authors": "Liu D, Huang Y, Huang C, et al.",
+      "journal": "New England Journal of Medicine",
+      "details": "386(16), 1495–1504",
+      "doi": "10.1056/NEJMoa2114833",
+      "topic": "diet-fasting",
+      "concepts": [
+        "intermittent-fasting",
+        "caloric-restriction",
+        "rct"
+      ],
+      "note": "随机试验：限时进食本身未在热量限制之外带来额外减重获益。",
+      "url": "https://doi.org/10.1056/NEJMoa2114833"
+    },
+    {
+      "id": "brandhorst-2015",
+      "year": 2015,
+      "title": "A periodic diet that mimics fasting promotes multi-system regeneration, enhanced cognitive performance, and healthspan",
+      "authors": "Brandhorst S, Choi IY, Wei M, et al.",
+      "journal": "Cell Metabolism",
+      "details": "22(1), 86–99",
+      "doi": "10.1016/j.cmet.2015.05.012",
+      "topic": "diet-fasting",
+      "concepts": [
+        "intermittent-fasting",
+        "autophagy",
+        "stem-cell-exhaustion"
+      ],
+      "note": "周期性禁食模拟饮食在小鼠中改善多系统健康与寿命。",
+      "url": "https://doi.org/10.1016/j.cmet.2015.05.012"
+    },
+    {
+      "id": "roberts-2017",
+      "year": 2017,
+      "title": "A ketogenic diet extends longevity and healthspan in adult mice",
+      "authors": "Roberts MN, Wallace MA, Tomilov AA, et al.",
+      "journal": "Cell Metabolism",
+      "details": "26(3), 539–546.e5",
+      "doi": "10.1016/j.cmet.2017.08.005",
+      "topic": "diet-fasting",
+      "concepts": [
+        "ketogenic-diet"
+      ],
+      "note": "生酮饮食延长成年小鼠寿命并改善健康指标。",
+      "url": "https://doi.org/10.1016/j.cmet.2017.08.005"
+    },
+    {
+      "id": "levine-2014",
+      "year": 2014,
+      "title": "Low protein intake is associated with a major reduction in IGF-1, cancer, and overall mortality in the 65 and younger but not older population",
+      "authors": "Levine ME, Suarez JA, Brandhorst S, et al.",
+      "journal": "Cell Metabolism",
+      "details": "19(3), 407–417",
+      "doi": "10.1016/j.cmet.2014.02.006",
+      "topic": "diet-fasting",
+      "concepts": [
+        "protein-restriction",
+        "insulin-igf1",
+        "observational-study"
+      ],
+      "note": "观察性研究：蛋白摄入与死亡率的关联随年龄而不同。",
+      "url": "https://doi.org/10.1016/j.cmet.2014.02.006"
+    },
+    {
+      "id": "estruch-2018",
+      "year": 2018,
+      "title": "Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts",
+      "authors": "Estruch R, Ros E, Salas-Salvadó J, et al.",
+      "journal": "New England Journal of Medicine",
+      "details": "378(25), e34",
+      "doi": "10.1056/NEJMoa1800389",
+      "topic": "diet-fasting",
+      "concepts": [
+        "mediterranean-diet",
+        "rct"
+      ],
+      "note": "PREDIMED 试验：地中海饮食降低高危人群主要心血管事件。",
+      "url": "https://doi.org/10.1056/NEJMoa1800389"
+    },
+    {
+      "id": "hall-2019",
+      "year": 2019,
+      "title": "Ultra-processed diets cause excess calorie intake and weight gain: An inpatient randomized controlled trial of ad libitum food intake",
+      "authors": "Hall KD, Ayuketah A, Brychta R, et al.",
+      "journal": "Cell Metabolism",
+      "details": "30(1), 67–77.e3",
+      "doi": "10.1016/j.cmet.2019.05.008",
+      "topic": "diet-fasting",
+      "concepts": [
+        "ultra-processed-food",
+        "rct"
+      ],
+      "note": "住院随机试验：超加工饮食导致每天多摄入约 500 千卡。",
+      "url": "https://doi.org/10.1016/j.cmet.2019.05.008"
+    },
+    {
+      "id": "bischoff-2025",
+      "year": 2025,
+      "title": "Individual and additive effects of vitamin D, omega-3 and exercise on DNA methylation clocks of biological aging in older adults from the DO-HEALTH trial",
+      "authors": "Bischoff-Ferrari HA, et al.",
+      "journal": "Nature Aging",
+      "details": "5, 376–385",
+      "doi": "10.1038/s43587-024-00793-y",
+      "topic": "diet-fasting",
+      "concepts": [
+        "epigenetic-clock",
+        "exercise",
+        "rct",
+        "biological-age"
+      ],
+      "note": "2025 年 DO-HEALTH 分析：omega-3 及其与维生素 D、运动联合可减缓部分表观遗传时钟。",
+      "url": "https://doi.org/10.1038/s43587-024-00793-y"
+    },
+    {
+      "id": "mandsager-2018",
+      "year": 2018,
+      "title": "Association of cardiorespiratory fitness with long-term mortality among adults undergoing exercise treadmill testing",
+      "authors": "Mandsager K, Harb S, Cremer P, et al.",
+      "journal": "JAMA Network Open",
+      "details": "1(6), e183605",
+      "doi": "10.1001/jamanetworkopen.2018.3605",
+      "topic": "lifestyle",
+      "concepts": [
+        "exercise",
+        "observational-study"
+      ],
+      "note": "心肺适能越高，全因死亡风险越低，且未见运动上限。",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2018.3605"
+    },
+    {
+      "id": "arem-2015",
+      "year": 2015,
+      "title": "Leisure time physical activity and mortality: A detailed pooled analysis of the dose-response relationship",
+      "authors": "Arem H, Moore SC, Patel A, et al.",
+      "journal": "JAMA Internal Medicine",
+      "details": "175(6), 959–967",
+      "doi": "10.1001/jamainternmed.2015.0533",
+      "topic": "lifestyle",
+      "concepts": [
+        "exercise",
+        "observational-study"
+      ],
+      "note": "汇总逾百万人的剂量-反应分析：少量活动也有收益。",
+      "url": "https://doi.org/10.1001/jamainternmed.2015.0533"
+    },
+    {
+      "id": "pahor-2014",
+      "year": 2014,
+      "title": "Effect of structured physical activity on prevention of major mobility disability in older adults: The LIFE study randomized clinical trial",
+      "authors": "Pahor M, Guralnik JM, Ambrosius WT, et al.",
+      "journal": "JAMA",
+      "details": "311(23), 2387–2396",
+      "doi": "10.1001/jama.2014.5616",
+      "topic": "lifestyle",
+      "concepts": [
+        "exercise",
+        "resistance-training",
+        "frailty",
+        "rct"
+      ],
+      "note": "LIFE 试验：结构化体力活动降低老年人严重活动受限风险。",
+      "url": "https://doi.org/10.1001/jama.2014.5616"
+    },
+    {
+      "id": "cappuccio-2010",
+      "year": 2010,
+      "title": "Sleep duration and all-cause mortality: A systematic review and meta-analysis of prospective studies",
+      "authors": "Cappuccio FP, D'Elia L, Strazzullo P, Miller MA",
+      "journal": "Sleep",
+      "details": "33(5), 585–592",
+      "doi": "10.1093/sleep/33.5.585",
+      "topic": "lifestyle",
+      "concepts": [
+        "sleep",
+        "observational-study"
+      ],
+      "note": "睡眠不足和过多都与死亡风险升高相关（U 型关系）。",
+      "url": "https://doi.org/10.1093/sleep/33.5.585"
+    },
+    {
+      "id": "scheer-2009",
+      "year": 2009,
+      "title": "Adverse metabolic and cardiovascular consequences of circadian misalignment",
+      "authors": "Scheer FAJL, Hilton MF, Mantzoros CS, Shea SA",
+      "journal": "PNAS",
+      "details": "106(11), 4453–4458",
+      "doi": "10.1073/pnas.0808180106",
+      "topic": "lifestyle",
+      "concepts": [
+        "circadian-rhythm",
+        "sleep"
+      ],
+      "note": "昼夜节律紊乱可导致血糖升高和血压升高。",
+      "url": "https://doi.org/10.1073/pnas.0808180106"
+    },
+    {
+      "id": "epel-2004",
+      "year": 2004,
+      "title": "Accelerated telomere shortening in response to life stress",
+      "authors": "Epel ES, Blackburn EH, Lin J, et al.",
+      "journal": "PNAS",
+      "details": "101(49), 17312–17315",
+      "doi": "10.1073/pnas.0407162101",
+      "topic": "lifestyle",
+      "concepts": [
+        "chronic-stress",
+        "telomere"
+      ],
+      "note": "长期照护压力与白细胞端粒较短相关。",
+      "url": "https://doi.org/10.1073/pnas.0407162101"
+    },
+    {
+      "id": "holt-lunstad-2010",
+      "year": 2010,
+      "title": "Social relationships and mortality risk: A meta-analytic review",
+      "authors": "Holt-Lunstad J, Smith TB, Layton JB",
+      "journal": "PLoS Medicine",
+      "details": "7(7), e1000316",
+      "doi": "10.1371/journal.pmed.1000316",
+      "topic": "lifestyle",
+      "concepts": [
+        "social-connection",
+        "observational-study"
+      ],
+      "note": "社会关系良好者的生存概率高约 50%。",
+      "url": "https://doi.org/10.1371/journal.pmed.1000316"
+    },
+    {
+      "id": "steptoe-2013",
+      "year": 2013,
+      "title": "Social isolation, loneliness, and all-cause mortality in older men and women",
+      "authors": "Steptoe A, Shankar A, Demakakos P, Wardle J",
+      "journal": "PNAS",
+      "details": "110(15), 5797–5801",
+      "doi": "10.1073/pnas.1219686110",
+      "topic": "lifestyle",
+      "concepts": [
+        "social-connection",
+        "observational-study"
+      ],
+      "note": "社会隔离和孤独都与老年人全因死亡风险升高相关。",
+      "url": "https://doi.org/10.1073/pnas.1219686110"
+    },
+    {
+      "id": "hill-2014",
+      "year": 2014,
+      "title": "Purpose in life as a predictor of mortality across adulthood",
+      "authors": "Hill PL, Turiano NA",
+      "journal": "Psychological Science",
+      "details": "25(7), 1482–1486",
+      "doi": "10.1177/0956797614531799",
+      "topic": "lifestyle",
+      "concepts": [
+        "purpose-in-life",
+        "observational-study"
+      ],
+      "note": "生活目的感较强的人死亡风险较低。",
+      "url": "https://doi.org/10.1177/0956797614531799"
+    },
+    {
+      "id": "barzilai-2016",
+      "year": 2016,
+      "title": "Metformin as a tool to target aging",
+      "authors": "Barzilai N, Crandall JP, Kritchevsky SB, Espeland MA",
+      "journal": "Cell Metabolism",
+      "details": "23(6), 1060–1065",
+      "doi": "10.1016/j.cmet.2016.05.011",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "metformin",
+        "ampk",
+        "mtor"
+      ],
+      "note": "提出 TAME 试验，检验二甲双胍能否延缓非糖尿病老年人衰老相关疾病。",
+      "url": "https://doi.org/10.1016/j.cmet.2016.05.011"
+    },
+    {
+      "id": "zhang-2016",
+      "year": 2016,
+      "title": "NAD+ repletion improves mitochondrial and stem cell function and enhances life span in mice",
+      "authors": "Zhang H, Ryu D, Wu Y, et al.",
+      "journal": "Science",
+      "details": "352(6292), 1436–1443",
+      "doi": "10.1126/science.aad8242",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "nad-plus",
+        "nmn-nr",
+        "mitochondria",
+        "stem-cell-exhaustion"
+      ],
+      "note": "给老年小鼠补充 NMN 可改善线粒体和干细胞功能并延长寿命。",
+      "url": "https://doi.org/10.1126/science.aad8242"
+    },
+    {
+      "id": "yoshino-2021",
+      "year": 2021,
+      "title": "Nicotinamide mononucleotide increases muscle insulin sensitivity in prediabetic women",
+      "authors": "Yoshino M, Yoshino J, Kayser BD, et al.",
+      "journal": "Science",
+      "details": "372(6547), 1224–1229",
+      "doi": "10.1126/science.abe9985",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "nmn-nr",
+        "nad-plus",
+        "rct"
+      ],
+      "note": "小规模人体试验：NMN 提高糖尿病前期女性肌肉胰岛素敏感性。",
+      "url": "https://doi.org/10.1126/science.abe9985"
+    },
+    {
+      "id": "martens-2018",
+      "year": 2018,
+      "title": "Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults",
+      "authors": "Martens CR, Denman BA, Mazzo MR, et al.",
+      "journal": "Nature Communications",
+      "details": "9(1), 1286",
+      "doi": "10.1038/s41467-018-03421-7",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "nmn-nr",
+        "nad-plus",
+        "rct"
+      ],
+      "note": "NR 6 周补充升高 NAD+、耐受性良好，收缩压略有下降。",
+      "url": "https://doi.org/10.1038/s41467-018-03421-7"
+    },
+    {
+      "id": "baur-2006",
+      "year": 2006,
+      "title": "Resveratrol improves health and survival of mice on a high-calorie diet",
+      "authors": "Baur JA, Pearson KJ, Price NL, et al.",
+      "journal": "Nature",
+      "details": "444(7117), 337–342",
+      "doi": "10.1038/nature05354",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "resveratrol",
+        "sirtuins"
+      ],
+      "note": "高脂饮食小鼠中白藜芦醇改善健康与生存，但人类结果不一致。",
+      "url": "https://doi.org/10.1038/nature05354"
+    },
+    {
+      "id": "madeo-2018",
+      "year": 2018,
+      "title": "Spermidine in health and disease",
+      "authors": "Madeo F, Eisenberg T, Pietrocola F, Kroemer G",
+      "journal": "Science",
+      "details": "359(6374), eaan2788",
+      "doi": "10.1126/science.aan2788",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "spermidine",
+        "autophagy"
+      ],
+      "note": "综述亚精胺诱导自噬及其与健康寿命的关系。",
+      "url": "https://doi.org/10.1126/science.aan2788"
+    },
+    {
+      "id": "rudman-1990",
+      "year": 1990,
+      "title": "Effects of human growth hormone in men over 60 years old",
+      "authors": "Rudman D, Feller AG, Nagraj HS, et al.",
+      "journal": "New England Journal of Medicine",
+      "details": "323(1), 1–6",
+      "doi": "10.1056/NEJM199007053230101",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "hormone-therapy",
+        "evidence-levels"
+      ],
+      "note": "生长激素使老年男性瘦体重增加、脂肪减少，但后续研究显示副作用明显。",
+      "url": "https://doi.org/10.1056/NEJM199007053230101"
+    },
+    {
+      "id": "liu-2007",
+      "year": 2007,
+      "title": "Systematic review: The safety and efficacy of growth hormone in the healthy elderly",
+      "authors": "Liu H, Bravata DM, Olkin I, et al.",
+      "journal": "Annals of Internal Medicine",
+      "details": "146(2), 104–115",
+      "doi": "10.7326/0003-4819-146-2-200701160-00005",
+      "topic": "drugs-supplements",
+      "concepts": [
+        "hormone-therapy",
+        "evidence-levels"
+      ],
+      "note": "系统综述：健康老年人使用生长激素副作用明显，不应作为抗衰治疗。",
+      "url": "https://doi.org/10.7326/0003-4819-146-2-200701160-00005"
+    },
+    {
+      "id": "takahashi-2006",
+      "year": 2006,
+      "title": "Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors",
+      "authors": "Takahashi K, Yamanaka S",
+      "journal": "Cell",
+      "details": "126(4), 663–676",
+      "doi": "10.1016/j.cell.2006.07.024",
+      "topic": "frontier",
+      "concepts": [
+        "yamanaka-factors",
+        "partial-reprogramming",
+        "stem-cell-therapy"
+      ],
+      "note": "发现山中因子可将成体细胞重编程为多能干细胞。",
+      "url": "https://doi.org/10.1016/j.cell.2006.07.024"
+    },
+    {
+      "id": "ocampo-2016",
+      "year": 2016,
+      "title": "In vivo amelioration of age-associated hallmarks by partial reprogramming",
+      "authors": "Ocampo A, Reddy P, Martinez-Redondo P, et al.",
+      "journal": "Cell",
+      "details": "167(7), 1719–1733.e12",
+      "doi": "10.1016/j.cell.2016.11.010",
+      "topic": "frontier",
+      "concepts": [
+        "partial-reprogramming",
+        "yamanaka-factors",
+        "epigenetic-clock"
+      ],
+      "note": "短期循环诱导 OSKM 可改善早衰和老年小鼠的衰老表型。",
+      "url": "https://doi.org/10.1016/j.cell.2016.11.010"
+    },
+    {
+      "id": "lu-2020",
+      "year": 2020,
+      "title": "Reprogramming to recover youthful epigenetic information and restore vision",
+      "authors": "Lu Y, Brommer B, Tian X, et al.",
+      "journal": "Nature",
+      "details": "588(7836), 124–129",
+      "doi": "10.1038/s41586-020-2975-4",
+      "topic": "frontier",
+      "concepts": [
+        "partial-reprogramming",
+        "epigenetic-clock",
+        "brain-aging"
+      ],
+      "note": "在小鼠眼睛中表达 OSK 恢复老化视网膜细胞的视力功能。",
+      "url": "https://doi.org/10.1038/s41586-020-2975-4"
+    },
+    {
+      "id": "yang-2023",
+      "year": 2023,
+      "title": "Loss of epigenetic information as a cause of mammalian aging",
+      "authors": "Yang J-H, Hayano M, Griffin PT, et al.",
+      "journal": "Cell",
+      "details": "186(2), 305–326.e27",
+      "doi": "10.1016/j.cell.2022.12.027",
+      "topic": "frontier",
+      "concepts": [
+        "partial-reprogramming",
+        "epigenetic-clock"
+      ],
+      "note": "表观遗传信息丢失本身可导致多种衰老特征，OSK 部分重编程可改善。",
+      "url": "https://doi.org/10.1016/j.cell.2022.12.027"
+    },
+    {
+      "id": "conboy-2005",
+      "year": 2005,
+      "title": "Rejuvenation of aged progenitor cells by exposure to a young systemic environment",
+      "authors": "Conboy IM, Conboy MJ, Wagers AJ, et al.",
+      "journal": "Nature",
+      "details": "433(7027), 760–764",
+      "doi": "10.1038/nature03260",
+      "topic": "frontier",
+      "concepts": [
+        "young-plasma",
+        "stem-cell-exhaustion"
+      ],
+      "note": "异时共生让老年小鼠的肌肉和肝脏干细胞恢复部分功能。",
+      "url": "https://doi.org/10.1038/nature03260"
+    },
+    {
+      "id": "villeda-2011",
+      "year": 2011,
+      "title": "The ageing systemic milieu negatively regulates neurogenesis and cognitive function",
+      "authors": "Villeda SA, Luo J, Mosher KI, et al.",
+      "journal": "Nature",
+      "details": "477(7362), 90–94",
+      "doi": "10.1038/nature10357",
+      "topic": "frontier",
+      "concepts": [
+        "young-plasma",
+        "brain-aging"
+      ],
+      "note": "年轻血液可改善老年小鼠神经发生和认知功能。",
+      "url": "https://doi.org/10.1038/nature10357"
+    },
+    {
+      "id": "hachmo-2020",
+      "year": 2020,
+      "title": "Hyperbaric oxygen therapy increases telomere length and decreases immunosenescence in isolated blood cells: A prospective trial",
+      "authors": "Hachmo Y, Hadanny A, Abu Hamed R, et al.",
+      "journal": "Aging",
+      "details": "12(22), 22445–22456",
+      "doi": "10.18632/aging.202188",
+      "topic": "frontier",
+      "concepts": [
+        "hyperbaric-oxygen",
+        "telomere",
+        "immunosenescence"
+      ],
+      "note": "小样本无对照组研究：高压氧后免疫细胞端粒延长、衰老细胞减少。",
+      "url": "https://doi.org/10.18632/aging.202188"
+    },
+    {
+      "id": "belsky-2015",
+      "year": 2015,
+      "title": "Quantification of biological aging in young adults",
+      "authors": "Belsky DW, Caspi A, Houts R, et al.",
+      "journal": "PNAS",
+      "details": "112(30), E4104–E4110",
+      "doi": "10.1073/pnas.1506264112",
+      "topic": "biomarkers-evidence",
+      "concepts": [
+        "biological-age",
+        "epigenetic-clock",
+        "observational-study"
+      ],
+      "note": "二十多岁的年轻人中已能观察到生物学年龄差异。",
+      "url": "https://doi.org/10.1073/pnas.1506264112"
+    },
+    {
+      "id": "ioannidis-2005",
+      "year": 2005,
+      "title": "Why most published research findings are false",
+      "authors": "Ioannidis JPA",
+      "journal": "PLoS Medicine",
+      "details": "2(8), e124",
+      "doi": "10.1371/journal.pmed.0020124",
+      "topic": "biomarkers-evidence",
+      "concepts": [
+        "evidence-levels",
+        "confounding"
+      ],
+      "note": "讨论小样本、低先验概率与发表偏倚如何导致错误结论。",
+      "url": "https://doi.org/10.1371/journal.pmed.0020124"
+    },
+    {
+      "id": "sumner-2014",
+      "year": 2014,
+      "title": "The association between exaggeration in health related science news and academic press releases: Retrospective observational study",
+      "authors": "Sumner P, Vivian-Griffiths S, Boivin J, et al.",
+      "journal": "BMJ",
+      "details": "349, g7015",
+      "doi": "10.1136/bmj.g7015",
+      "topic": "biomarkers-evidence",
+      "concepts": [
+        "evidence-levels",
+        "observational-study"
+      ],
+      "note": "媒体夸大常源于大学新闻稿而非记者。",
+      "url": "https://doi.org/10.1136/bmj.g7015"
+    },
+    {
+      "id": "buettner-2016",
+      "year": 2016,
+      "title": "Blue Zones: Lessons from the world's longest lived",
+      "authors": "Buettner D, Skemp S",
+      "journal": "American Journal of Lifestyle Medicine",
+      "details": "10(5), 318–321",
+      "doi": "10.1177/1559827616637066",
+      "topic": "population",
+      "concepts": [
+        "blue-zones",
+        "healthspan"
+      ],
+      "note": "总结五大「蓝区」的饮食、活动、社交与目的感特征。",
+      "url": "https://doi.org/10.1177/1559827616637066"
+    },
+    {
+      "id": "newman-2024",
+      "year": 2024,
+      "title": "Supercentenarian and remarkable age records exhibit patterns indicative of clerical errors and pension fraud",
+      "authors": "Newman SJ",
+      "journal": "bioRxiv",
+      "details": "",
+      "doi": "10.1101/704080",
+      "topic": "population",
+      "concepts": [
+        "blue-zones",
+        "evidence-levels",
+        "confounding"
+      ],
+      "note": "预印本：许多「超百岁老人」集中在出生记录不完善的地区，提示年龄高估与数据质量问题。",
+      "url": "https://doi.org/10.1101/704080"
+    },
+    {
+      "id": "chetty-2016",
+      "year": 2016,
+      "title": "The association between income and life expectancy in the United States, 2001–2014",
+      "authors": "Chetty R, Stepner M, Abraham S, et al.",
+      "journal": "JAMA",
+      "details": "315(16), 1750–1766",
+      "doi": "10.1001/jama.2016.4226",
+      "topic": "population",
+      "concepts": [
+        "health-inequality",
+        "social-determinants",
+        "observational-study"
+      ],
+      "note": "收入最高与最低 1% 人群的预期寿命差距达 10–15 年，且在扩大。",
+      "url": "https://doi.org/10.1001/jama.2016.4226"
+    },
+    {
+      "id": "stringhini-2017",
+      "year": 2017,
+      "title": "Socioeconomic status and the 25 × 25 risk factors as determinants of premature mortality: A multicohort study and meta-analysis of 1.7 million men and women",
+      "authors": "Stringhini S, Carmeli C, Jokela M, et al.",
+      "journal": "The Lancet",
+      "details": "389(10075), 1229–1237",
+      "doi": "10.1016/S0140-6736(16)32380-7",
+      "topic": "population",
+      "concepts": [
+        "health-inequality",
+        "social-determinants",
+        "observational-study"
+      ],
+      "note": "低社会经济地位的早死风险更高，传统危险因素只能解释一部分。",
+      "url": "https://doi.org/10.1016/S0140-6736(16)32380-7"
+    },
+    {
+      "id": "li-2020",
+      "year": 2020,
+      "title": "Healthy lifestyle and life expectancy free of cancer, cardiovascular disease, and type 2 diabetes: Prospective cohort study",
+      "authors": "Li Y, Schoufour J, Wang DD, et al.",
+      "journal": "BMJ",
+      "details": "368, l6669",
+      "doi": "10.1136/bmj.l6669",
+      "topic": "population",
+      "concepts": [
+        "healthspan",
+        "social-determinants",
+        "observational-study",
+        "compression-of-morbidity"
+      ],
+      "note": "五种健康生活方式与更长的预期寿命和无病生存时间相关。",
+      "url": "https://doi.org/10.1136/bmj.l6669"
+    }
+  ]
+}
